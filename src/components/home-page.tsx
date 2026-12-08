@@ -258,7 +258,7 @@ export function HomePage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <section className="section founder-section">
+      <section className="section founder-section" id="founder">
         <div className="shell founder-grid">
           <div className="founder-image-wrap">
             <div className="founder-frame">
