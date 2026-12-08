@@ -10,6 +10,8 @@ const projectSlugs = [
   "colonnade-insurance",
   "enterprise-react-platform",
   "ai-agent-automation-platform",
+  "propertyops",
+  "estate-intelligence",
   "agent-reliability-lab",
   "users-widget",
   "test-crud",

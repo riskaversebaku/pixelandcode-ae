@@ -29,7 +29,7 @@ const process = {
 export function HomePage({ locale }: { locale: Locale }) {
   const isAr = locale === "ar";
   const copy = ui[locale];
-  const featured = projects.filter((project) => project.featured).slice(0, 4);
+  const featured = projects.filter((project) => project.featured).slice(0, 5);
   const latestArticles = articles.slice(0, 3);
 
   return (
@@ -185,8 +185,8 @@ export function HomePage({ locale }: { locale: Locale }) {
             <div className="heading-action">
               <p>
                 {isAr
-                  ? "مشاريع في التجارة الإلكترونية، الحجوزات، التأمين، الصحة والمنتجات المؤسسية."
-                  : "Projects across commerce, reservations, insurance, healthcare and enterprise products."}
+                  ? "مشاريع في التجارة الإلكترونية، الحجوزات، العقارات، التأمين والمنتجات المؤسسية."
+                  : "Projects across commerce, reservations, real estate, insurance and enterprise products."}
               </p>
               <Link className="text-link" href={localizedPath(locale, "/portfolio")}>
                 {copy.cta.allProjects}<Icon name="arrow" />
@@ -262,10 +262,19 @@ export function HomePage({ locale }: { locale: Locale }) {
         <div className="shell founder-grid">
           <div className="founder-image-wrap">
             <div className="founder-frame">
-              <img src="/brand/habib-founder.png" alt={isAr ? "حبيب محمدوف، مؤسس Pixel & Code" : "Habib Mammadov, founder of Pixel & Code"} />
+              <div className="founder-grid-pattern" aria-hidden="true" />
+              <img src="/brand/habib-founder-color.jpg" alt={isAr ? "حبيب محمدوف، مؤسس Pixel & Code" : "Habib Mammadov, founder of Pixel & Code"} />
               <span>FOUNDER / 01</span>
+              <div className="founder-photo-caption">
+                <strong>{isAr ? "هندسة يقودها المؤسس" : "Founder-led engineering"}</strong>
+                <small>{isAr ? "دبي · فرق عالمية" : "Dubai · global teams"}</small>
+              </div>
             </div>
             <div className="founder-orbit" aria-hidden="true" />
+            <div className="founder-proof-card">
+              <strong>10+</strong>
+              <span>{isAr ? "سنوات من بناء المنتجات" : "years shipping products"}</span>
+            </div>
           </div>
           <div className="founder-copy">
             <span className="eyebrow"><span className="eyebrow-dot" />{isAr ? "المؤسس" : "Founder"}</span>

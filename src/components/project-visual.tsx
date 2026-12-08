@@ -16,6 +16,41 @@ export function ProjectVisual({
         {/* Local portfolio assets come from the existing Pixel&Code site. */}
         <img src={project.image} alt={project.imageAlt[locale]} loading={large ? "eager" : "lazy"} />
         <span className="project-media-glare" aria-hidden="true" />
+        {project.visual === "property-ops" && (
+          <div className="project-ui-overlay property-ui" aria-hidden="true">
+            <div className="project-ui-top">
+              <span>PROPERTY OPS</span>
+              <i>LIVE WORKFLOW</i>
+            </div>
+            <div className="property-request">
+              <small>REQUEST #1042</small>
+              <strong>Heating failure · Apt 18B</strong>
+              <div><span>Diagnose</span><span>Approve</span><span>Schedule</span></div>
+            </div>
+            <div className="project-ui-kpi">
+              <small>RESPONSE TIME</small>
+              <b>−38%</b>
+            </div>
+          </div>
+        )}
+        {project.visual === "estate-intelligence" && (
+          <div className="project-ui-overlay estate-ui" aria-hidden="true">
+            <div className="project-ui-top">
+              <span>ESTATE / PORTFOLIO</span>
+              <i>12 ASSETS</i>
+            </div>
+            <div className="estate-kpis">
+              <div><small>OCCUPANCY</small><strong>94.2%</strong></div>
+              <div><small>RENT ROLL</small><strong>AED 1.8M</strong></div>
+              <div><small>OPEN TASKS</small><strong>17</strong></div>
+            </div>
+            <div className="estate-chart">
+              {[40, 56, 50, 70, 63, 82, 76, 91].map((height, index) => (
+                <i key={index} style={{ height: `${height}%` }} />
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     );
   }

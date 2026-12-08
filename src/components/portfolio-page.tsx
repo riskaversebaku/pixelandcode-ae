@@ -20,8 +20,8 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
         }
         copy={
           isAr
-            ? "مشاريع ومساهمات في التجارة الإلكترونية والحجوزات والسيارات والتأمين والرعاية الصحية والمنصات المؤسسية، إضافة إلى مشاريع مفتوحة المصدر."
-            : "Projects and contributions across commerce, reservations, automotive, insurance, healthcare and enterprise platforms, alongside selected open-source work."
+            ? "مشاريع ومساهمات في التجارة الإلكترونية والحجوزات والعقارات والسيارات والتأمين والرعاية الصحية والمنصات المؤسسية، إضافة إلى مشاريع مفتوحة المصدر."
+            : "Projects and contributions across commerce, reservations, real estate, automotive, insurance, healthcare and enterprise platforms, alongside selected open-source work."
         }
         aside={
           <div className="portfolio-intro-meta">

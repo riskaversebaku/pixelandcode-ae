@@ -17,8 +17,14 @@ export type Project = {
   featured: boolean;
   year: string;
   category: {
-    ar: "ذكاء اصطناعي" | "منتجات رقمية" | "مؤسسات" | "تجارة إلكترونية" | "مفتوح المصدر";
-    en: "AI" | "Digital products" | "Enterprise" | "E-commerce" | "Open source";
+    ar:
+      | "ذكاء اصطناعي"
+      | "منتجات رقمية"
+      | "مؤسسات"
+      | "تجارة إلكترونية"
+      | "عقارات"
+      | "مفتوح المصدر";
+    en: "AI" | "Digital products" | "Enterprise" | "E-commerce" | "Real estate" | "Open source";
   };
   client: string;
   title: { ar: string; en: string };
@@ -30,7 +36,20 @@ export type Project = {
   imageAlt: { ar: string; en: string };
   externalUrl?: string;
   repositoryUrl?: string;
-  visual: "pandora" | "questerland" | "automotive" | "finance" | "insurance" | "platform" | "ai" | "lab" | "widget" | "crud" | "dvd";
+  visual:
+    | "pandora"
+    | "questerland"
+    | "automotive"
+    | "finance"
+    | "insurance"
+    | "platform"
+    | "ai"
+    | "lab"
+    | "widget"
+    | "crud"
+    | "dvd"
+    | "property-ops"
+    | "estate-intelligence";
 };
 
 export const services: Service[] = [
@@ -323,6 +342,65 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "OpenAI", "PostgreSQL", "OpenTelemetry"],
     imageAlt: { ar: "تصور بصري لمنصة وكلاء ذكاء اصطناعي", en: "Abstract AI agent platform visual" },
     visual: "ai",
+  },
+  {
+    slug: "propertyops",
+    kind: "case-study",
+    featured: true,
+    year: "2026",
+    category: { ar: "عقارات", en: "Real estate" },
+    client: "Property operations concept",
+    title: { ar: "PropertyOps", en: "PropertyOps" },
+    summary: {
+      ar: "منصة تشغيل ذكية تحوّل طلبات الصيانة غير المهيكلة إلى إجراءات موثقة ومحددة الصلاحيات.",
+      en: "An intelligent operations platform that turns unstructured maintenance requests into validated, permission-aware workflows.",
+    },
+    description: {
+      ar: "يتعامل PropertyOps مع طلب مستأجر بسيط كبداية لعملية كاملة: تحديد العقار، التحقق من السجل، تصنيف المشكلة، اختيار الإجراء المناسب، طلب موافقة بشرية عند الحاجة، ثم تسجيل النتيجة في سجل قابل للتدقيق. صُمم كنموذج عملي لمديري العقارات الذين يعملون حالياً بين البريد وExcel وأنظمة متعددة.",
+      en: "PropertyOps treats a tenant message as the start of a complete operational workflow: identify the property, validate the record, classify the issue, select the right action, request human approval when needed, and record the outcome in an auditable trail. It is a working product concept for property teams currently moving work between email, spreadsheets and disconnected systems.",
+    },
+    highlights: {
+      ar: ["طلبات صيانة ذكية", "سياسات وموافقات بشرية", "تتبع كامل للإجراء", "تكامل مع الأنظمة القائمة"],
+      en: ["Intelligent maintenance requests", "Policies and human approvals", "Full action history", "Integration with existing systems"],
+    },
+    stack: ["Next.js", "TypeScript", "OpenTelemetry", "Zod", "SQLite"],
+    image: "/projects/real-estate-modern.jpg",
+    imageAlt: {
+      ar: "منزل حديث يمثل منتج PropertyOps لإدارة العقارات",
+      en: "Modern home representing the PropertyOps property management concept",
+    },
+    visual: "property-ops",
+  },
+  {
+    slug: "estate-intelligence",
+    kind: "case-study",
+    featured: false,
+    year: "2026",
+    category: { ar: "عقارات", en: "Real estate" },
+    client: "Investment product concept",
+    title: {
+      ar: "لوحة ذكاء للمحفظة العقارية",
+      en: "Real Estate Portfolio Intelligence",
+    },
+    summary: {
+      ar: "تصور منتج يجمع أداء الإيجارات والإشغال والصيانة والتدفق النقدي في مساحة قرار واحدة.",
+      en: "A product concept unifying rent, occupancy, maintenance and cash-flow signals into one decision workspace.",
+    },
+    description: {
+      ar: "صُممت هذه الفكرة لمالكي ومستثمري العقارات الذين يحتاجون إلى مقارنة الأصول وفهم المخاطر بسرعة. تجمع الواجهة مؤشرات المحفظة، تنبيهات الإشغال، تكاليف الصيانة، وحركة التدفق النقدي ضمن تجربة واضحة قابلة للتوسع إلى منصة إدارة كاملة.",
+      en: "Created for property owners and investors who need to compare assets and understand risk quickly. The interface combines portfolio indicators, occupancy alerts, maintenance costs and cash-flow movement in a clear experience designed to scale into a full management platform.",
+    },
+    highlights: {
+      ar: ["مقارنة الأصول", "إشغال وتجديدات", "تدفق نقدي", "تصميم متجاوب"],
+      en: ["Asset comparison", "Occupancy and renewals", "Cash-flow visibility", "Responsive experience"],
+    },
+    stack: ["React", "TypeScript", "Data visualisation", "Product design"],
+    image: "/projects/real-estate-interior.jpg",
+    imageAlt: {
+      ar: "مساحة معيشة عصرية تمثل لوحة الاستثمار العقاري",
+      en: "Contemporary living space representing the real estate investment dashboard",
+    },
+    visual: "estate-intelligence",
   },
   {
     slug: "agent-reliability-lab",
