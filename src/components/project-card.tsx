@@ -17,7 +17,7 @@ export function ProjectCard({
   return (
     <article className={`project-card ${index % 5 === 0 ? "project-card-wide" : ""}`}>
       <Link href={localizedPath(locale, `/portfolio/${project.slug}`)} aria-label={getLocalized(locale, project.title)}>
-        <ProjectVisual project={project} />
+        <ProjectVisual locale={locale} project={project} />
         <div className="project-card-content">
           <div className="project-card-meta">
             <span>{getLocalized(locale, project.category)}</span>

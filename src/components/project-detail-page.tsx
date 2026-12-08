@@ -24,7 +24,7 @@ export function ProjectDetailPage({ locale, project }: { locale: Locale; project
           <h1 className="project-detail-title">{title}</h1>
           <p className="project-detail-intro">{getLocalized(locale, project.summary)}</p>
           <div className="project-hero-visual">
-            <ProjectVisual large project={project} />
+            <ProjectVisual large locale={locale} project={project} />
           </div>
         </div>
       </section>

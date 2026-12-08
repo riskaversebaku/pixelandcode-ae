@@ -1,11 +1,20 @@
 import type { Project } from "@/data/site-content";
+import type { Locale } from "@/lib/i18n";
 
-export function ProjectVisual({ project, large = false }: { project: Project; large?: boolean }) {
+export function ProjectVisual({
+  project,
+  locale = "en",
+  large = false,
+}: {
+  project: Project;
+  locale?: Locale;
+  large?: boolean;
+}) {
   if (project.image) {
     return (
       <div className={`project-media ${large ? "project-media-large" : ""}`}>
         {/* Local portfolio assets come from the existing Pixel&Code site. */}
-        <img src={project.image} alt={project.imageAlt.en} loading={large ? "eager" : "lazy"} />
+        <img src={project.image} alt={project.imageAlt[locale]} loading={large ? "eager" : "lazy"} />
         <span className="project-media-glare" aria-hidden="true" />
       </div>
     );
