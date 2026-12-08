@@ -1,0 +1,93 @@
+import { Icon } from "@/components/icons";
+import type { Article, ArticleBlock } from "@/data/article-meta";
+import {
+  articleCategory,
+  localizedArticleExcerpt,
+  localizedArticleTitle,
+} from "@/data/article-meta";
+import { formatDate, localizedPath, ui, type Locale } from "@/lib/i18n";
+import { LINKEDIN } from "@/lib/site";
+import Link from "next/link";
+
+function looksLikeHeading(block: ArticleBlock) {
+  return (
+    block.type === "heading" ||
+    (block.type === "paragraph" &&
+      block.text.length < 105 &&
+      !/[.!?…]$/.test(block.text) &&
+      (/^\d+(\.\d+)?\s/.test(block.text) || /^[A-Z][^.]*:/.test(block.text)))
+  );
+}
+
+export function ArticleDetailPage({ locale, article }: { locale: Locale; article: Article }) {
+  const isAr = locale === "ar";
+
+  return (
+    <>
+      <header className="article-detail-header">
+        <div className="shell">
+          <Link className="text-link" href={localizedPath(locale, "/articles")}>
+            <Icon name="arrow-up" />{isAr ? "كل المقالات" : "All articles"}
+          </Link>
+          <div className="article-detail-heading" style={{ marginTop: 38 }}>
+            <div className="article-detail-meta">
+              <span>{articleCategory(locale, article.slug)}</span>
+              <span>{formatDate(locale, article.publishedAt)}</span>
+              <span>{article.readingMinutes} {isAr ? "دقيقة قراءة" : "min read"}</span>
+            </div>
+            <h1>{localizedArticleTitle(locale, article)}</h1>
+            <p className="project-detail-intro">{localizedArticleExcerpt(locale, article)}</p>
+          </div>
+          {article.localCover && !article.localCover.endsWith("09.jpg") && (
+            <div className="article-cover">
+              <img src={article.localCover} alt="" />
+            </div>
+          )}
+        </div>
+      </header>
+      <section className="page-section light-page-section">
+        <div className="shell article-content-layout">
+          <aside className="article-aside">
+            <span className="article-aside-label">{ui[locale].common.originalArticle}</span>
+            <p>
+              {isAr
+                ? "هذه نسخة مرآة للمقال المنشور على LinkedIn. النص الكامل محفوظ بلغته الأصلية الإنجليزية."
+                : "This page mirrors the article published on LinkedIn. Use the original post for reactions and comments."}
+            </p>
+            <a className="button button-ghost" href={article.url} target="_blank" rel="noreferrer">
+              LinkedIn <Icon name="arrow" />
+            </a>
+          </aside>
+          <article className="article-prose" lang="en" dir="ltr">
+            {isAr && (
+              <div className="article-language-note">
+                المقالة منشورة باللغة الإنجليزية في الأصل. أضفنا عنواناً وملخصاً عربياً لتسهيل الوصول إليها.
+              </div>
+            )}
+            {article.blocks.map((block, index) => {
+              if (looksLikeHeading(block) && block.type !== "list" && block.type !== "quote") {
+                return <h2 key={`${block.type}-${index}`}>{block.text}</h2>;
+              }
+              if (block.type === "quote") {
+                return <blockquote key={`quote-${index}`}>{block.text}</blockquote>;
+              }
+              if (block.type === "list") {
+                return (
+                  <ul key={`list-${index}`}>
+                    {block.items.map((item, itemIndex) => <li key={`${itemIndex}-${item}`}>{item}</li>)}
+                  </ul>
+                );
+              }
+              return <p key={`paragraph-${index}`}>{block.text}</p>;
+            })}
+            <div className="article-follow">
+              <a href={LINKEDIN} target="_blank" rel="noreferrer">
+                Follow Habib on LinkedIn <Icon name="arrow" />
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </>
+  );
+}
