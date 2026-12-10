@@ -1,10 +1,23 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Logo } from "@/components/logo";
 import { EMAIL, GITHUB, LINKEDIN } from "@/lib/site";
 import { localizedPath, switchLocalePath, ui, type Locale } from "@/lib/i18n";
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const copy = ui[locale];
+  const pathname = usePathname();
+  const alternatePath = switchLocalePath(locale, pathname);
+
+  function switchLanguage(event: React.MouseEvent<HTMLAnchorElement>) {
+    const suffix = `${window.location.search}${window.location.hash}`;
+    if (suffix) {
+      event.preventDefault();
+      window.location.assign(`${alternatePath}${suffix}`);
+    }
+  }
 
   return (
     <footer className="site-footer">
@@ -22,7 +35,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <Link href={localizedPath(locale, "/services")}>{copy.nav.services}</Link>
           <Link href={localizedPath(locale, "/portfolio")}>{copy.nav.portfolio}</Link>
           <Link href={localizedPath(locale, "/articles")}>{copy.nav.articles}</Link>
-          <Link href={switchLocalePath(locale, localizedPath(locale, "/portfolio"))}>{locale === "ar" ? "English" : "العربية"}</Link>
+          <Link href={alternatePath} onClick={switchLanguage}>{locale === "ar" ? "English" : "العربية"}</Link>
         </div>
         <div className="footer-column">
           <span className="footer-label">{copy.footer.social}</span>
