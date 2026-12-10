@@ -34,20 +34,37 @@ uses the `/en/` prefix.
 - Production static export succeeds for 57 routes.
 - All Arabic and English project routes return `200`.
 - Internal asset/link crawl reports no missing targets.
-- Booking interaction was exercised in-browser, including room and time
-  selection with the local preview result.
+- All 13 project demos were exercised in both Arabic and English: each task,
+  visible result and reset state was checked in-browser.
+- Booking interaction includes room, date and time selection with the local
+  preview result.
+- The featured booking preview completes directly on the portfolio index
+  without navigating away.
 - Mobile navigation was opened and closed at a 360px viewport.
-- Arabic and English mobile layouts were inspected at 360px.
+- Language switching preserves both portfolio filters and deep-linked `#demo`
+  anchors.
+- Inquiry links from the hero, navigation, and footer resolve to the configured
+  email destination in both locales.
+- Arabic and English mobile layouts were inspected at a 360px viewport with no
+  horizontal page overflow.
 - Arabic and English homepage layouts were inspected at desktop width.
 - Reduced-motion styling and static-by-default motion were reviewed in source.
 - Lazy demo chunks were generated separately by the Next.js build.
+- GitHub Pages reports a successful DNS check and an active certificate for
+  `pixelandcode.ae` and `www.pixelandcode.ae`.
+- The certificate is GitHub Pages-managed Let's Encrypt, valid through
+  10 March 2027. It was verified directly over TLS.
+- Enforce HTTPS is enabled; HTTP requests return a permanent redirect to HTTPS.
+- Tasjeel's active services and invoice history were checked. The current
+  service list contains WordPress hosting only, and the paid invoices visible
+  in the account cover hosting and domain renewal rather than a separate SSL
+  certificate product.
 
 ## Remaining verification
 
-The twelve demos other than Questerland were compile-checked and source-reviewed
-but were not individually clicked through in every locale during this pass.
-Production TLS remains dependent on GitHub DNS verification and is tracked
-separately from the application build.
+No application blockers remain. Performance measurements in the redesign brief
+are release targets and still require a production field-data sample; no field
+analytics report is included here.
 
 ## Captures
 

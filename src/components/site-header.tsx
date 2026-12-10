@@ -63,8 +63,8 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             {locale === "ar" ? "EN" : "العربية"}
           </Link>
           <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
-            <Dialog.Trigger className="grid min-h-11 min-w-11 place-items-center rounded-lg border border-line text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:hidden">
-              <span className="sr-only">{locale === "ar" ? "فتح القائمة" : "Open menu"}</span>
+            <Dialog.Trigger className="inline-flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-lg border border-line px-3 text-xs font-semibold text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:hidden">
+              <span>{locale === "ar" ? "القائمة" : "Menu"}</span>
               <span aria-hidden="true" className="grid gap-1.5">
                 <i className="block h-px w-5 bg-current" />
                 <i className="block h-px w-5 bg-current" />
