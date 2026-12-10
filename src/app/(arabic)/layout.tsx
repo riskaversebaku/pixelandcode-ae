@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { DirectionProvider } from "@base-ui/react/direction-provider";
 import "@/app/globals.css";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -66,9 +67,11 @@ export default function ArabicRootLayout({ children }: Readonly<{ children: Reac
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
-        <SiteHeader locale="ar" />
-        <main>{children}</main>
-        <SiteFooter locale="ar" />
+        <DirectionProvider direction="rtl">
+          <SiteHeader locale="ar" />
+          <main>{children}</main>
+          <SiteFooter locale="ar" />
+        </DirectionProvider>
       </body>
     </html>
   );

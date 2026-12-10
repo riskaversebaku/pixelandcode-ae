@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/logo";
 import { EMAIL, GITHUB, LINKEDIN } from "@/lib/site";
-import { localizedPath, ui, type Locale } from "@/lib/i18n";
+import { localizedPath, switchLocalePath, ui, type Locale } from "@/lib/i18n";
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const copy = ui[locale];
@@ -22,6 +22,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <Link href={localizedPath(locale, "/services")}>{copy.nav.services}</Link>
           <Link href={localizedPath(locale, "/portfolio")}>{copy.nav.portfolio}</Link>
           <Link href={localizedPath(locale, "/articles")}>{copy.nav.articles}</Link>
+          <Link href={switchLocalePath(locale, localizedPath(locale, "/portfolio"))}>{locale === "ar" ? "English" : "العربية"}</Link>
         </div>
         <div className="footer-column">
           <span className="footer-label">{copy.footer.social}</span>

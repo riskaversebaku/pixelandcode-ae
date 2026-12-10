@@ -11,8 +11,25 @@ export type Service = {
   deliverables: { ar: string[]; en: string[] };
 };
 
+export type DemoKey =
+  | "booking"
+  | "bracelet"
+  | "vehicle-compare"
+  | "finance-period"
+  | "insurance-cover"
+  | "component-system"
+  | "agent-trace"
+  | "property-approval"
+  | "property-portfolio"
+  | "reliability-lab"
+  | "users-widget"
+  | "crud"
+  | "dvd-rental";
+
 export type Project = {
   slug: string;
+  demoKey: DemoKey;
+  demoTask: { ar: string; en: string };
   kind: "case-study" | "open-source";
   featured: boolean;
   year: string;
@@ -169,7 +186,7 @@ export const services: Service[] = [
   },
 ];
 
-export const projects: Project[] = [
+const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
   {
     slug: "pandora-styling-studio",
     kind: "case-study",
@@ -507,6 +524,105 @@ export const projects: Project[] = [
     visual: "dvd",
   },
 ];
+
+const demoBySlug: Record<string, { demoKey: DemoKey; demoTask: Project["demoTask"] }> = {
+  "questerland-reservation-platform": {
+    demoKey: "booking",
+    demoTask: {
+      ar: "اختر غرفة وتاريخاً، ثم موعداً متاحاً لعرض ملخص الحجز.",
+      en: "Choose a room and date, then select an available time to see the booking summary.",
+    },
+  },
+  "pandora-styling-studio": {
+    demoKey: "bracelet",
+    demoTask: {
+      ar: "أضف أو أزل تعليقات نموذجية لمشاهدة تكوين السوار وعدد القطع.",
+      en: "Add or remove sample charms to see the bracelet composition and item count update.",
+    },
+  },
+  "drivvn-stellantis": {
+    demoKey: "vehicle-compare",
+    demoTask: {
+      ar: "قارن بين سيارتين نموذجيتين واعرف الفروق الرئيسية.",
+      en: "Compare two sample vehicles and inspect their key differences.",
+    },
+  },
+  "novartis-financial-platform": {
+    demoKey: "finance-period",
+    demoTask: {
+      ar: "غيّر الفترة المالية لمقارنة إجمالي الميزانية والإنفاق الفعلي.",
+      en: "Switch the reporting period to compare budget and actual spend.",
+    },
+  },
+  "colonnade-insurance": {
+    demoKey: "insurance-cover",
+    demoTask: {
+      ar: "اختر مستوى تغطية نموذجياً لمراجعة ملخص وثيقة المثال.",
+      en: "Choose a sample coverage level to review the example policy summary.",
+    },
+  },
+  "enterprise-react-platform": {
+    demoKey: "component-system",
+    demoTask: {
+      ar: "غيّر كثافة أحد المكونات وحالته لفحص واجهة النتيجة.",
+      en: "Change a sample component's density and state to inspect the resulting interface.",
+    },
+  },
+  "ai-agent-automation-platform": {
+    demoKey: "agent-trace",
+    demoTask: {
+      ar: "اختر طلباً نموذجياً ثم تابع أي نظام يتولى كل مرحلة.",
+      en: "Choose a sample request and trace which system handles each stage.",
+    },
+  },
+  propertyops: {
+    demoKey: "property-approval",
+    demoTask: {
+      ar: "راجع طلب صيانة خيالياً ثم وافق عليه أو أجّله لمشاهدة الخطوة التالية.",
+      en: "Review a fictional maintenance request, then approve or defer it to see the next step.",
+    },
+  },
+  "estate-intelligence": {
+    demoKey: "property-portfolio",
+    demoTask: {
+      ar: "اختر عقاراً نموذجياً لعرض الإشغال والصيانة والتدفق النقدي.",
+      en: "Select a sample property to inspect occupancy, maintenance and cash flow.",
+    },
+  },
+  "agent-reliability-lab": {
+    demoKey: "reliability-lab",
+    demoTask: {
+      ar: "شغّل سيناريو ثابتاً وقارن القرار المتوقع بقرار الوكيل وتفسيره.",
+      en: "Run a fixed scenario and compare the expected decision with the simulated agent decision.",
+    },
+  },
+  "users-widget": {
+    demoKey: "users-widget",
+    demoTask: {
+      ar: "غيّر فترة التقرير لمشاهدة الإحصاءات والملخص المحدث.",
+      en: "Switch the reporting range to see updated statistics and summary text.",
+    },
+  },
+  "test-crud": {
+    demoKey: "crud",
+    demoTask: {
+      ar: "أضف سجلاً خيالياً أو عدّله أو احذفه، ثم أعد ضبط القائمة.",
+      en: "Add, edit or delete a fictional record, then reset the fixture.",
+    },
+  },
+  "dvd-rental-system": {
+    demoKey: "dvd-rental",
+    demoTask: {
+      ar: "احجز عنواناً نموذجياً ثم أعده وشاهد التوفر يتغير.",
+      en: "Reserve a sample title, then return it and watch availability update.",
+    },
+  },
+};
+
+export const projects: Project[] = projectSeed.map((project) => ({
+  ...project,
+  ...demoBySlug[project.slug],
+}));
 
 export function getLocalized<T>(locale: Locale, value: { ar: T; en: T }): T {
   return value[locale];

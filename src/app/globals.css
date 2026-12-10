@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 :root {
   --ink: #080b14;
   --ink-soft: #101522;
@@ -3306,5 +3310,62 @@ p {
 
   .service-detail-copy ul {
     grid-template-columns: 1fr;
+  }
+}
+
+.pixel-grid {
+  fill: #727a70;
+  opacity: 0.34;
+}
+
+.pixel-glyph {
+  fill: #727a70;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  opacity: 0.14;
+}
+
+.pixel-path {
+  fill: none;
+  stroke: #303430;
+  stroke-width: 1;
+  stroke-dasharray: 3 7;
+}
+
+.pixel-field.is-running .pixel-glyph-one {
+  animation: pixel-settle 7s ease-in-out infinite;
+}
+
+.pixel-field.is-running .pixel-glyph-two {
+  animation: pixel-settle 7s 1.1s ease-in-out infinite;
+}
+
+.pixel-field.is-running .pixel-glyph-three {
+  animation: pixel-settle 7s 2.2s ease-in-out infinite;
+}
+
+@keyframes pixel-settle {
+  0%, 18% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0);
+  }
+  42% {
+    opacity: 0.16;
+  }
+  72% {
+    opacity: 0.2;
+    transform: translate3d(-12px, 10px, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-28px, 16px, 0);
+  }
+}
+
+@media (max-width: 767px), (prefers-reduced-motion: reduce) {
+  .pixel-field .pixel-glyph {
+    animation: none !important;
+    opacity: 0.14;
   }
 }

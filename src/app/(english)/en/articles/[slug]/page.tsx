@@ -23,7 +23,7 @@ export async function generateMetadata({
     title: localizedArticleTitle("en", article),
     description: localizedArticleExcerpt("en", article),
     alternates: {
-      canonical: article.url,
+      canonical: `/en/articles/${slug}`,
       languages: {
         ar: `/articles/${slug}`,
         en: `/en/articles/${slug}`,

@@ -1,82 +1,85 @@
 import Link from "next/link";
-import { CtaBand } from "@/components/cta-band";
 import { Icon } from "@/components/icons";
-import { ProjectVisual } from "@/components/project-visual";
+import { CtaBand } from "@/components/cta-band";
+import { ProjectDemo } from "@/components/project-demo";
 import { getLocalized, type Project } from "@/data/site-content";
 import { localizedPath, type Locale } from "@/lib/i18n";
 
 export function ProjectDetailPage({ locale, project }: { locale: Locale; project: Project }) {
   const isAr = locale === "ar";
   const title = getLocalized(locale, project.title);
+  const hasExternal = Boolean(project.externalUrl);
 
   return (
     <>
-      <section className="project-detail-hero">
-        <div className="shell">
-          <Link className="text-link" href={localizedPath(locale, "/portfolio")}>
-            <Icon name="arrow-up" />{isAr ? "كل الأعمال" : "All projects"}
+      <header className="bg-canvas pb-10 pt-12 sm:pt-16">
+        <div className="mx-auto w-[min(1200px,calc(100%-40px))]">
+          <Link href={localizedPath(locale, "/portfolio")} className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-muted underline decoration-line-strong underline-offset-4 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <span aria-hidden="true" className="rtl:rotate-180">←</span> {isAr ? "كل الأعمال" : "All projects"}
           </Link>
-          <div className="project-detail-meta" style={{ marginTop: 40 }}>
-            <span>{getLocalized(locale, project.category)}</span>
-            <span>{project.client}</span>
-            <span>{project.year}</span>
+          <div className="mt-9 grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-end">
+            <div>
+              <div className="flex flex-wrap gap-3 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
+                <span>{getLocalized(locale, project.category)}</span><span>·</span><span>{project.client}</span><span>·</span><span>{project.year}</span>
+              </div>
+              <h1 className="mt-4 text-[clamp(3rem,7vw,6rem)] font-semibold leading-[1.02] text-ink">{title}</h1>
+            </div>
+            <p className="max-w-xl text-[17px] leading-8 text-muted">{getLocalized(locale, project.description)}</p>
           </div>
-          <h1 className="project-detail-title">{title}</h1>
-          <p className="project-detail-intro">{getLocalized(locale, project.summary)}</p>
-          <div className="project-hero-visual">
-            <ProjectVisual large locale={locale} project={project} />
+          <figure className="mt-10">
+            {project.image ? (
+              <img src={project.image} alt={getLocalized(locale, project.imageAlt)} className="max-h-[680px] w-full rounded-xl border border-line object-cover" />
+            ) : (
+              <div className="grid min-h-72 place-items-center rounded-xl border border-line bg-surface">
+                <span className="px-6 text-center font-mono text-sm uppercase tracking-[0.12em] text-muted">{isAr ? "تصور بصري لمشروع برمجي" : "Clearly labelled software concept"}</span>
+              </div>
+            )}
+          </figure>
+        </div>
+      </header>
+
+      <section id="demo" className="scroll-mt-24 border-y border-line bg-canvas py-10 sm:py-14">
+        <div className="mx-auto w-[min(1200px,calc(100%-40px))]">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-accent">{isAr ? "معاينة تفاعلية" : "Interactive preview"}</p>
+              <h2 className="mt-2 text-2xl font-semibold text-ink">{isAr ? "جرّب الخطوة الأساسية" : "Try the core task"}</h2>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              {project.repositoryUrl && (
+                <a href={project.repositoryUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg border border-line-strong px-4 text-xs font-semibold text-ink hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                  {isAr ? "عرض المستودع ↗" : "View repository ↗"}
+                </a>
+              )}
+              {project.externalUrl && project.externalUrl !== project.repositoryUrl && (
+                <a href={project.externalUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg border border-line-strong px-4 text-xs font-semibold text-ink hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                  {isAr ? "زيارة الموقع ↗" : "Visit live site ↗"}
+                </a>
+              )}
+            </div>
           </div>
+          <ProjectDemo demoKey={project.demoKey} locale={locale} />
+          {!hasExternal && <p className="mt-4 text-xs text-muted">{isAr ? "مشروع خاص · تتوفر معاينة تفاعلية" : "Private project · interactive preview available"}</p>}
         </div>
       </section>
-      <section className="page-section light-page-section">
-        <div className="shell project-detail-grid">
-          <aside className="project-sidebar">
-            <div className="project-sidebar-section">
-              <span className="project-sidebar-label">{isAr ? "الجهة" : "Client"}</span>
-              <span className="project-sidebar-value">{project.client}</span>
-            </div>
-            <div className="project-sidebar-section">
-              <span className="project-sidebar-label">{isAr ? "التصنيف" : "Category"}</span>
-              <span className="project-sidebar-value">{getLocalized(locale, project.category)}</span>
-            </div>
-            <div className="project-sidebar-section">
-              <span className="project-sidebar-label">{isAr ? "التقنيات" : "Technology"}</span>
-              <div className="project-stack">
-                {project.stack.map((item) => <span key={item}>{item}</span>)}
-              </div>
-            </div>
-            {project.repositoryUrl && (
-              <div className="project-sidebar-section">
-                <span className="project-sidebar-label">{isAr ? "المصدر" : "Source"}</span>
-                <a className="text-link" href={project.repositoryUrl} target="_blank" rel="noreferrer">
-                  GitHub <Icon name="arrow" />
-                </a>
-              </div>
-            )}
+
+      <section className="bg-surface py-16 sm:py-20">
+        <div className="mx-auto grid w-[min(1200px,calc(100%-40px))] gap-10 lg:grid-cols-[.55fr_1.45fr] lg:gap-20">
+          <aside className="border-s border-line ps-5">
+            <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted">{isAr ? "نطاق المساهمة" : "Contribution scope"}</p>
+            <p className="mt-3 text-sm leading-6 text-ink">{project.client}</p>
+            <p className="mt-6 font-mono text-[9px] uppercase tracking-[0.14em] text-muted">{isAr ? "التقنيات" : "Technology"}</p>
+            <div className="mt-3 flex flex-wrap gap-1.5">{project.stack.map((item) => <span key={item} className="rounded border border-line px-2 py-1 text-[10px] text-muted">{item}</span>)}</div>
           </aside>
-          <div className="project-main-copy">
-            <h2>{isAr ? "المشروع والمساهمة" : "Project and contribution"}</h2>
-            <p>{getLocalized(locale, project.description)}</p>
-            <h2>{isAr ? "مجالات العمل" : "Work focus"}</h2>
-            <div className="project-highlights">
-              {getLocalized(locale, project.highlights).map((highlight) => (
-                <div className="project-highlight" key={highlight}>
-                  <span><Icon name="check" /></span>
-                  {highlight}
-                </div>
+          <article>
+            <h2 className="text-3xl font-semibold text-ink">{isAr ? "ما بُني ولماذا" : "What was built and why"}</h2>
+            <p className="mt-5 max-w-3xl text-[17px] leading-8 text-muted">{getLocalized(locale, project.description)}</p>
+            <ul className="mt-8 grid list-none gap-3 p-0 sm:grid-cols-2">
+              {getLocalized(locale, project.highlights).map((item) => (
+                <li key={item} className="flex min-h-14 items-center gap-3 rounded-lg border border-line bg-canvas px-4 text-sm text-ink"><span className="grid size-6 shrink-0 place-items-center rounded-full bg-accent text-accent-ink"><Icon name="check" /></span>{item}</li>
               ))}
-            </div>
-            {project.externalUrl && (
-              <div className="project-external">
-                <a className="button button-ghost" href={project.externalUrl} target="_blank" rel="noreferrer">
-                  {project.kind === "open-source"
-                    ? (isAr ? "عرض مستودع GitHub" : "View GitHub repository")
-                    : (isAr ? "زيارة المشروع" : "Visit project")}
-                  <Icon name="arrow" />
-                </a>
-              </div>
-            )}
-          </div>
+            </ul>
+          </article>
         </div>
       </section>
       <CtaBand locale={locale} />

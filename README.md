@@ -5,6 +5,10 @@ Bilingual Arabic/English website for Pixel&Code at
 
 Arabic is the default locale. English pages live under `/en`.
 
+The redesign uses Next.js static export, Tailwind CSS, and Base UI. It includes
+localized interactive previews for all 13 portfolio projects. Every project demo
+is loaded lazily and uses local sample data only.
+
 ## Local development
 
 ```bash
@@ -32,6 +36,21 @@ npm run build
 ```
 
 The static site is exported to `out/`.
+
+## Demo architecture
+
+Project metadata lives in `src/data/site-content.ts`. Each project has a typed
+`demoKey` that maps to a lazy-loaded component in
+`src/components/project-demo.tsx`. Demo components are isolated under
+`src/components/demos/` so loading one project does not load the other twelve.
+
+All demos are simulations. They do not make API calls, bookings, purchases, or
+submissions.
+
+## Visual QA
+
+Reference captures are stored in `docs/screenshots/` and the project-by-project
+checklist is in `docs/redesign-qa.md`.
 
 ## Hosting
 
