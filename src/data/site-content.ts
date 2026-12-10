@@ -51,7 +51,11 @@ export type Project = {
   stack: string[];
   image?: string;
   imageAlt: { ar: string; en: string };
+  imageKind?: "production" | "reference" | "concept" | "contribution";
+  imageFit?: "contain" | "cover";
+  imageBackground?: "light" | "graphite";
   externalUrl?: string;
+  externalLabel?: { ar: string; en: string };
   repositoryUrl?: string;
   visual:
     | "pandora"
@@ -208,8 +212,11 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       en: ["Visual product configuration", "Reusable UI components", "Microfrontend integration", "Responsive product experience"],
     },
     stack: ["React", "TypeScript", "Microfrontends", "E-commerce"],
-    image: "/projects/pandora.jpg",
-    imageAlt: { ar: "واجهة Pandora Styling Studio", en: "Pandora Styling Studio interface" },
+    image: "/projects/pandora-live.jpg",
+    imageAlt: { ar: "منشئ أساور Pandora مع كتالوج التعليقات وتكوين السوار المحدد", en: "Pandora bracelet builder showing the charm catalogue and selected bracelet" },
+    imageKind: "production",
+    imageFit: "contain",
+    imageBackground: "light",
     visual: "pandora",
   },
   {
@@ -229,12 +236,15 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       en: "Designed and developed a focused booking journey connecting customers to available sessions, alongside reservation management and an operational flow built for the venue team.",
     },
     highlights: {
-      ar: ["اختيار الوقت المتاح", "تدفق حجز مبسط", "إدارة الحجوزات", "واجهة متجاوبة"],
-      en: ["Live availability", "Frictionless booking flow", "Reservation management", "Responsive interface"],
+      ar: ["جدول توفر علني", "تدفق حجز مبسط", "إدارة الحجوزات", "واجهة متجاوبة"],
+      en: ["Public availability schedule", "Frictionless booking flow", "Reservation management", "Responsive interface"],
     },
     stack: ["Laravel", "PHP", "JavaScript", "MySQL"],
-    image: "/projects/questerland.jpg",
-    imageAlt: { ar: "واجهة نظام حجوزات Questerland", en: "Questerland reservation interface" },
+    image: "/projects/questerland-schedule.jpg",
+    imageAlt: { ar: "جدول الحجز العلني في Questerland مع اختيار عدد اللاعبين والأيام والمدة والأسعار", en: "Questerland public booking schedule with player count, dates, times and team prices" },
+    imageKind: "production",
+    externalUrl: "https://questerland.cz/unikovy-pokoj-carodejnicka-skola/#rozvrh",
+    externalLabel: { ar: "عرض نظام الحجز المباشر", en: "View live reservation system" },
     visual: "questerland",
   },
   {
@@ -260,6 +270,7 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
     stack: ["React", "TypeScript", "Digital retail", "Enterprise UI"],
     image: "/projects/drivvn.jpg",
     imageAlt: { ar: "واجهة متجر Peugeot الرقمي", en: "Peugeot digital store interface" },
+    imageKind: "contribution",
     visual: "automotive",
   },
   {
@@ -285,6 +296,7 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
     stack: ["React", "TypeScript", "Data visualisation"],
     image: "/projects/novartis.png",
     imageAlt: { ar: "تصور بصري لواجهة تطبيق مالي", en: "Illustrative financial application interface" },
+    imageKind: "concept",
     visual: "finance",
   },
   {
@@ -310,6 +322,7 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
     stack: ["React", "TypeScript", "Insurance UX"],
     image: "/projects/colonnade.png",
     imageAlt: { ar: "واجهة بدء مطالبة تأمين من Colonnade", en: "Colonnade claims registration interface" },
+    imageKind: "reference",
     visual: "insurance",
   },
   {
@@ -386,6 +399,7 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       ar: "منزل حديث يمثل منتج PropertyOps لإدارة العقارات",
       en: "Modern home representing the PropertyOps property management concept",
     },
+    imageKind: "concept",
     visual: "property-ops",
   },
   {
@@ -417,6 +431,7 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       ar: "مساحة معيشة عصرية تمثل لوحة الاستثمار العقاري",
       en: "Contemporary living space representing the real estate investment dashboard",
     },
+    imageKind: "concept",
     visual: "estate-intelligence",
   },
   {
@@ -529,15 +544,15 @@ const demoBySlug: Record<string, { demoKey: DemoKey; demoTask: Project["demoTask
   "questerland-reservation-platform": {
     demoKey: "booking",
     demoTask: {
-      ar: "اختر غرفة وتاريخاً، ثم موعداً متاحاً لعرض ملخص الحجز.",
-      en: "Choose a room and date, then select an available time to see the booking summary.",
+      ar: "اختر حجم الفريق ويوماً وموعداً متاحاً لعرض سعر الفريق بتوقيت براغ.",
+      en: "Choose a team size, day and available time to see the per-team price in Prague-local time.",
     },
   },
   "pandora-styling-studio": {
     demoKey: "bracelet",
     demoTask: {
-      ar: "أضف أو أزل تعليقات نموذجية لمشاهدة تكوين السوار وعدد القطع.",
-      en: "Add or remove sample charms to see the bracelet composition and item count update.",
+      ar: "أضف أو أزل تعليقات نموذجية وشاهد السوار والدرج يتغيران معاً.",
+      en: "Add or remove sample charms and watch both the bracelet and tray update.",
     },
   },
   "drivvn-stellantis": {

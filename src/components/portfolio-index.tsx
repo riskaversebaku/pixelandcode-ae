@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { ProjectDemo } from "@/components/project-demo";
+import { ProjectMedia } from "@/components/project-media";
 import { WorkCard } from "@/components/work-card";
 import { getLocalized, type Project } from "@/data/site-content";
 import { localizedPath, type Locale } from "@/lib/i18n";
@@ -40,24 +41,28 @@ export function PortfolioIndex({ projects, locale }: { projects: Project[]; loca
     <>
       <section className="overflow-hidden rounded-xl border border-line bg-surface">
         <div className="grid lg:grid-cols-[1.05fr_.95fr]">
-          <div className="relative min-h-[320px] overflow-hidden">
-            <img src={featured.image} alt={getLocalized(locale, featured.imageAlt)} className="absolute inset-0 size-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-canvas via-transparent to-transparent" />
-            <span className="absolute start-5 top-5 rounded-md border border-line-strong bg-canvas/80 px-3 py-1.5 font-mono text-[9px] uppercase tracking-[0.14em] text-accent backdrop-blur">
-              {isAr ? "جرّبه الآن" : "Try it now"}
-            </span>
-          </div>
+          <ProjectMedia project={featured} locale={locale} loading="eager" className="p-4 pb-0 sm:p-5 sm:pb-0" />
           <div className="flex flex-col justify-center p-6 sm:p-9">
             <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">{isAr ? "تجربة حجز مميزة" : "Featured booking experience"}</span>
-            <h2 className="mt-4 text-[clamp(2rem,4vw,3.2rem)] font-semibold leading-tight text-ink">{getLocalized(locale, featured.title)}</h2>
+            <h2 className="mt-4 text-[clamp(2rem,4vw,3.2rem)] font-semibold leading-tight text-ink">
+              <Link href={localizedPath(locale, `/portfolio/${featured.slug}`)} className="underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                {getLocalized(locale, featured.title)}
+              </Link>
+            </h2>
             <p className="mt-4 text-[16px] leading-7 text-muted">{isAr ? "جرّب العثور على موعد متاح واختيار الحجز دون مغادرة الصفحة." : "Find an available slot and preview a reservation without leaving this page."}</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <button type="button" onClick={() => setDemoOpen(true)} className="inline-flex min-h-12 items-center gap-2 whitespace-nowrap rounded-lg bg-accent px-5 text-sm font-bold text-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
                 {isAr ? "جرّب حجز موعد" : "Try booking a slot"} <Icon name="arrow" />
               </button>
-              <Link href={localizedPath(locale, `/portfolio/${featured.slug}`)} className="inline-flex min-h-12 items-center rounded-lg border border-line-strong px-5 text-sm font-semibold text-ink hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-                {isAr ? "تفاصيل المشروع" : "Project details"}
-              </Link>
+              {featured.externalUrl ? (
+                <a href={featured.externalUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center rounded-lg border border-line-strong px-5 text-sm font-semibold text-ink hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                  {getLocalized(locale, featured.externalLabel ?? { ar: "زيارة الموقع المباشر", en: "Visit live site" })} ↗
+                </a>
+              ) : (
+                <Link href={localizedPath(locale, `/portfolio/${featured.slug}`)} className="inline-flex min-h-12 items-center rounded-lg border border-line-strong px-5 text-sm font-semibold text-ink hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                  {isAr ? "تفاصيل المشروع" : "Project details"}
+                </Link>
+              )}
             </div>
           </div>
         </div>
@@ -89,8 +94,8 @@ export function PortfolioIndex({ projects, locale }: { projects: Project[]; loca
       </div>
 
       <div className="grid gap-5 md:grid-cols-2">
-        {visible.map((project, index) => (
-          <WorkCard key={project.slug} locale={locale} project={project} featured={index === 0 && filter === "all"} />
+        {visible.map((project) => (
+          <WorkCard key={project.slug} locale={locale} project={project} />
         ))}
       </div>
     </>

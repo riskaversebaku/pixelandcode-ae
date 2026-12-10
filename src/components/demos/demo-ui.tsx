@@ -42,12 +42,13 @@ export function DemoFrame({
 export function DemoButton({
   children,
   active = false,
+  className = "",
   ...props
 }: React.ButtonHTMLAttributes<HTMLButtonElement> & { active?: boolean }) {
   return (
     <button
       {...props}
-      className={`min-h-11 rounded-lg border px-3 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+      className={`min-h-11 rounded-lg border px-3 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${className} ${
         active
           ? "border-accent bg-accent text-accent-ink"
           : "border-line-strong bg-transparent text-ink hover:border-accent"

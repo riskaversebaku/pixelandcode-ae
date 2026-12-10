@@ -64,7 +64,7 @@ export function HomePage({ locale }: { locale: Locale }) {
 
           <div className="relative mx-auto w-full max-w-[490px]">
             <PixelField locale={locale} />
-            <div className="relative z-[1] rounded-xl border border-line-strong bg-surface p-4 shadow-2xl sm:p-5">
+            <div className="relative z-[1] mt-5 rounded-xl border border-line-strong bg-surface/95 p-4 shadow-2xl backdrop-blur-sm sm:p-5 md:mt-28">
               <div className="flex items-center justify-between border-b border-line pb-4">
                 <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted">{isAr ? "سير عمل توضيحي" : "Illustrative workflow"}</span>
                 <span className="rounded border border-line px-2 py-1 font-mono text-[8px] text-muted">PROPERTY OPS</span>

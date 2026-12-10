@@ -19,7 +19,7 @@
   --pink: #ff6fa8;
   --green: #64e8b0;
   --radius: 24px;
-  --shell: min(1240px, calc(100vw - 64px));
+  --shell: min(1200px, calc(100vw - 40px));
 }
 
 * {
@@ -2872,7 +2872,7 @@ p {
 
 @media (max-width: 1100px) {
   :root {
-    --shell: min(100% - 40px, 980px);
+    --shell: min(1200px, calc(100% - 40px));
   }
 
   .main-nav {
@@ -2949,7 +2949,7 @@ p {
 
 @media (max-width: 760px) {
   :root {
-    --shell: calc(100% - 32px);
+    --shell: min(1200px, calc(100% - 40px));
   }
 
   body {
@@ -3314,23 +3314,42 @@ p {
 }
 
 .pixel-grid {
-  fill: #727a70;
-  opacity: 0.34;
+  fill: #9aa197;
+  opacity: 0.42;
+}
+
+.pixel-pixel {
+  transform-box: fill-box;
+  transform-origin: center;
 }
 
 .pixel-glyph {
-  fill: #727a70;
+  fill: #c2fa43;
   font-family: ui-monospace, SFMono-Regular, monospace;
-  font-size: 12px;
+  font-size: 20px;
   letter-spacing: 0.08em;
-  opacity: 0.14;
+  opacity: 0.17;
+  transform-box: fill-box;
+  transform-origin: center;
 }
 
 .pixel-path {
   fill: none;
-  stroke: #303430;
+  stroke: #4a5149;
   stroke-width: 1;
   stroke-dasharray: 3 7;
+}
+
+.pixel-field.is-running .pixel-pixel-0 {
+  animation: pixel-square-a 7s ease-in-out infinite;
+}
+
+.pixel-field.is-running .pixel-pixel-1 {
+  animation: pixel-square-b 7s ease-in-out infinite;
+}
+
+.pixel-field.is-running .pixel-pixel-2 {
+  animation: pixel-square-c 7s ease-in-out infinite;
 }
 
 .pixel-field.is-running .pixel-glyph-one {
@@ -3347,25 +3366,54 @@ p {
 
 @keyframes pixel-settle {
   0%, 18% {
-    opacity: 0;
+    opacity: 0.1;
     transform: translate3d(0, 0, 0);
   }
-  42% {
-    opacity: 0.16;
+  30% {
+    opacity: 0.17;
+    transform: translate3d(-14px, 10px, 0);
+  }
+  52% {
+    opacity: 0.17;
+    transform: translate3d(-18px, 13px, 0);
   }
   72% {
-    opacity: 0.2;
-    transform: translate3d(-12px, 10px, 0);
+    opacity: 0.12;
+    transform: translate3d(-22px, 16px, 0);
   }
   100% {
-    opacity: 0;
-    transform: translate3d(-28px, 16px, 0);
+    opacity: 0.08;
+    transform: translate3d(-24px, 18px, 0);
   }
 }
 
-@media (max-width: 767px), (prefers-reduced-motion: reduce) {
+@keyframes pixel-square-a {
+  0%, 8% { opacity: 0.35; transform: translate3d(0, 0, 0); }
+  30% { opacity: 0.9; transform: translate3d(16px, 9px, 0); }
+  62% { opacity: 0.55; transform: translate3d(8px, 15px, 0); }
+  100% { opacity: 0.28; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes pixel-square-b {
+  0%, 8% { opacity: 0.3; transform: translate3d(0, 0, 0); }
+  30% { opacity: 0.85; transform: translate3d(-13px, 11px, 0); }
+  64% { opacity: 0.5; transform: translate3d(-7px, 16px, 0); }
+  100% { opacity: 0.24; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes pixel-square-c {
+  0%, 8% { opacity: 0.28; transform: translate3d(0, 0, 0); }
+  30% { opacity: 0.8; transform: translate3d(10px, -13px, 0); }
+  66% { opacity: 0.46; transform: translate3d(15px, -8px, 0); }
+  100% { opacity: 0.22; transform: translate3d(0, 0, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pixel-field .pixel-pixel,
   .pixel-field .pixel-glyph {
     animation: none !important;
-    opacity: 0.14;
   }
+
+  .pixel-field .pixel-glyph { opacity: 0.17; }
+  .pixel-field .pixel-grid { opacity: 0.44; }
 }

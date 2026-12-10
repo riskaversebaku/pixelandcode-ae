@@ -17,7 +17,7 @@ type IconProps = {
 
 export function Icon({ name, className }: IconProps) {
   const common = {
-    className,
+    className: className ?? "h-4 w-4 shrink-0",
     viewBox: "0 0 24 24",
     fill: "none",
     stroke: "currentColor",

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { CtaBand } from "@/components/cta-band";
 import { ProjectDemo } from "@/components/project-demo";
+import { ProjectMedia } from "@/components/project-media";
 import { getLocalized, type Project } from "@/data/site-content";
 import { localizedPath, type Locale } from "@/lib/i18n";
 
@@ -26,15 +27,31 @@ export function ProjectDetailPage({ locale, project }: { locale: Locale; project
             </div>
             <p className="max-w-xl text-[17px] leading-8 text-muted">{getLocalized(locale, project.description)}</p>
           </div>
-          <figure className="mt-10">
-            {project.image ? (
-              <img src={project.image} alt={getLocalized(locale, project.imageAlt)} className="max-h-[680px] w-full rounded-xl border border-line object-cover" />
-            ) : (
-              <div className="grid min-h-72 place-items-center rounded-xl border border-line bg-surface">
-                <span className="px-6 text-center font-mono text-sm uppercase tracking-[0.12em] text-muted">{isAr ? "تصور بصري لمشروع برمجي" : "Clearly labelled software concept"}</span>
-              </div>
-            )}
-          </figure>
+          <ProjectMedia project={project} locale={locale} loading="eager" fullSize className="mx-auto mt-10 max-w-[1060px]" />
+          <dl className="mt-8 grid gap-3 border-y border-line py-6 md:grid-cols-3">
+            <div className="px-1 md:border-e md:border-line md:pe-6">
+              <dt className="font-mono text-[9px] uppercase tracking-[0.12em] text-muted">{isAr ? "المساهمة" : "Contribution"}</dt>
+              <dd className="mt-2 text-sm leading-6 text-ink">{getLocalized(locale, project.highlights).slice(0, 2).join(" · ")}</dd>
+            </div>
+            <div className="px-1 md:border-e md:border-line md:px-6">
+              <dt className="font-mono text-[9px] uppercase tracking-[0.12em] text-muted">{isAr ? "جرّبه هنا" : "Try it here"}</dt>
+              <dd className="mt-2 text-sm leading-6 text-ink">{getLocalized(locale, project.demoTask)}</dd>
+            </div>
+            <div className="px-1 md:ps-6">
+              <dt className="font-mono text-[9px] uppercase tracking-[0.12em] text-muted">{isAr ? "المكان العام" : "Public destination"}</dt>
+              <dd className="mt-2 text-sm leading-6 text-ink">
+                {project.externalUrl ? (
+                  <a href={project.externalUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                    {getLocalized(locale, project.externalLabel ?? { ar: "زيارة الموقع المباشر", en: "Visit live site" })} ↗
+                  </a>
+                ) : project.repositoryUrl ? (
+                  <a href={project.repositoryUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                    {isAr ? "عرض المستودع" : "View repository"} ↗
+                  </a>
+                ) : isAr ? "لا يتوفر رابط عام مؤكد؛ تتوفر معاينة محلية." : "No verified public link; an interactive local preview is available."}
+              </dd>
+            </div>
+          </dl>
         </div>
       </header>
 
@@ -53,13 +70,13 @@ export function ProjectDetailPage({ locale, project }: { locale: Locale; project
               )}
               {project.externalUrl && project.externalUrl !== project.repositoryUrl && (
                 <a href={project.externalUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg border border-line-strong px-4 text-xs font-semibold text-ink hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-                  {isAr ? "زيارة الموقع ↗" : "Visit live site ↗"}
+                  {getLocalized(locale, project.externalLabel ?? { ar: "زيارة الموقع", en: "Visit live site" })} ↗
                 </a>
               )}
             </div>
           </div>
           <ProjectDemo demoKey={project.demoKey} locale={locale} />
-          {!hasExternal && <p className="mt-4 text-xs text-muted">{isAr ? "مشروع خاص · تتوفر معاينة تفاعلية" : "Private project · interactive preview available"}</p>}
+          {!hasExternal && <p className="mt-4 text-xs text-muted">{isAr ? "لم يُقدّم رابط عام مؤكد · تتوفر معاينة تفاعلية" : "No verified public link supplied · interactive preview available"}</p>}
         </div>
       </section>
 

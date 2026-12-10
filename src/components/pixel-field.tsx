@@ -19,10 +19,9 @@ export function PixelField({ locale }: { locale: Locale }) {
 
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const phone = window.matchMedia("(max-width: 767px)").matches;
     const preference = window.localStorage.getItem("pixel-motion");
-    setCanAnimate(!reduced && !phone);
-    setEnabled(!reduced && !phone && preference !== "paused");
+    setCanAnimate(!reduced);
+    setEnabled(!reduced && preference !== "paused");
 
     const observer = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { threshold: 0.15 });
     if (fieldRef.current) observer.observe(fieldRef.current);
@@ -43,7 +42,7 @@ export function PixelField({ locale }: { locale: Locale }) {
   }
 
   return (
-    <div ref={fieldRef} className={`pointer-events-none absolute inset-0 overflow-hidden ${enabled && inView && documentVisible ? "is-running" : ""}`}>
+    <div ref={fieldRef} className={`pixel-field pointer-events-none relative h-40 w-full overflow-hidden rounded-xl border border-line bg-[#111411] md:absolute md:inset-0 md:h-auto md:rounded-none md:border-0 md:bg-transparent ${enabled && inView && documentVisible ? "is-running" : ""}`}>
       <svg
         aria-hidden="true"
         focusable="false"
@@ -53,7 +52,15 @@ export function PixelField({ locale }: { locale: Locale }) {
       >
         <g className="pixel-grid">
           {points.map(([x, y], index) => (
-            <circle key={`${x}-${y}`} cx={x} cy={y} r={index % 5 === 0 ? 1.5 : 1} />
+            <rect
+              key={`${x}-${y}`}
+              className={`pixel-pixel pixel-pixel-${index % 3}`}
+              x={x}
+              y={y}
+              width={index % 5 === 0 ? 3.5 : 2.5}
+              height={index % 5 === 0 ? 3.5 : 2.5}
+              style={{ animationDelay: `${-index * 0.19}s` }}
+            />
           ))}
         </g>
         <g className="pixel-glyph pixel-glyph-one">
@@ -71,12 +78,12 @@ export function PixelField({ locale }: { locale: Locale }) {
         <button
           type="button"
           onClick={toggle}
-          aria-pressed={!enabled}
-          className="pointer-events-auto absolute bottom-3 start-3 rounded-md border border-line-strong/80 bg-canvas/80 px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.1em] text-muted backdrop-blur hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          aria-pressed={enabled}
+          className="pointer-events-auto absolute end-3 top-3 z-10 rounded-md border border-line-strong bg-canvas/85 px-3 py-2 text-[9px] font-semibold uppercase tracking-[0.08em] text-muted backdrop-blur hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           {locale === "ar"
             ? enabled ? "إيقاف حركة الخلفية" : "تشغيل حركة الخلفية"
-            : enabled ? "Pause background motion" : "Play background motion"}
+            : enabled ? "Pause background motion" : "Resume background motion"}
         </button>
       )}
     </div>
