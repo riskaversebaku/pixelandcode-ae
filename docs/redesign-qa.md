@@ -57,3 +57,4 @@ separately from the application build.
 - `home-ar-mobile.png`
 - `portfolio-en-desktop.png`
 - `portfolio-ar-desktop.png`
+- `project-pandora-en-desktop.png`

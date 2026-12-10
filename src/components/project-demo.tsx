@@ -84,7 +84,7 @@ export function ProjectDemo({ demoKey, locale }: { demoKey: DemoKey; locale: Loc
   }
 
   return (
-    <DemoErrorBoundary locale={locale} onRetry={() => setSimulatedError(false)}>
+    <DemoErrorBoundary locale={locale} onRetry={() => window.location.reload()}>
       <Suspense fallback={<div className="min-h-64 animate-pulse rounded-xl border border-line bg-surface" aria-label={locale === "ar" ? "جارٍ تحميل المعاينة" : "Loading preview"} />}>
         <Component locale={locale} />
       </Suspense>
