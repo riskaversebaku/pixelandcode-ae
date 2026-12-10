@@ -109,8 +109,8 @@ export function QuesterlandDemo({ locale }: { locale: Locale }) {
             >
               {teamSizes.map((size) => (
                 <label key={size} className="flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-lg border border-line text-sm font-semibold text-ink has-[[data-checked]]:border-accent has-[[data-checked]]:bg-accent has-[[data-checked]]:text-accent-ink">
-                  <Radio.Root value={size} className="sr-only">
-                    <Radio.Indicator />
+                  <Radio.Root value={size} className="grid size-4 place-items-center rounded-full border border-current bg-transparent data-[checked]:bg-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                    <Radio.Indicator className="size-1.5 rounded-full bg-current data-[unchecked]:hidden" />
                   </Radio.Root>
                   <span>{new Intl.NumberFormat(localeTag).format(size)}</span>
                 </label>
