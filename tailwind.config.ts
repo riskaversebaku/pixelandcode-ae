@@ -9,20 +9,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        canvas: "#090a09",
-        surface: "#121412",
-        raised: "#1b1e1b",
-        ink: "#f5f6f2",
-        muted: "#b8bdb5",
-        line: "#303430",
-        "line-strong": "#727a70",
-        accent: "#c2fa43",
-        "accent-ink": "#101309",
+        canvas: "#090909",
+        surface: "#111111",
+        raised: "#191919",
+        ink: "#ffffff",
+        muted: "#a8a8a8",
+        line: "#292929",
+        "line-strong": "#696969",
+        accent: "#ff3b30",
+        "accent-ink": "#090909",
       },
       fontFamily: {
-        sans: ["var(--font-manrope)", "sans-serif"],
-        arabic: ["var(--font-arabic)", "sans-serif"],
-        mono: ["ui-monospace", "SFMono-Regular", "monospace"],
+        sans: ["var(--font-site)", "sans-serif"],
       },
       maxWidth: {
         content: "1200px",

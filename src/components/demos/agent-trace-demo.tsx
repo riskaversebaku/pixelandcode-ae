@@ -42,7 +42,7 @@ export function AgentTraceDemo({ locale }: { locale: Locale }) {
       <div className="mt-5 grid gap-3 sm:grid-cols-3">
         {current.steps.map((item, index) => (
           <div key={item.system} className={`rounded-lg border p-4 ${index <= step ? "border-accent/70 bg-accent/5" : "border-line bg-raised"}`}>
-            <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-accent">{item.system}</span>
+            <span className="text-[10px] uppercase tracking-[0.14em] text-accent">{item.system}</span>
             <p className="mt-2 text-sm text-ink">{item.text[locale]}</p>
           </div>
         ))}

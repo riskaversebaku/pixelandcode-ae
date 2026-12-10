@@ -1,19 +1,19 @@
 <svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="630" fill="#080B14"/>
+  <rect width="1200" height="630" fill="#090909"/>
   <circle cx="990" cy="70" r="330" fill="url(#a)" fill-opacity=".38"/>
   <circle cx="1020" cy="570" r="280" fill="url(#b)" fill-opacity=".28"/>
-  <path d="M0 480C240 400 330 565 590 474C835 388 945 520 1200 395V630H0V480Z" fill="#10152A"/>
+  <path d="M0 480C240 400 330 565 590 474C835 388 945 520 1200 395V630H0V480Z" fill="#21181b"/>
   <g transform="translate(92 86)">
-    <rect width="58" height="58" rx="16" fill="#C6FF4A"/>
-    <path d="M16 17H34C40.6 17 46 22.4 46 29C46 35.6 40.6 41 34 41H16V17Z" fill="#080B14"/>
-    <circle cx="21" cy="29" r="4" fill="#C6FF4A"/>
-    <text x="78" y="40" fill="#F7F8F5" font-family="Arial, sans-serif" font-size="38" font-weight="700">Pixel<tspan fill="#C6FF4A">&amp;</tspan>Code</text>
+    <rect width="58" height="58" rx="16" fill="#ff3b30"/>
+    <path d="M16 17H34C40.6 17 46 22.4 46 29C46 35.6 40.6 41 34 41H16V17Z" fill="#090909"/>
+    <circle cx="21" cy="29" r="4" fill="#ff3b30"/>
+    <text x="78" y="40" fill="#F7F8F5" font-family="Arial, sans-serif" font-size="38" font-weight="700">Pixel<tspan fill="#ff3b30">&amp;</tspan>Code</text>
   </g>
   <text x="92" y="300" fill="#F7F8F5" font-family="Arial, sans-serif" font-size="68" font-weight="700">Intelligent software.</text>
   <text x="92" y="380" fill="#8B96A9" font-family="Arial, sans-serif" font-size="68" font-weight="700">Built to be trusted.</text>
   <text x="94" y="458" fill="#8B96A9" font-family="Arial, sans-serif" font-size="24" letter-spacing="3">AI · PRODUCTS · PLATFORMS · QA</text>
   <defs>
-    <radialGradient id="a" cx=".5" cy=".5" r=".5"><stop stop-color="#7C5CFF"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient>
-    <radialGradient id="b" cx=".5" cy=".5" r=".5"><stop stop-color="#34D5FF"/><stop offset="1" stop-color="#34D5FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="a" cx=".5" cy=".5" r=".5"><stop stop-color="#a6313b"/><stop offset="1" stop-color="#a6313b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx=".5" cy=".5" r=".5"><stop stop-color="#b79189"/><stop offset="1" stop-color="#b79189" stop-opacity="0"/></radialGradient>
   </defs>
 </svg>

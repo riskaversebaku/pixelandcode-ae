@@ -43,7 +43,7 @@ export function PortfolioIndex({ projects, locale }: { projects: Project[]; loca
         <div className="grid lg:grid-cols-[1.05fr_.95fr]">
           <ProjectMedia project={featured} locale={locale} loading="eager" className="p-4 pb-0 sm:p-5 sm:pb-0" />
           <div className="flex flex-col justify-center p-6 sm:p-9">
-            <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">{isAr ? "تجربة حجز مميزة" : "Featured booking experience"}</span>
+            <span className="text-[10px] uppercase tracking-[0.14em] text-muted">{isAr ? "تجربة حجز مميزة" : "Featured booking experience"}</span>
             <h2 className="mt-4 text-[clamp(2rem,4vw,3.2rem)] font-semibold leading-tight text-ink">
               <Link href={localizedPath(locale, `/portfolio/${featured.slug}`)} className="underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
                 {getLocalized(locale, featured.title)}
@@ -90,7 +90,7 @@ export function PortfolioIndex({ projects, locale }: { projects: Project[]; loca
             </button>
           ))}
         </div>
-        <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted">{new Intl.NumberFormat(isAr ? "ar-AE" : "en-GB").format(visible.length)} {isAr ? "مشاريع" : "projects"}</span>
+        <span className="text-[10px] uppercase tracking-[0.12em] text-muted">{new Intl.NumberFormat(isAr ? "ar-AE" : "en-GB").format(visible.length)} {isAr ? "مشاريع" : "projects"}</span>
       </div>
 
       <div className="grid gap-5 md:grid-cols-2">

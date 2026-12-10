@@ -1,13 +1,7 @@
-import { Manrope, Noto_Kufi_Arabic } from "next/font/google";
+import { Noto_Kufi_Arabic } from "next/font/google";
 
-export const manrope = Manrope({
-  subsets: ["latin"],
-  variable: "--font-manrope",
-  display: "swap",
-});
-
-export const notoKufiArabic = Noto_Kufi_Arabic({
-  subsets: ["arabic"],
-  variable: "--font-arabic",
+export const siteFont = Noto_Kufi_Arabic({
+  subsets: ["arabic", "latin"],
+  variable: "--font-site",
   display: "swap",
 });

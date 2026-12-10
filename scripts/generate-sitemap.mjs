@@ -2,28 +2,16 @@ import { readFile, writeFile } from "node:fs/promises";
 
 const baseUrl = "https://pixelandcode.ae";
 const articles = JSON.parse(await readFile("src/data/articles.generated.json", "utf8"));
-const projectSlugs = [
-  "pandora-styling-studio",
-  "questerland-reservation-platform",
-  "drivvn-stellantis",
-  "novartis-financial-platform",
-  "colonnade-insurance",
-  "enterprise-react-platform",
-  "ai-agent-automation-platform",
-  "propertyops",
-  "estate-intelligence",
-  "agent-reliability-lab",
-  "users-widget",
-  "test-crud",
-  "dvd-rental-system",
-];
-
 const routes = [
   ["/", "/en"],
-  ["/services/", "/en/services/"],
   ["/portfolio/", "/en/portfolio/"],
+  ["/services/", "/en/services/"],
+  ["/ai-engineering/", "/en/ai-engineering/"],
+  ["/software-development/", "/en/software-development/"],
+  ["/enterprise-engineering/", "/en/enterprise-engineering/"],
+  ["/about/", "/en/about/"],
+  ["/contact/", "/en/contact/"],
   ["/articles/", "/en/articles/"],
-  ...projectSlugs.map((slug) => [`/portfolio/${slug}/`, `/en/portfolio/${slug}/`]),
   ...articles.map((article) => [`/articles/${article.slug}/`, `/en/articles/${article.slug}/`]),
 ];
 

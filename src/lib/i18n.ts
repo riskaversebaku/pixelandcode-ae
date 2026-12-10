@@ -35,6 +35,7 @@ export const ui = {
       services: "الخدمات",
       portfolio: "الأعمال",
       articles: "المقالات",
+      about: "من نحن",
       contact: "تواصل معنا",
     },
     cta: {
@@ -74,6 +75,7 @@ export const ui = {
       services: "Services",
       portfolio: "Work",
       articles: "Articles",
+      about: "About",
       contact: "Contact",
     },
     cta: {

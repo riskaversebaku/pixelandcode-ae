@@ -23,7 +23,7 @@ export function UsersWidgetDemo({ locale }: { locale: Locale }) {
       <div className="mt-5 grid gap-4 md:grid-cols-[1fr_1.4fr]">
         <div className="rounded-lg border border-line bg-raised p-5"><span className="text-[10px] uppercase tracking-[0.12em] text-muted">{isAr ? "مستخدمون نشطون" : "ACTIVE USERS"}</span><strong className="mt-2 block text-4xl text-ink">{new Intl.NumberFormat(isAr ? "ar-AE" : "en-GB").format(ranges[range])}</strong></div>
         <div className="flex h-36 items-end gap-2 rounded-lg border border-line p-4">
-          {[38, 62, 47, 81, 68, 92, 75, 88, 70, 96].map((height, index) => <span key={index} className="flex-1 rounded-sm bg-gradient-to-t from-accent to-[#7ee7ff]" style={{ height: `${height}%` }} />)}
+          {[38, 62, 47, 81, 68, 92, 75, 88, 70, 96].map((height, index) => <span key={index} className="flex-1 rounded-sm bg-gradient-to-t from-accent/50 to-accent" style={{ height: `${height}%` }} />)}
         </div>
       </div>
       <DemoStatus>{isAr ? "البيانات تجريبية وتتغير محلياً فقط." : "Sample data changes locally only."}</DemoStatus>

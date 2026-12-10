@@ -3,7 +3,7 @@ import { DirectionProvider } from "@base-ui/react/direction-provider";
 import "@/app/globals.css";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { manrope, notoKufiArabic } from "@/lib/fonts";
+import { siteFont } from "@/lib/fonts";
 import { EMAIL, GITHUB, LINKEDIN, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#080b14",
+  themeColor: "#090909",
   colorScheme: "dark",
 };
 
@@ -61,8 +61,8 @@ const organizationSchema = {
 
 export default function ArabicRootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ar" dir="rtl">
-      <body className={`${notoKufiArabic.variable} ${manrope.variable}`}>
+    <html lang="ar" dir="rtl" className={siteFont.variable}>
+      <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}

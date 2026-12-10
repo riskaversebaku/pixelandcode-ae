@@ -1,5 +1,6 @@
+import Link from "next/link";
 import { Icon } from "@/components/icons";
-import { EMAIL } from "@/lib/site";
+import { localizedPath } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 
 export function CtaBand({ locale }: { locale: Locale }) {
@@ -35,10 +36,10 @@ export function CtaBand({ locale }: { locale: Locale }) {
                 ? "شاركنا المشكلة التشغيلية، النظام الحالي، والنتيجة التي تريدها. سنعود إليك بالأسئلة المناسبة والخطوة التالية."
                 : "Share the business problem, your current stack and the outcome that matters. We will respond with the right questions and a sensible next step."}
             </p>
-            <a className="button button-light" href={`mailto:${EMAIL}`}>
+            <Link className="button button-light" href={localizedPath(locale, "/contact")}>
               {locale === "ar" ? "ابدأ المحادثة" : "Start a conversation"}
               <Icon name="arrow" />
-            </a>
+            </Link>
           </div>
         </div>
       </div>

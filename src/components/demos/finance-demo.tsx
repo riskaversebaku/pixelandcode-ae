@@ -30,8 +30,8 @@ export function FinanceDemo({ locale }: { locale: Locale }) {
           ))}
         </div>
         <div className="rounded-lg border border-line bg-raised p-5">
-          <div className="flex justify-between gap-4 text-sm"><span className="text-muted">{isAr ? "الميزانية" : "Budget"}</span><bdi className="font-mono text-ink">EUR {data.budget.toLocaleString("en-GB")}</bdi></div>
-          <div className="mt-3 flex justify-between gap-4 text-sm"><span className="text-muted">{isAr ? "المصروف" : "Actual"}</span><bdi className="font-mono text-ink">EUR {data.actual.toLocaleString("en-GB")}</bdi></div>
+          <div className="flex justify-between gap-4 text-sm"><span className="text-muted">{isAr ? "الميزانية" : "Budget"}</span><bdi className="text-ink">EUR {data.budget.toLocaleString("en-GB")}</bdi></div>
+          <div className="mt-3 flex justify-between gap-4 text-sm"><span className="text-muted">{isAr ? "المصروف" : "Actual"}</span><bdi className="text-ink">EUR {data.actual.toLocaleString("en-GB")}</bdi></div>
           <div className="mt-4 h-3 overflow-hidden rounded-full bg-canvas"><span className="block h-full rounded-full bg-accent" style={{ width: `${Math.round((data.actual / data.budget) * 100)}%` }} /></div>
           <DemoStatus>{isAr ? `تقرير ${data.label.ar} — أرقام خيالية للمعاينة فقط.` : `${data.label.en} report — fictional figures for preview only.`}</DemoStatus>
         </div>

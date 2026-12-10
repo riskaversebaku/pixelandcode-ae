@@ -38,7 +38,7 @@ export function DvdDemo({ locale }: { locale: Locale }) {
       <div className="grid gap-3 sm:grid-cols-3">
         {library.map((item) => (
           <div key={item.id} className="rounded-lg border border-line bg-raised p-4">
-            <div className="mb-6 aspect-[3/4] rounded-md bg-[linear-gradient(145deg,#29312b,#101210)] p-4"><span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">DVD / 0{library.indexOf(item) + 1}</span><h4 className="mt-6 text-2xl font-semibold text-ink">{item.title}</h4></div>
+            <div className="mb-6 aspect-[3/4] rounded-md bg-[linear-gradient(145deg,#29312b,#101210)] p-4"><span className="text-[10px] uppercase tracking-[0.14em] text-muted">DVD / 0{library.indexOf(item) + 1}</span><h4 className="mt-6 text-2xl font-semibold text-ink">{item.title}</h4></div>
             <DemoButton active={item.available} disabled={!item.available} onClick={() => reserve(item.id)}>{item.available ? (isAr ? "احجز" : "Reserve") : (isAr ? "محجوز" : "Reserved")}</DemoButton>
           </div>
         ))}

@@ -30,7 +30,7 @@ export function ComponentSystemDemo({ locale }: { locale: Locale }) {
           </button>
         </div>
       </div>
-      <DemoStatus><bdi dir="ltr" className="font-mono text-xs">density={density} · state={state}</bdi></DemoStatus>
+      <DemoStatus><bdi dir="ltr" className="text-xs">density={density} · state={state}</bdi></DemoStatus>
     </DemoFrame>
   );
 }

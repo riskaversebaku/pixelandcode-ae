@@ -3,7 +3,6 @@ import { CtaBand } from "@/components/cta-band";
 import { Icon } from "@/components/icons";
 import { PageIntro } from "@/components/page-intro";
 import { services } from "@/data/site-content";
-import { EMAIL } from "@/lib/site";
 import { localizedPath, type Locale } from "@/lib/i18n";
 
 export function ServicesPage({ locale }: { locale: Locale }) {
@@ -48,12 +47,26 @@ export function ServicesPage({ locale }: { locale: Locale }) {
             ))}
           </div>
           <div className="button-group" style={{ marginTop: 50, display: "flex", gap: 12, flexWrap: "wrap" }}>
-            <a className="button button-primary" href={`mailto:${EMAIL}`}>
+            <Link className="button button-primary" href={localizedPath(locale, "/contact")}>
               {isAr ? "ناقش مشروعك" : "Discuss a project"}<Icon name="arrow" />
-            </a>
-            <Link className="button button-ghost" href={localizedPath(locale, "/portfolio")}>
-              {isAr ? "استعرض الأعمال" : "Explore our work"}
             </Link>
+          </div>
+        </div>
+      </section>
+      <section className="border-y border-line bg-canvas py-16 sm:py-20">
+        <div className="mx-auto w-[min(1200px,calc(100%-40px))]">
+          <p className="text-[10px] uppercase tracking-[.15em] text-accent">{isAr ? "خبرات متخصصة" : "Specialist expertise"}</p>
+          <h2 className="mt-4 max-w-3xl text-3xl font-semibold text-ink">{isAr ? "استكشف مجالات الهندسة الرئيسية بالتفصيل." : "Explore our core engineering disciplines in detail."}</h2>
+          <div className="mt-8 grid gap-3 md:grid-cols-3">
+            {[
+              ["/ai-engineering", isAr ? "هندسة الذكاء الاصطناعي" : "AI Engineering"],
+              ["/software-development", isAr ? "تطوير البرمجيات" : "Software Development"],
+              ["/enterprise-engineering", isAr ? "هندسة المؤسسات" : "Enterprise Engineering"],
+            ].map(([href, label]) => (
+              <Link key={href} href={localizedPath(locale, href)} className="flex min-h-20 items-center justify-between rounded-lg border border-line bg-raised px-5 text-sm font-semibold text-ink hover:border-accent hover:text-accent">
+                {label}<Icon name="arrow" />
+              </Link>
+            ))}
           </div>
         </div>
       </section>

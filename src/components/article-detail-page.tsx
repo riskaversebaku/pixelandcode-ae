@@ -1,4 +1,5 @@
 import { Icon } from "@/components/icons";
+import { PixelField } from "@/components/pixel-field";
 import type { Article, ArticleBlock } from "@/data/article-meta";
 import {
   articleCategory,
@@ -24,7 +25,8 @@ export function ArticleDetailPage({ locale, article }: { locale: Locale; article
 
   return (
     <>
-      <header className="article-detail-header">
+      <header className="motion-hero article-detail-header">
+        <PixelField />
         <div className="shell">
           <Link className="text-link" href={localizedPath(locale, "/articles")}>
             <Icon name="arrow-up" />{isAr ? "كل المقالات" : "All articles"}

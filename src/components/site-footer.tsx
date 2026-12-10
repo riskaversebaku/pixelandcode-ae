@@ -32,9 +32,11 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         </div>
         <div className="footer-column">
           <span className="footer-label">{copy.footer.company}</span>
-          <Link href={localizedPath(locale, "/services")}>{copy.nav.services}</Link>
           <Link href={localizedPath(locale, "/portfolio")}>{copy.nav.portfolio}</Link>
+          <Link href={localizedPath(locale, "/services")}>{copy.nav.services}</Link>
           <Link href={localizedPath(locale, "/articles")}>{copy.nav.articles}</Link>
+          <Link href={localizedPath(locale, "/about")}>{copy.nav.about}</Link>
+          <Link href={localizedPath(locale, "/contact")}>{copy.nav.contact}</Link>
           <Link href={alternatePath} onClick={switchLanguage}>{locale === "ar" ? "English" : "العربية"}</Link>
         </div>
         <div className="footer-column">

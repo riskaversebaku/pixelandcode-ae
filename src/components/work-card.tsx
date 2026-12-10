@@ -20,7 +20,7 @@ export function WorkCard({
     <article className={`group grid overflow-hidden rounded-xl border border-line bg-surface ${featured ? "md:grid-cols-[1.15fr_.85fr]" : ""}`}>
       <ProjectMedia project={project} locale={locale} loading={featured ? "eager" : "lazy"} className="self-start p-3 pb-0 sm:p-4 sm:pb-0" />
       <div className="flex min-h-64 flex-col p-6 md:p-8">
-        <div className="flex items-center justify-between gap-3 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
+        <div className="flex items-center justify-between gap-3 text-[9px] uppercase tracking-[0.12em] text-muted">
           <span>{getLocalized(locale, project.category)}</span>
           <span>{project.year}</span>
         </div>

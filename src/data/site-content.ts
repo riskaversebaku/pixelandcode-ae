@@ -32,6 +32,7 @@ export type Project = {
   demoTask: { ar: string; en: string };
   kind: "case-study" | "open-source";
   featured: boolean;
+  showDemo?: boolean;
   year: string;
   category: {
     ar:
@@ -44,16 +45,25 @@ export type Project = {
     en: "AI" | "Digital products" | "Enterprise" | "E-commerce" | "Real estate" | "Open source";
   };
   client: string;
+  attribution?: { ar: string; en: string };
   title: { ar: string; en: string };
   summary: { ar: string; en: string };
   description: { ar: string; en: string };
+  aiIntegration?: { ar: string; en: string };
+  caseStudy?: {
+    context: { ar: string; en: string };
+    challenge: { ar: string; en: string };
+    solution: { ar: string; en: string };
+  };
+  architecture?: Array<{
+    name: { ar: string; en: string };
+    description: { ar: string; en: string };
+  }>;
   highlights: { ar: string[]; en: string[] };
   stack: string[];
   image?: string;
   imageAlt: { ar: string; en: string };
   imageKind?: "production" | "reference" | "concept" | "contribution";
-  imageFit?: "contain" | "cover";
-  imageBackground?: "light" | "graphite";
   externalUrl?: string;
   externalLabel?: { ar: string; en: string };
   repositoryUrl?: string;
@@ -132,60 +142,60 @@ export const services: Service[] = [
     },
   },
   {
-    id: "saas",
+    id: "enterprise-frontend",
     number: "04",
     icon: "platform",
     accent: "violet",
-    eyebrow: { ar: "منصات SaaS", en: "SaaS platforms" },
+    eyebrow: { ar: "هندسة واجهات المؤسسات", en: "Enterprise frontend engineering" },
     title: {
-      ar: "من أول إصدار إلى منصة قابلة للتوسع",
-      en: "From first release to a platform that scales",
+      ar: "واجهات مؤسسية قابلة للصيانة والتوسع",
+      en: "Enterprise interfaces built to evolve",
     },
     description: {
-      ar: "نبني منتجات اشتراك وبيانات متعددة المستأجرين وأدوار وصلاحيات وتحليلات، بأساس تقني لا يحتاج إلى إعادة كتابته لاحقاً.",
-      en: "We build subscription products with multi-tenant data, roles, permissions and analytics on a technical foundation that can evolve.",
+      ar: "ندعم الفرق في هندسة وتحديث تطبيقات React وNext.js وTypeScript المعقدة، مع مكونات قابلة لإعادة الاستخدام وأداء ووصول واختبارات عملية.",
+      en: "We help teams architect and modernize complex React, Next.js and TypeScript applications with reusable systems, performance, accessibility and practical testing.",
     },
     deliverables: {
-      ar: ["بنية متعددة المستأجرين", "اشتراكات وفوترة", "صلاحيات وأدوار", "تحليلات تشغيلية"],
-      en: ["Multi-tenant architecture", "Subscriptions and billing", "Roles and permissions", "Operational analytics"],
+      ar: ["هندسة وتحديث الواجهات", "أنظمة تصميم ومكونات", "إدارة الحالة والبيانات", "أداء ووصول واختبارات"],
+      en: ["Frontend architecture and modernization", "Design systems and components", "State and server-state management", "Performance, accessibility and testing"],
     },
   },
   {
-    id: "experience",
+    id: "web-platforms",
     number: "05",
     icon: "cloud",
     accent: "pink",
-    eyebrow: { ar: "تجربة وواجهات", en: "Experience engineering" },
+    eyebrow: { ar: "تطوير الويب والمنصات", en: "Web development and platforms" },
     title: {
-      ar: "تصميم يوضح القيمة ويجعل الاستخدام أسهل",
-      en: "Interfaces that make complex products feel clear",
+      ar: "تجارب رقمية مصممة للأداء",
+      en: "Digital experiences designed to perform",
     },
     description: {
-      ar: "نصمم أنظمة تصميم وواجهات سريعة ومتاحة، ونربط الجمال بالوضوح والوصول وSEO دون التضحية بالأداء.",
-      en: "We create accessible, fast interfaces and design systems where visual craft supports clarity, performance and SEO.",
+      ar: "نطور مواقع شركات ومنصات أعمال وتجارب تجارة إلكترونية عالية الجودة، تجمع التصميم الواضح بالتكامل والأداء وSEO.",
+      en: "We build premium corporate sites, business platforms and e-commerce experiences that combine design quality with integration, performance and SEO.",
     },
     deliverables: {
-      ar: ["أنظمة تصميم", "تجربة استخدام", "أداء وCore Web Vitals", "وصول وSEO تقني"],
-      en: ["Design systems", "UX and prototyping", "Core Web Vitals", "Accessibility and technical SEO"],
+      ar: ["مواقع ومنصات مخصصة", "تجارة إلكترونية", "واجهات متجاوبة ومتاحة", "تكاملات وSEO تقني"],
+      en: ["Custom websites and platforms", "E-commerce experiences", "Responsive accessible interfaces", "Integrations and technical SEO"],
     },
   },
   {
-    id: "quality",
+    id: "consulting",
     number: "06",
     icon: "quality",
     accent: "green",
-    eyebrow: { ar: "جودة وإطلاق", en: "Quality and launch" },
+    eyebrow: { ar: "هندسة مخصصة واستشارات", en: "Dedicated engineering and consulting" },
     title: {
-      ar: "ثقة عند الإطلاق، لا بعده",
-      en: "Confidence at release time, not after",
+      ar: "خبرة هندسية حين يحتاجها فريقك",
+      en: "Engineering expertise when you need it",
     },
     description: {
-      ar: "نغطي المسارات الحرجة باختبارات عملية ونراقب الإصدار بعد النشر، حتى تصل الميزات الجديدة دون مفاجآت في الإنتاج.",
-      en: "We cover critical journeys with practical tests, release checks and production monitoring so new features ship without surprises.",
+      ar: "ندعم الفرق الحالية في الاكتشاف والتخطيط والهندسة والتجارب الأولية للذكاء الاصطناعي والتنفيذ المحدد، ضمن تعاون مرن يقوده مهندس أول.",
+      en: "We support existing teams with discovery, planning, architecture, AI feasibility work and scoped delivery through flexible senior-led collaboration.",
     },
     deliverables: {
-      ar: ["اختبارات Playwright", "اختبارات API", "خطط إطلاق", "مراقبة الإنتاج"],
-      en: ["Playwright test suites", "API checks", "Release plans", "Production monitoring"],
+      ar: ["اكتشاف وتخطيط تقني", "دعم هندسي متخصص", "إثباتات مفهوم", "مشاريع محددة أو شراكات مستمرة"],
+      en: ["Technical discovery and planning", "Specialist engineering capacity", "Proofs of concept", "Scoped projects or ongoing partnerships"],
     },
   },
 ];
@@ -195,28 +205,79 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
     slug: "pandora-styling-studio",
     kind: "case-study",
     featured: true,
+    showDemo: false,
     year: "2024",
     category: { ar: "تجارة إلكترونية", en: "E-commerce" },
     client: "Pandora",
+    attribution: {
+      ar: "خبرة مهنية للمؤسس · لا تمثل عميلاً مباشراً لـ PIXEL & CODE",
+      en: "Founder professional experience · not presented as a direct PIXEL & CODE client",
+    },
     title: { ar: "Pandora Styling Studio", en: "Pandora Styling Studio" },
     summary: {
-      ar: "تجربة تفاعلية لبناء الأساور تتيح للعملاء اكتشاف التصاميم وتخصيصها بصرياً.",
-      en: "An interactive bracelet builder that lets customers explore and personalise their own combinations.",
+      ar: "تجربة تجارة إلكترونية لبناء أساور Pandora بصرياً، مع عرض ثنائي وثلاثي الأبعاد وأسعار وعروض مباشرة وإضافة التصميم كاملاً إلى السلة.",
+      en: "Pandora's visual bracelet-customization experience with 2D and interactive 3D views, live pricing, promotions and whole-design add to bag.",
     },
     description: {
-      ar: "ساهمت في تطوير واجهات React وTypeScript وبنية microfrontend قابلة لإعادة الاستخدام، مع ربط بيانات المنتجات وتجربة متجاوبة داخل منظومة Pandora للتجارة الإلكترونية.",
-      en: "Contributed React and TypeScript interfaces, reusable microfrontend architecture, product-data integration and responsive experiences within Pandora's e-commerce ecosystem.",
+      ar: "ساهمت في Styling Studio كواجهة microfrontend مستقلة تُحمّل عبر Module Federation داخل متاجر Pandora. تجمع التجربة اختيار السوار والبحث عن التعليقات وترتيبها بالسحب، والتصيير ثنائي وثلاثي الأبعاد، والأسعار والعروض الخاصة بكل سوق، وإضافة التكوين كاملاً إلى السلة. يدعمها BFF عبر Modern.js يربط طبقة التجارة وبيانات المنتجات والبحث والمحتوى والأصول ثلاثية الأبعاد.",
+      en: "Contributed to Styling Studio as an independently deployed microfrontend loaded through Module Federation across Pandora storefronts. The experience combines bracelet selection, charm search and drag reordering, 2D/3D visualization, market-aware pricing and promotions, and whole-design add to bag. A Modern.js BFF connects it to commerce, product, search, content and 3D-asset services.",
+    },
+    aiIntegration: {
+      ar: "لم يكن نموذج ذكاء اصطناعي ضمن نطاق المنتج. تعتمد التجربة على بيانات الكتالوج المنظمة وقواعد التكوين والبحث والتسعير والعروض.",
+      en: "No AI model was part of the product scope. The experience is driven by structured catalogue data, composition rules, search, pricing and promotion services.",
+    },
+    caseStudy: {
+      context: {
+        ar: "يتيح Styling Studio للعملاء اختيار سوار وإضافة التعليقات وترتيبها ومشاهدة التصميم ثنائي أو ثلاثي الأبعاد مع أسعار وعروض دقيقة لكل سوق، ثم إضافة التصميم كاملاً إلى السلة.",
+        en: "Styling Studio lets customers choose a bracelet, add and reorder charms, inspect the design in 2D or interactive 3D with market-accurate pricing and promotions, then add the complete composition to bag.",
+      },
+      challenge: {
+        ar: "كان المطلوب تقديم تجربة تخصيص غنية تعمل داخل عدة متاجر وواجهات مضيفة، مع الحفاظ على أداء العرض ثلاثي الأبعاد، وقواعد التجارة لكل سوق، والوصولية، والتكامل دون ربط المنتج بمضيف واحد.",
+        en: "The challenge was delivering a rich configurator across multiple storefront hosts while preserving 3D performance, market-specific commerce rules, accessibility and integration without coupling the product to one host.",
+      },
+      solution: {
+        ar: "تم فصل التجربة كواجهة Module Federation مع حالة عميل وخادم مستقلة، وتحميل كسول للعرض ثلاثي الأبعاد، وBFF موحّد للمنتجات والبحث والأسعار والعروض والسلة والترجمات والأصول.",
+        en: "The solution separates the experience as a Module Federation remote with dedicated client and server state, lazy-loaded 3D rendering, and a BFF for products, search, pricing, promotions, baskets, translations and assets.",
+      },
     },
     highlights: {
-      ar: ["تكوين المنتج بصرياً", "مكونات واجهة قابلة لإعادة الاستخدام", "تكامل microfrontend", "تجربة متجاوبة"],
-      en: ["Visual product configuration", "Reusable UI components", "Microfrontend integration", "Responsive product experience"],
+      ar: ["تخصيص ثنائي وثلاثي الأبعاد", "أسعار وعروض مباشرة", "بحث وترتيب التعليقات", "إضافة التصميم كاملاً إلى السلة"],
+      en: ["2D and interactive 3D customization", "Live pricing and promotions", "Charm search and reordering", "Whole-design add to bag"],
     },
-    stack: ["React", "TypeScript", "Microfrontends", "E-commerce"],
+    stack: ["React 18", "TypeScript", "Node.js", "TanStack Query", "Three.js", "Tailwind CSS", "Framer Motion", "Docker"],
+    architecture: [
+      {
+        name: { ar: "التكامل مع المتجر", en: "Storefront integration" },
+        description: {
+          ar: "واجهة مستقلة تُحمّل عبر Module Federation داخل PWA وواجهات Spark، وتتواصل مع المضيف عبر أحداث PCP وعقود واضحة.",
+          en: "An independently deployed Module Federation remote loaded by PWA and Spark storefronts, communicating through PCP events and explicit host contracts.",
+        },
+      },
+      {
+        name: { ar: "تجربة Styling Studio", en: "Styling Studio experience" },
+        description: {
+          ar: "React 18 مع Zustand وTanStack Query والبحث الافتراضي والسحب باللمس، إضافة إلى عرض DOM ثنائي الأبعاد وThree.js ثلاثي الأبعاد.",
+          en: "React 18 with Zustand, TanStack Query, virtualized discovery and touch drag-and-drop, plus DOM-based 2D and Three.js-powered 3D visualization.",
+        },
+      },
+      {
+        name: { ar: "واجهة BFF", en: "Backend for frontend" },
+        description: {
+          ar: "خادم Modern.js للمنتجات والبحث والتكوين والأسعار والعروض والسلال والترجمات والأصول ثلاثية الأبعاد، مع تحقق وتخزين مؤقت ومراقبة.",
+          en: "A Modern.js BFF for products, search, compositions, pricing, promotions, baskets, translations and 3D assets, with validation, caching and observability.",
+        },
+      },
+      {
+        name: { ar: "منظومة التجارة", en: "Commerce ecosystem" },
+        description: {
+          ar: "تكامل مع DOL وSalesforce Commerce وBloomreach وAmplience وLaunchDarkly وTealium وNew Relic عبر بوابة Kong.",
+          en: "Integration with DOL, Salesforce Commerce, Bloomreach, Amplience, LaunchDarkly, Tealium and New Relic through the Kong gateway.",
+        },
+      },
+    ],
     image: "/projects/pandora-live.jpg",
     imageAlt: { ar: "منشئ أساور Pandora مع كتالوج التعليقات وتكوين السوار المحدد", en: "Pandora bracelet builder showing the charm catalogue and selected bracelet" },
     imageKind: "production",
-    imageFit: "contain",
-    imageBackground: "light",
     visual: "pandora",
   },
   {
@@ -226,20 +287,68 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
     year: "2024",
     category: { ar: "منتجات رقمية", en: "Digital products" },
     client: "Questerland",
-    title: { ar: "نظام حجوزات Questerland", en: "Questerland Reservation System" },
+    title: { ar: "منصة حجوزات وتشغيل Questerland", en: "Questerland Reservation & Operations Platform" },
     summary: {
-      ar: "منصة حجز لصالة ألعاب واقع افتراضي في براغ، تغطي التوفر واختيار الوقت وإدارة الحجوزات.",
-      en: "An online booking platform for a Prague escape-room venue, covering availability, time slots and reservations.",
+      ar: "منظومة متكاملة للحجز وتشغيل صالة ألعاب الهروب، تربط تجربة العميل بالجدولة والطلبات والصور وأدوات الفريق الداخلية.",
+      en: "An integrated booking and venue-operations platform connecting the customer journey with schedules, orders, photos and internal team tools.",
     },
     description: {
-      ar: "صممت وطورت تجربة حجز واضحة لربط العملاء بالمواعيد المتاحة، مع إدارة الحجوزات وتدفق تشغيلي يناسب فريق الصالة.",
-      en: "Designed and developed a focused booking journey connecting customers to available sessions, alongside reservation management and an operational flow built for the venue team.",
+      ar: "طورت منظومة متعددة التطبيقات تضم واجهات React مدمجة داخل WordPress، وواجهة API عبر Express، ووحدات Odoo 18 للحجوزات وأعياد الميلاد والتقارير وإدارة الموظفين، إلى جانب أدوات Laravel التشغيلية القائمة. تغطي المنظومة الحجوزات العامة والجماعية، وعروض أعياد الميلاد، والإلغاء، ومشاركة الطلب، وصور العملاء، والجداول والحجوزات المحجوبة.",
+      en: "Built a multi-application platform spanning React microfrontends embedded in WordPress, an Express API, Odoo 18 modules for reservations, birthdays, reporting and staff management, plus the established Laravel operations tools. The system covers public and group bookings, birthday quotes and orders, cancellation, share links, customer photos, schedules and operational blockings.",
     },
+    aiIntegration: {
+      ar: "لا يستخدم تدفق الإنتاج الحالي نموذج ذكاء اصطناعي. توفر بيانات الحجز أساساً نظيفاً للتنبؤ بالطلب ودعم الحجز المساعد مستقبلاً.",
+      en: "The current production flow does not use an AI model. Its reservation data provides a clean foundation for future demand forecasting and assisted booking support.",
+    },
+    caseStudy: {
+      context: {
+        ar: "تخدم المنظومة جلسات مدتها 60 دقيقة لفرق من 2 إلى 5 لاعبين، مع توفر التجربة باللغتين التشيكية والإنجليزية وتسعير على مستوى الفريق، إضافة إلى حجوزات المجموعات وأعياد الميلاد.",
+        en: "The platform supports 60-minute sessions for teams of 2–5 players, CZ/EN availability and team-level pricing, alongside group reservations and birthday experiences.",
+      },
+      challenge: {
+        ar: "كان التحدي هو توحيد تجربة عميل مستضافة داخل WordPress مع قواعد توفر وتسعير وإلغاء معقدة، وفي الوقت نفسه تزويد فريق الصالة بأدوات تشغيل وتقارير وصلاحيات دون ربط الواجهة العامة مباشرة بالنظام الداخلي.",
+        en: "The challenge was unifying a WordPress-hosted customer experience with complex availability, pricing and cancellation rules while giving venue staff operational, reporting and permission tools without coupling the public UI directly to the back office.",
+      },
+      solution: {
+        ar: "تفصل البنية واجهات React المصغرة عن طبقة API وعن Odoo، مع مكوّن WordPress مخصص للعزل والتحميل، وعقود API للتحقق والتوفر والعروض والطلبات، ووحدات Odoo أصلية للتشغيل اليومي.",
+        en: "The architecture separates React microfrontends, the API layer and Odoo, using a dedicated WordPress integration plugin, validated contracts for availability, quotes and orders, and native Odoo modules for daily operations.",
+      },
+    },
+    architecture: [
+      {
+        name: { ar: "تجربة العميل", en: "Customer experience" },
+        description: {
+          ar: "واجهات React وTypeScript للحجز وأعياد الميلاد وصور العملاء، تُحمّل كواجهات مصغرة داخل WordPress مع عزل Shadow DOM.",
+          en: "React and TypeScript reservation, birthday and customer-photo microfrontends embedded in WordPress with Shadow DOM isolation.",
+        },
+      },
+      {
+        name: { ar: "واجهة API", en: "API layer" },
+        description: {
+          ar: "خدمة Express للتحقق من الطلبات والتوفر والأسعار والطلبات والإلغاء وروابط المشاركة وتنزيل الصور.",
+          en: "An Express service handling validation, availability, quotes, orders, cancellation, share links and photo delivery.",
+        },
+      },
+      {
+        name: { ar: "العمليات", en: "Operations" },
+        description: {
+          ar: "وحدات Odoo 18 للحجوزات وطلبات أعياد الميلاد والكتالوج والتقارير والفوترة وصلاحيات الموظفين وإدارة إصدارات الواجهات.",
+          en: "Odoo 18 modules for reservations, birthday orders, catalogue, reports, invoicing, staff permissions and microfrontend release management.",
+        },
+      },
+      {
+        name: { ar: "الأدوات القائمة", en: "Established tooling" },
+        description: {
+          ar: "لوحة Laravel لإدارة الجداول والحجوزات المحجوبة والمخزون والشهادات والتقارير والصور وتكامل Telegram.",
+          en: "A Laravel operations console for schedules, blockings, inventory, certificates, reports, photos and Telegram integration.",
+        },
+      },
+    ],
     highlights: {
-      ar: ["جدول توفر علني", "تدفق حجز مبسط", "إدارة الحجوزات", "واجهة متجاوبة"],
-      en: ["Public availability schedule", "Frictionless booking flow", "Reservation management", "Responsive interface"],
+      ar: ["حجوزات عامة وجماعية", "عروض وطلبات أعياد الميلاد", "العمليات والتقارير", "واجهات مصغرة داخل WordPress"],
+      en: ["Public and group reservations", "Birthday quotes and orders", "Operations and reporting", "WordPress microfrontend delivery"],
     },
-    stack: ["Laravel", "PHP", "JavaScript", "MySQL"],
+    stack: ["React 18", "TypeScript", "Express", "Node.js", "Odoo 18", "PostgreSQL", "WordPress", "Laravel"],
     image: "/projects/questerland-schedule.jpg",
     imageAlt: { ar: "جدول الحجز العلني في Questerland مع اختيار عدد اللاعبين والأيام والمدة والأسعار", en: "Questerland public booking schedule with player count, dates, times and team prices" },
     imageKind: "production",
@@ -280,6 +389,10 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
     year: "2023",
     category: { ar: "مؤسسات", en: "Enterprise" },
     client: "Novartis",
+    attribution: {
+      ar: "خبرة مهنية للمؤسس · لا تمثل عميلاً مباشراً لـ PIXEL & CODE",
+      en: "Founder professional experience · not presented as a direct PIXEL & CODE client",
+    },
     title: { ar: "تطبيق مالي داخلي", en: "Internal Financial Application" },
     summary: {
       ar: "مساهمة في تطبيق مالي داخلي ضمن فريق مشروع مؤسسي كبير.",
@@ -294,7 +407,6 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       en: ["Dense financial interfaces", "Clear information hierarchy", "Enterprise delivery", "Sensitive data"],
     },
     stack: ["React", "TypeScript", "Data visualisation"],
-    image: "/projects/novartis.png",
     imageAlt: { ar: "تصور بصري لواجهة تطبيق مالي", en: "Illustrative financial application interface" },
     imageKind: "concept",
     visual: "finance",
@@ -365,6 +477,10 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       ar: "أدوات وظيفية محددة، وصول قائم على الصلاحيات، بوابات موافقة بشرية، وسجلات كاملة لكل خطوة واستدعاء، بدلاً من روبوت محادثة معزول.",
       en: "Explicit tools, permission-aware access, human approval gates and complete logs for each reasoning step and tool call, instead of an isolated chatbot.",
     },
+    aiIntegration: {
+      ar: "طبقة أساسية للمنتج تشمل تنسيق النماذج اللغوية، واستدعاء الأدوات، والوصول حسب الصلاحيات، والموافقات البشرية، والتنفيذ القابل للتتبع.",
+      en: "A core product layer covering LLM orchestration, tool calling, permission-aware access, human approvals and traceable execution.",
+    },
     highlights: {
       ar: ["وكلاء متعددو الخطوات", "تكامل CRM وERP", "موافقات بشرية", "تحكم في الكلفة والتتبع"],
       en: ["Multi-step agents", "CRM and ERP integration", "Human approval gates", "Cost and audit controls"],
@@ -394,10 +510,9 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       en: ["Intelligent maintenance requests", "Policies and human approvals", "Full action history", "Integration with existing systems"],
     },
     stack: ["Next.js", "TypeScript", "OpenTelemetry", "Zod", "SQLite"],
-    image: "/projects/real-estate-modern.jpg",
     imageAlt: {
-      ar: "منزل حديث يمثل منتج PropertyOps لإدارة العقارات",
-      en: "Modern home representing the PropertyOps property management concept",
+      ar: "معاينة طلب الصيانة والموافقة عليه",
+      en: "Maintenance request and approval preview",
     },
     imageKind: "concept",
     visual: "property-ops",
@@ -426,10 +541,9 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       en: ["Asset comparison", "Occupancy and renewals", "Cash-flow visibility", "Responsive experience"],
     },
     stack: ["React", "TypeScript", "Data visualisation", "Product design"],
-    image: "/projects/real-estate-interior.jpg",
     imageAlt: {
-      ar: "مساحة معيشة عصرية تمثل لوحة الاستثمار العقاري",
-      en: "Contemporary living space representing the real estate investment dashboard",
+      ar: "معاينة مؤشرات المحفظة العقارية",
+      en: "Property portfolio metrics preview",
     },
     imageKind: "concept",
     visual: "estate-intelligence",
@@ -551,8 +665,8 @@ const demoBySlug: Record<string, { demoKey: DemoKey; demoTask: Project["demoTask
   "pandora-styling-studio": {
     demoKey: "bracelet",
     demoTask: {
-      ar: "أضف أو أزل تعليقات نموذجية وشاهد السوار والدرج يتغيران معاً.",
-      en: "Add or remove sample charms and watch both the bracelet and tray update.",
+      ar: "ابحث عن تعليق، وغيّر العرض بين ثنائي وثلاثي الأبعاد، ورتب التكوين، ثم عاين إضافته إلى السلة.",
+      en: "Find a charm, switch between 2D and 3D, reorder the composition and preview adding it to bag.",
     },
   },
   "drivvn-stellantis": {

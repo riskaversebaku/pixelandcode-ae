@@ -18,9 +18,9 @@ export function ReliabilityDemo({ locale }: { locale: Locale }) {
     >
       <div key={resetKey} className="grid gap-4 md:grid-cols-2">
         <div className="rounded-lg border border-line bg-raised p-5">
-          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">TRACE / 8F3A</span>
+          <span className="text-[10px] uppercase tracking-[0.14em] text-muted">TRACE / 8F3A</span>
           <p className="mt-3 text-sm leading-6 text-ink">{isAr ? "طلب استرداد لطلب تم تسليمه منذ 45 يوماً." : "A refund request for an order delivered 45 days ago."}</p>
-          <div className="mt-4 rounded-lg bg-canvas p-3 font-mono text-xs text-muted"><div>tool_calls: 3 · errors: 0</div><div>execution: <span className="text-accent">success</span></div></div>
+          <div className="mt-4 rounded-lg bg-canvas p-3 text-xs text-muted"><div>tool_calls: 3 · errors: 0</div><div>execution: <span className="text-accent">success</span></div></div>
         </div>
         <div className="flex flex-col justify-center rounded-lg border border-line p-5">
           {!ran ? <DemoButton active onClick={() => setRan(true)}>{isAr ? "تشغيل السيناريو" : "Run scenario"}</DemoButton> : (

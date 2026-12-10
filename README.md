@@ -6,8 +6,21 @@ Bilingual Arabic/English website for Pixel&Code at
 Arabic is the default locale. English pages live under `/en`.
 
 The redesign uses Next.js static export, Tailwind CSS, and Base UI. It includes
-localized interactive previews for all 13 portfolio projects. Every project demo
-is loaded lazily and uses local sample data only.
+bilingual corporate, capability, portfolio, case-study, article and contact pages.
+
+Both locales use Noto Kufi Arabic, including its Latin glyphs, for all site UI.
+Use size and weight for hierarchy rather than introducing a separate display or label font.
+The shared visual system uses warm black, ivory and a red accent. The moving
+gradient, pixels and code sit behind each page's hero content (not in a separate
+banner). The code texture uses one repeating SVG layer with a few typing overlays;
+small screens keep the texture static, and reduced-motion preferences disable motion.
+The homepage selected-work section is text-led: use typographic company marks,
+project context, technology and factual AI-integration status instead of screenshots.
+The bilingual `/portfolio/` page follows the same system, and project detail pages
+lead with contribution, technology, AI status and verified case-study context.
+Portfolio listings and case-study headers intentionally avoid screenshots. Project
+detail pages can include an interactive local preview or a documented live integration
+when the source product supports safe embedding.
 
 ## Local development
 
@@ -39,13 +52,12 @@ The static site is exported to `out/`.
 
 ## Demo architecture
 
-Project metadata lives in `src/data/site-content.ts`. Each project has a typed
-`demoKey` that maps to a lazy-loaded component in
+Project metadata lives in `src/data/site-content.ts`. Projects with a preview use
+a typed `demoKey` that maps to a lazy-loaded component in
 `src/components/project-demo.tsx`. Demo components are isolated under
-`src/components/demos/` so loading one project does not load the other twelve.
-
-All demos are simulations. They do not make API calls, bookings, purchases, or
-submissions.
+`src/components/demos/` so loading one project does not load unrelated previews.
+The Questerland case study clearly separates its safe local preview from the live
+reservation application, which can create real reservations.
 
 ## Visual QA
 

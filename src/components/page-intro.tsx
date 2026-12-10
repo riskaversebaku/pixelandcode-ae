@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { PixelField } from "@/components/pixel-field";
 
 export function PageIntro({
   eyebrow,
@@ -12,7 +13,8 @@ export function PageIntro({
   aside?: ReactNode;
 }) {
   return (
-    <section className="page-intro">
+    <section className="motion-hero page-intro">
+      <PixelField />
       <div className="page-intro-grid shell">
         <div>
           <span className="eyebrow"><span className="eyebrow-dot" />{eyebrow}</span>

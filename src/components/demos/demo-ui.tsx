@@ -20,7 +20,7 @@ export function DemoFrame({
     <div className="rounded-xl border border-line-strong/70 bg-surface p-4 sm:p-6">
       <div className="mb-5 flex flex-wrap items-start justify-between gap-4 border-b border-line pb-4">
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-accent">
+          <p className="text-[10px] uppercase tracking-[0.16em] text-accent">
             {locale === "ar" ? "معاينة تفاعلية · بيانات تجريبية" : "Interactive preview · sample data"}
           </p>
           <h3 className="mt-2 text-xl font-semibold text-ink">{title}</h3>

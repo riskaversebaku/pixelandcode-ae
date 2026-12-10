@@ -17,7 +17,7 @@ export function PropertyApprovalDemo({ locale }: { locale: Locale }) {
     >
       <div className="grid gap-4 md:grid-cols-[1fr_.8fr]">
         <div className="rounded-lg border border-line bg-raised p-5">
-          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-accent">REQUEST #1042</span>
+          <span className="text-[10px] uppercase tracking-[0.14em] text-accent">REQUEST #1042</span>
           <h4 className="mt-3 text-lg font-semibold text-ink">{isAr ? "توقف نظام التدفئة · شقة 18B" : "Heating failure · Apartment 18B"}</h4>
           <dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
             <div><dt className="text-muted">{isAr ? "العقار" : "Property"}</dt><dd className="mt-1 text-ink">Marina Heights</dd></div>

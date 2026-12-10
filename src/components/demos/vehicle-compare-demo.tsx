@@ -24,7 +24,7 @@ export function VehicleCompareDemo({ locale }: { locale: Locale }) {
     >
       <div key={resetKey} className="grid gap-5 md:grid-cols-2">
         <div className="rounded-lg border border-line bg-raised p-5">
-          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">Peugeot E-3008</span>
+          <span className="text-[10px] uppercase tracking-[0.14em] text-muted">Peugeot E-3008</span>
           <h4 className="mt-4 text-2xl font-semibold text-ink">E-3008</h4>
           <dl className="mt-5 grid grid-cols-3 gap-2 text-center">
             <div className="rounded-lg bg-canvas p-3"><dt className="text-[10px] text-muted">{isAr ? "المدى" : "RANGE"}</dt><dd className="mt-1 font-semibold text-ink">325 km</dd></div>
@@ -33,7 +33,7 @@ export function VehicleCompareDemo({ locale }: { locale: Locale }) {
           </dl>
         </div>
         <div className="rounded-lg border border-accent/70 bg-accent/5 p-5">
-          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-accent">Peugeot E-5008</span>
+          <span className="text-[10px] uppercase tracking-[0.14em] text-accent">Peugeot E-5008</span>
           <h4 className="mt-4 text-2xl font-semibold text-ink">{vehicle.name}</h4>
           <dl className="mt-5 grid grid-cols-3 gap-2 text-center">
             <div className="rounded-lg bg-canvas p-3"><dt className="text-[10px] text-muted">{isAr ? "المدى" : "RANGE"}</dt><dd className="mt-1 font-semibold text-ink">{vehicle.range} km</dd></div>
