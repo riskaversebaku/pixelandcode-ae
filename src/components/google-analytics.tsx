@@ -7,7 +7,7 @@ type GtagFunction = (...args: unknown[]) => void;
 
 declare global {
   interface Window {
-    dataLayer?: unknown[][];
+    dataLayer?: unknown[];
     gtag?: GtagFunction;
     __pixelCodeAnalyticsLoaded?: boolean;
   }

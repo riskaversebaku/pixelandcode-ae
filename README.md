@@ -57,6 +57,9 @@ only on `pixelandcode.ae` / `www.pixelandcode.ae`. It records initial and
 client-side navigation page views plus `contact_email_click` events. Override
 the ID with `NEXT_PUBLIC_GA_MEASUREMENT_ID` if the property changes.
 
+Google Tag Manager container `GTM-W3H5B55R` is also installed on the production
+domain. Override it with `NEXT_PUBLIC_GTM_CONTAINER_ID` when needed.
+
 ## Demo architecture
 
 Project metadata lives in `src/data/site-content.ts`. Projects with a preview use
