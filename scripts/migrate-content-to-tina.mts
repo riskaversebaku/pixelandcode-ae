@@ -108,6 +108,7 @@ const interfaceCopy = {
       languageShort: "EN",
       homeLabel: "الصفحة الرئيسية Pixel & Code",
       capabilitiesLabel: "قدرات Pixel&Code",
+      backToTop: "العودة إلى الأعلى",
     },
     menu: {
       open: "القائمة",
@@ -163,6 +164,7 @@ const interfaceCopy = {
       languageShort: "العربية",
       homeLabel: "Pixel & Code home",
       capabilitiesLabel: "Pixel&Code capabilities",
+      backToTop: "Back to top",
     },
     menu: {
       open: "Menu",

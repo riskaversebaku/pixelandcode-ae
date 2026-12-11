@@ -531,6 +531,7 @@ const interfaceLanguageFields = (
         plainText("languageShort", "Language shortcut"),
         plainText("homeLabel", "Home aria label"),
         plainText("capabilitiesLabel", "Capabilities aria label"),
+        plainText("backToTop", "Back to top"),
       ],
     },
     {

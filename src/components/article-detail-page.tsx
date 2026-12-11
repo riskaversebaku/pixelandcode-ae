@@ -1,6 +1,7 @@
 import { Icon } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import { PixelField } from "@/components/pixel-field";
+import { ScrollToTop } from "@/components/scroll-to-top";
 import type { Article, ArticleBlock } from "@/data/article-meta";
 import {
   articleCategory,
@@ -91,6 +92,7 @@ export function ArticleDetailPage({ locale, article }: { locale: Locale; article
           </article>
         </div>
       </section>
+      <ScrollToTop locale={locale} />
     </>
   );
 }

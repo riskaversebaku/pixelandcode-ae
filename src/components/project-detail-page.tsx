@@ -4,6 +4,7 @@ import { CtaBand } from "@/components/cta-band";
 import { JsonLd } from "@/components/json-ld";
 import { ProjectDemo } from "@/components/project-demo";
 import { PixelField } from "@/components/pixel-field";
+import { ScrollToTop } from "@/components/scroll-to-top";
 import { TechnologyLogo } from "@/components/technology-logo";
 import { getLocalized, type Project } from "@/data/site-content";
 import { cmsSettings } from "@/lib/cms-settings";
@@ -190,6 +191,7 @@ export function ProjectDetailPage({ locale, project }: { locale: Locale; project
         </div>
       </section>
       <CtaBand locale={locale} />
+      <ScrollToTop locale={locale} />
     </>
   );
 }

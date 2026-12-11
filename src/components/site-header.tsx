@@ -34,7 +34,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   }
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-canvas/90 backdrop-blur-xl">
+    <header className="site-header-sticky border-b border-line bg-canvas/90 backdrop-blur-xl">
       <div className="mx-auto flex h-[76px] w-[min(1200px,calc(100%-40px))] items-center justify-between gap-6">
         <Logo locale={locale} />
         <nav className="ms-auto hidden items-center lg:flex" aria-label={copy.menu.siteNavigation}>
@@ -60,14 +60,14 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               </span>
             </Dialog.Trigger>
             <Dialog.Portal>
-              <Dialog.Backdrop className="fixed inset-0 z-50 bg-transparent" />
-              <Dialog.Popup className="menu-dialog fixed inset-0 z-[51] overflow-hidden bg-canvas text-ink">
+              <Dialog.Backdrop className="fixed inset-0 z-[70] bg-transparent" />
+              <Dialog.Popup className="menu-dialog fixed inset-0 z-[80] overflow-y-auto overscroll-contain bg-canvas text-ink">
                 <PixelField variant="drawer" />
-                <div className="relative z-10 mx-auto flex min-h-svh w-[min(1440px,calc(100%-40px))] flex-col py-4 sm:py-6">
+                <div className="relative z-10 mx-auto flex min-h-svh w-[min(1440px,calc(100%-40px))] flex-col pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 sm:pt-6">
                 <div className="flex items-center justify-between border-b border-line pb-4">
                   <Logo locale={locale} />
-                  <Dialog.Close className="inline-flex min-h-12 items-center gap-3 rounded-full border border-line-strong px-5 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label={copy.menu.close}>
-                    {copy.menu.close} <span className="text-xl" aria-hidden="true">×</span>
+                  <Dialog.Close className="inline-flex min-h-12 items-center gap-3 rounded-full border border-accent bg-accent px-5 text-sm font-bold text-accent-ink shadow-[0_8px_30px_rgba(255,59,48,.28)] transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink" aria-label={copy.menu.close}>
+                    {copy.menu.close} <span className="text-xl leading-none" aria-hidden="true">×</span>
                   </Dialog.Close>
                 </div>
                 <Dialog.Title className="mt-10 text-[10px] uppercase tracking-[0.16em] text-accent sm:mt-14">
@@ -75,13 +75,13 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                 </Dialog.Title>
                 <nav className="mt-4 flex flex-1 flex-col justify-center" aria-label={copy.menu.siteNavigation}>
                   {links.map((link, index) => (
-                    <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className="menu-link group flex items-center justify-between border-b border-line py-3 text-[clamp(2.5rem,7vw,7.5rem)] font-semibold leading-none text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+                    <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className="menu-link group flex items-center justify-between border-b border-line py-2.5 text-[clamp(2.15rem,min(6.2vw,6.5vh),6rem)] font-semibold leading-none text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent sm:py-3">
                       <span className="flex items-start gap-4 sm:gap-8"><small className="mt-2 text-[10px] font-medium text-accent sm:mt-5">0{index + 1}</small>{link.label}</span>
                       <span className="translate-x-0 text-[.4em] text-muted transition-transform duration-300 group-hover:-translate-x-2 rtl:group-hover:translate-x-2"><Icon name="arrow" /></span>
                     </Link>
                   ))}
                 </nav>
-                <div className="menu-contact flex flex-col items-start justify-between gap-5 border-t border-line pt-5 sm:flex-row sm:items-center">
+                <div className="menu-contact flex shrink-0 flex-col items-start justify-between gap-4 border-t border-line pt-4 sm:flex-row sm:items-center sm:gap-5 sm:pt-5">
                   <p className="m-0 max-w-lg text-sm text-muted">{copy.menu.contactPrompt}</p>
                   <Link href={localizedPath(locale, "/contact")} onClick={() => setMenuOpen(false)} className="inline-flex min-h-14 items-center gap-3 rounded-full bg-accent px-7 font-semibold text-accent-ink">
                     {copy.nav.contact}<Icon name="arrow" />
