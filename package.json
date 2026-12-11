@@ -10,6 +10,7 @@
     "dev:site": "next dev",
     "build": "node scripts/build-tina.mjs && next build && node scripts/generate-sitemap.mjs",
     "build:tina": "node scripts/build-tina.mjs",
+    "deploy:contact": "wrangler deploy --config workers/contact/wrangler.toml",
     "start": "npx serve@14 out",
     "lint": "eslint .",
     "migrate:tina": "tsx scripts/migrate-content-to-tina.mts",
@@ -39,6 +40,7 @@
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.17",
     "tsx": "^4.23.15",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.173.1"
   }
 }

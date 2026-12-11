@@ -1,0 +1,8 @@
+name = "pixelandcode-contact"
+main = "src/index.mjs"
+compatibility_date = "2026-12-11"
+
+[vars]
+ALLOWED_ORIGINS = "https://pixelandcode.ae,https://www.pixelandcode.ae,http://localhost:3000"
+CONTACT_TO_EMAIL = "info@pixelandcode.ae"
+CONTACT_FROM_EMAIL = "Pixel & Code Website <website@pixelandcode.ae>"

@@ -759,8 +759,13 @@ const pageTemplates: Array<{
               localizedText("planning", "Budget or timeline"),
               localizedText("description", "Project description"),
               localizedText("submit", "Submit button"),
+              localizedText("createEmail", "Email-app fallback button"),
+              localizedText("sending", "Sending button state"),
               localizedText("privacy", "Privacy note", textarea),
               localizedText("submitted", "Submission confirmation", textarea),
+              localizedText("mailtoStatus", "Email-app draft confirmation", textarea),
+              localizedText("error", "Submission error", textarea),
+              localizedText("fallback", "Direct email fallback link"),
             ],
           },
           {

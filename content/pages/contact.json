@@ -130,16 +130,36 @@
         "en": "Describe the project or problem"
       },
       "submit": {
+        "ar": "إرسال الرسالة",
+        "en": "Send message"
+      },
+      "createEmail": {
         "ar": "إنشاء رسالة",
         "en": "Create email"
+      },
+      "sending": {
+        "ar": "جارٍ الإرسال…",
+        "en": "Sending…"
       },
       "privacy": {
         "ar": "لا يخزن هذا الموقع البيانات. سيفتح الإرسال تطبيق البريد لديك برسالة جاهزة للمراجعة.",
         "en": "This site does not store form data. Submitting opens your email application with a prepared message for review."
       },
       "submitted": {
+        "ar": "شكراً لك. تم إرسال رسالتك بنجاح.",
+        "en": "Thank you. Your message was sent successfully."
+      },
+      "mailtoStatus": {
         "ar": "تم إعداد الرسالة في تطبيق البريد.",
         "en": "Your message has been prepared in your email application."
+      },
+      "error": {
+        "ar": "تعذر إرسال الرسالة. حاول مرة أخرى أو راسلنا مباشرة بالبريد.",
+        "en": "The message could not be sent. Try again or email us directly."
+      },
+      "fallback": {
+        "ar": "إرسال مباشر بالبريد الإلكتروني",
+        "en": "Send directly by email"
       }
     },
     "projectOptions": [
