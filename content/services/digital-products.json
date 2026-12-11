@@ -1,0 +1,58 @@
+{
+  "serviceId": "digital-products",
+  "number": "02",
+  "icon": "product",
+  "accent": "cyan",
+  "eyebrow": {
+    "ar": "منتجات رقمية",
+    "en": "Digital products"
+  },
+  "title": {
+    "ar": "تطبيقات ويب من الفكرة إلى الإطلاق",
+    "en": "Web applications from idea to launch"
+  },
+  "description": {
+    "ar": "نصمم ونطور منصات كاملة بالواجهات وقواعد البيانات وواجهات الإدارة والمصادقة، مع تركيز على سهولة الاستخدام وقابلية التوسع.",
+    "en": "We design and deliver complete platforms with reliable APIs, databases, admin tools and authentication, focused on usability and scale."
+  },
+  "deliverables": {
+    "ar": [
+      "هندسة المنتج",
+      "واجهات React وNext.js",
+      "واجهات API",
+      "لوحات تحكم وإدارة"
+    ],
+    "en": [
+      "Product architecture",
+      "React and Next.js interfaces",
+      "API development",
+      "Admin and operations tools"
+    ]
+  },
+  "outcome": {
+    "ar": "انتقل من الفكرة إلى إصدار قابل للاستخدام.",
+    "en": "Move from idea to a usable release."
+  },
+  "keywords": {
+    "ar": [
+      "تطبيقات ويب من الفكرة إلى الإطلاق",
+      "منتجات رقمية",
+      "هندسة المنتج",
+      "واجهات React وNext.js",
+      "واجهات API",
+      "لوحات تحكم وإدارة",
+      "شركة تطوير برمجيات دبي",
+      "هندسة برمجيات الإمارات"
+    ],
+    "en": [
+      "Web applications from idea to launch",
+      "Digital products",
+      "Product architecture",
+      "React and Next.js interfaces",
+      "API development",
+      "Admin and operations tools",
+      "software development Dubai",
+      "software engineering UAE"
+    ]
+  }
+}

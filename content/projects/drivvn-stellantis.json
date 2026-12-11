@@ -1,0 +1,113 @@
+{
+  "slug": "drivvn-stellantis",
+  "kind": "case-study",
+  "featured": true,
+  "demoKey": "vehicle-compare",
+  "demoTask": {
+    "ar": "قارن بين سيارتين نموذجيتين واعرف الفروق الرئيسية.",
+    "en": "Compare two sample vehicles and inspect their key differences."
+  },
+  "year": "2025",
+  "category": {
+    "ar": "تجارة إلكترونية",
+    "en": "E-commerce"
+  },
+  "client": "Drivvn / Stellantis",
+  "title": {
+    "ar": "منصة البيع الرقمي للسيارات",
+    "en": "Automotive Digital Retail"
+  },
+  "summary": {
+    "ar": "مساهمة في منصة تجزئة رقمية للسيارات ضمن منظومة Stellantis بالتعاون مع Drivvn.",
+    "en": "Contributed to an automotive retail platform in the Stellantis ecosystem while working with Drivvn."
+  },
+  "description": {
+    "ar": "مشروع يجمع اكتشاف السيارة والمقارنة بين الطرازات وعرض معلومات التمويل ضمن رحلة شراء رقمية واضحة. جاءت المساهمة من خلال فريق Drivvn.",
+    "en": "A commerce experience spanning vehicle discovery, model comparison and finance information. My contribution was delivered through the Drivvn team."
+  },
+  "seo": {
+    "title": {
+      "ar": "منصة البيع الرقمي للسيارات",
+      "en": "Automotive Digital Retail"
+    },
+    "description": {
+      "ar": "مساهمة في منصة تجزئة رقمية للسيارات ضمن منظومة Stellantis بالتعاون مع Drivvn.",
+      "en": "Contributed to an automotive retail platform in the Stellantis ecosystem while working with Drivvn."
+    },
+    "keywords": {
+      "ar": [
+        "منصة البيع الرقمي للسيارات",
+        "تجارة إلكترونية",
+        "React",
+        "TypeScript",
+        "Digital retail",
+        "Enterprise UI",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "Automotive Digital Retail",
+        "E-commerce",
+        "React",
+        "TypeScript",
+        "Digital retail",
+        "Enterprise UI",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "منصة البيع الرقمي للسيارات",
+      "en": "Automotive Digital Retail"
+    },
+    "aiSummary": {
+      "ar": "مساهمة في منصة تجزئة رقمية للسيارات ضمن منظومة Stellantis بالتعاون مع Drivvn.",
+      "en": "Contributed to an automotive retail platform in the Stellantis ecosystem while working with Drivvn."
+    },
+    "socialTitle": {
+      "ar": "منصة البيع الرقمي للسيارات",
+      "en": "Automotive Digital Retail"
+    },
+    "socialDescription": {
+      "ar": "مساهمة في منصة تجزئة رقمية للسيارات ضمن منظومة Stellantis بالتعاون مع Drivvn.",
+      "en": "Contributed to an automotive retail platform in the Stellantis ecosystem while working with Drivvn."
+    },
+    "socialImage": "/projects/drivvn.jpg",
+    "socialImageAlt": {
+      "ar": "واجهة متجر Peugeot الرقمي",
+      "en": "Peugeot digital store interface"
+    },
+    "canonicalPath": "/portfolio/drivvn-stellantis",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.8
+  },
+  "highlights": {
+    "ar": [
+      "اكتشاف الطرازات",
+      "معلومات التمويل",
+      "رحلة شراء رقمية",
+      "منصة مؤسسية"
+    ],
+    "en": [
+      "Vehicle discovery",
+      "Finance information",
+      "Digital buying journey",
+      "Enterprise platform"
+    ]
+  },
+  "stack": [
+    "React",
+    "TypeScript",
+    "Digital retail",
+    "Enterprise UI"
+  ],
+  "image": "/projects/drivvn.jpg",
+  "imageAlt": {
+    "ar": "واجهة متجر Peugeot الرقمي",
+    "en": "Peugeot digital store interface"
+  },
+  "imageKind": "contribution",
+  "visual": "automotive"
+}

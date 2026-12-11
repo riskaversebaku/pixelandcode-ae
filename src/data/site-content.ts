@@ -1,5 +1,7 @@
 import type { Locale } from "@/lib/i18n";
+import type { SeoContent } from "@/lib/seo-types";
 
+// Legacy migration seed and shared types. Runtime pages read `content/*.json`.
 export type Service = {
   id: string;
   number: string;
@@ -9,6 +11,8 @@ export type Service = {
   title: { ar: string; en: string };
   description: { ar: string; en: string };
   deliverables: { ar: string[]; en: string[] };
+  outcome: { ar: string; en: string };
+  keywords?: { ar: string[]; en: string[] };
 };
 
 export type DemoKey =
@@ -46,6 +50,8 @@ export type Project = {
     en: "AI" | "Digital products" | "Enterprise" | "E-commerce" | "Real estate" | "Open source";
   };
   client: string;
+  brandMark?: string;
+  brandLabel?: string;
   attribution?: { ar: string; en: string };
   title: { ar: string; en: string };
   summary: { ar: string; en: string };
@@ -64,6 +70,7 @@ export type Project = {
   stack: string[];
   image?: string;
   imageAlt: { ar: string; en: string };
+  seo?: SeoContent;
   imageKind?: "production" | "reference" | "concept" | "contribution" | "preview";
   externalUrl?: string;
   externalLabel?: { ar: string; en: string };
@@ -103,6 +110,10 @@ export const services: Service[] = [
       ar: ["وكلاء متعددو الخطوات", "بحث RAG داخلي", "أتمتة المستندات", "تقييمات وحواجز أمان"],
       en: ["Multi-step agents", "Internal RAG search", "Document automation", "Evaluations and guardrails"],
     },
+    outcome: {
+      ar: "قلّل وقت المراجعة دون التخلي عن التحكم.",
+      en: "Reduce review time without losing control.",
+    },
   },
   {
     id: "digital-products",
@@ -121,6 +132,10 @@ export const services: Service[] = [
     deliverables: {
       ar: ["هندسة المنتج", "واجهات React وNext.js", "واجهات API", "لوحات تحكم وإدارة"],
       en: ["Product architecture", "React and Next.js interfaces", "API development", "Admin and operations tools"],
+    },
+    outcome: {
+      ar: "انتقل من الفكرة إلى إصدار قابل للاستخدام.",
+      en: "Move from idea to a usable release.",
     },
   },
   {
@@ -141,6 +156,10 @@ export const services: Service[] = [
       ar: ["تكاملات CRM وERP", "تدفقات Webhooks", "مزامنة البيانات", "بوابات دفع وحجوزات"],
       en: ["CRM and ERP integrations", "Webhook workflows", "Data synchronisation", "Payment and booking gateways"],
     },
+    outcome: {
+      ar: "قلّل نقل البيانات والعمل اليدوي.",
+      en: "Reduce manual handoffs between systems.",
+    },
   },
   {
     id: "enterprise-frontend",
@@ -159,6 +178,10 @@ export const services: Service[] = [
     deliverables: {
       ar: ["هندسة وتحديث الواجهات", "أنظمة تصميم ومكونات", "إدارة الحالة والبيانات", "أداء ووصول واختبارات"],
       en: ["Frontend architecture and modernization", "Design systems and components", "State and server-state management", "Performance, accessibility and testing"],
+    },
+    outcome: {
+      ar: "أطلق منتجاً يمكن أن ينمو مع العمل.",
+      en: "Launch a product that can scale with the business.",
     },
   },
   {
@@ -179,6 +202,10 @@ export const services: Service[] = [
       ar: ["مواقع ومنصات مخصصة", "تجارة إلكترونية", "واجهات متجاوبة ومتاحة", "تكاملات وSEO تقني"],
       en: ["Custom websites and platforms", "E-commerce experiences", "Responsive accessible interfaces", "Integrations and technical SEO"],
     },
+    outcome: {
+      ar: "اجعل التدفقات المعقدة أوضح للفريق.",
+      en: "Make complex workflows clearer for your team.",
+    },
   },
   {
     id: "consulting",
@@ -197,6 +224,10 @@ export const services: Service[] = [
     deliverables: {
       ar: ["اكتشاف وتخطيط تقني", "دعم هندسي متخصص", "إثباتات مفهوم", "مشاريع محددة أو شراكات مستمرة"],
       en: ["Technical discovery and planning", "Specialist engineering capacity", "Proofs of concept", "Scoped projects or ongoing partnerships"],
+    },
+    outcome: {
+      ar: "أطلق بأدلة، لا بانتظار المفاجآت.",
+      en: "Ship with evidence, not surprises.",
     },
   },
 ];

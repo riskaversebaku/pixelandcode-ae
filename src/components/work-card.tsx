@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { ProjectMedia } from "@/components/project-media";
 import { getLocalized, type Project } from "@/data/site-content";
+import { cmsSettings } from "@/lib/cms-settings";
 import { localizedPath, type Locale } from "@/lib/i18n";
 
 export function WorkCard({
@@ -13,7 +14,6 @@ export function WorkCard({
   locale: Locale;
   featured?: boolean;
 }) {
-  const isAr = locale === "ar";
   const projectPath = localizedPath(locale, `/portfolio/${project.slug}`);
 
   return (
@@ -38,7 +38,7 @@ export function WorkCard({
             href={`${projectPath}#demo`}
             className="inline-flex min-h-11 w-full items-center justify-between gap-2 rounded-lg border border-line-strong px-3 text-xs font-semibold text-ink transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:w-auto sm:justify-start"
           >
-            {isAr ? "جرّب المعاينة" : "Try the demo"} <Icon name="arrow" />
+            {cmsSettings.listingLabels.tryDemo[locale]} <Icon name="arrow" />
           </Link>
         </div>
       </div>

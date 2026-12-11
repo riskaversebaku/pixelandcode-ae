@@ -1,0 +1,82 @@
+{
+  "slug": "what-if-talking-becomes-the-new-user-interface",
+  "title": {
+    "ar": "ماذا لو أصبح الكلام واجهة المستخدم الجديدة؟",
+    "en": "What If Talking Becomes the New User Interface?"
+  },
+  "excerpt": {
+    "ar": "كيف يتغير تصميم المنتجات والخدمة عندما تصبح المحادثة هي طريقة التفاعل الأساسية.",
+    "en": "Instead of opening an app, searching through menus, filling out forms or waiting for an operator, they could simply explain what they want."
+  },
+  "category": {
+    "ar": "تجربة المستخدم",
+    "en": "Experience design"
+  },
+  "tone": "cyan",
+  "sourceUrl": "https://www.linkedin.com/pulse/what-talking-becomes-new-user-interface-habib-mammadov-hto1f",
+  "publishedAt": "2026-09-21T08:32:21.000+00:00",
+  "readingMinutes": 5,
+  "coverUrl": "https://media.licdn.com/dms/image/v2/D4D12AQG_8xKHennkFw/article-cover_image-shrink_720_1280/B4DaDDFBtIIAAQ-/0/1789979275153?e=2147483647&v=beta&t=tL50RAgYSzCXT50w4si8tCe7kfgE3peIT3-NeKPwhcE",
+  "localCover": "/articles/linkedin-08.jpg",
+  "bodyEn": "For years, businesses have tried to make customer service more efficient.\n\nFirst came call centers.\n\nThen websites and self-service portals.\n\nThen mobile apps.\n\nThen chatbots.\n\nBut we may now be approaching a much bigger shift:\n\nWhat if customers no longer need to navigate software at all?\n\nInstead of opening an app, searching through menus, filling out forms or waiting for an operator, they could simply explain what they want.\n\nAnd the conversation itself could execute the workflow.\n\n## From answering questions to actually doing things\n\nMost automated customer-service systems today are still primarily designed to answer questions.\n\nA customer asks:\n\n> “When does my hotel open for check-in?”\n\nThe system answers.\n\nUseful, but limited.\n\nNow imagine:\n\n> “We're arriving at 23:30. Can you arrange late check-in and an airport transfer for four people?”\n\nThe AI doesn't simply provide instructions.\n\nIt identifies the reservation.\n\nIt checks the hotel's policies.\n\nIt verifies transfer availability.\n\nIt shows the customer available options.\n\nIt books the transfer.\n\nIt updates the reservation.\n\nIt sends confirmation.\n\nAnd if something falls outside its authority, it transfers the conversation to an employee with the context already collected.\n\nThat's not really a chatbot anymore.\n\nIt's a conversational interface to the business itself.\n\n## Why this is becoming interesting now\n\nSeveral recent developments caught my attention.\n\nGoogle's latest Gemini Live models are being positioned for production voice agents capable of maintaining natural conversations while interacting with tools.\n\nAmazon is combining conversational AI with visual interfaces in Amazon Connect, allowing customers to talk while simultaneously seeing structured options on their screen.\n\nZendesk has introduced real-time two-way voice translation for contact centers.\n\nAnd platforms such as OpenAI are increasingly focused on the infrastructure required for agents to access company systems and perform controlled actions.\n\nThe technology is moving from:\n\n“What can AI tell the customer?”\n\ntoward:\n\n“What can AI safely do for the customer?”\n\nThat distinction creates some interesting product opportunities.\n\n## Imagine property management\n\nA tenant calls:\n\n> “My heating isn't working.”\n\nNormally, this could involve a receptionist, several questions, checking the property, creating a ticket, finding a technician, calling the tenant again and arranging a time.\n\nA properly integrated system could handle much of that conversation:\n\nIdentify tenant → find property → understand problem → troubleshoot → create ticket → check technician availability → schedule visit → send confirmation\n\nIf necessary, it could also display instructions, photographs or appointment options on the customer's phone while continuing the voice conversation.\n\nThe customer doesn't need to know which internal system handles maintenance.\n\nThey don't need another application.\n\nThey don't even need to understand the company's process.\n\nThey just describe the problem.\n\n## The same pattern exists in many industries\n\nConsider a hotel.\n\nA guest could say:\n\n> “Move my reservation to Friday, add breakfast and arrange a taxi from the airport.”\n\nOr a car service:\n\n> “My BMW is showing this warning. Can you check what it might be and find me the earliest service appointment?”\n\nOr a real-estate agency:\n\n> “I'm looking for a 3+kk around Prague, maximum 12 million CZK, good transport to the center and suitable for a family.”\n\nThe system could qualify the request, search available properties, answer questions and schedule viewings.\n\nFor a B2B distributor:\n\n> “We need 40 replacement units compatible with this model and delivered before Friday.”\n\nThe system could check the catalog, inventory, contractual pricing and delivery options before preparing a quotation for approval.\n\nDifferent industries.\n\nThe same underlying idea.\n\n## The difficult part isn't the AI voice\n\nThis is where I think businesses can easily misunderstand the opportunity.\n\nMaking an AI voice sound natural is becoming increasingly commoditized.\n\nThe interesting engineering challenge sits behind it.\n\nThe agent needs controlled access to:\n\nCRM\n\nERP\n\ninventory\n\nscheduling\n\ncustomer accounts\n\npayments\n\ndocuments\n\nbusiness rules\n\npermissions\n\nAnd every action shouldn't automatically be allowed.\n\nA €20 reservation change might happen automatically.\n\nA €20,000 refund probably shouldn't.\n\nSome workflows require confirmation.\n\nSome require employee approval.\n\nSome must be logged.\n\nSome should immediately be escalated to a human.\n\nSo the real product isn't:\n\nAI + telephone\n\nIt's something closer to:\n\nConversation + business capabilities + permissions + workflows + human oversight\n\n## Voice also doesn't mean “no screen”\n\nThis is another part I find particularly interesting.\n\nConversational interfaces don't have to replace visual interfaces.\n\nThey can generate or expose them when they're useful.\n\nImagine discussing a hotel reservation with an AI.\n\nWhen there are three rooms available, instead of describing them for two minutes, the system simply displays the three options.\n\nYou tap one.\n\nThen continue talking.\n\nOr you're booking a service appointment.\n\nThe AI shows the available dates.\n\nYou select Tuesday.\n\nThe conversation continues.\n\nSo perhaps the future isn't voice versus graphical interfaces.\n\nIt's software dynamically choosing the best interface for the task.\n\nSometimes that's conversation.\n\nSometimes it's a button.\n\nSometimes it's a calendar.\n\nSometimes it's a map.\n\nSometimes it's a complete interactive application.\n\n## This changes how we think about digital products\n\nTraditionally, we start software projects by thinking about screens:\n\nWhat pages do we need?\n\nWhat navigation do we need?\n\nWhat forms do customers complete?\n\nIncreasingly, I think another question becomes important:\n\n> What should customers be able to accomplish?\n\nOnce those capabilities are properly structured, multiple interfaces can sit on top of them.\n\nA website.\n\nA mobile application.\n\nA voice agent.\n\nChatGPT.\n\nAn internal employee assistant.\n\nOr an interface generated dynamically when it's needed.\n\nThat changes the role of software engineering too.\n\nThe interesting work isn't simply building another chatbot.\n\nIt's understanding a real business process and turning it into a safe, reliable digital capability.\n\n## One question I'd ask businesses today\n\nLook at the calls and messages your company receives every week.\n\nThen ask:\n\n> How many of those conversations are actually people trying to execute a workflow that your software could already handle?\n\nBooking something.\n\nChanging something.\n\nChecking something.\n\nOrdering something.\n\nReporting something.\n\nRequesting a quotation.\n\nScheduling an appointment.\n\nGetting approval.\n\nThose repetitive conversations may represent one of the most practical AI product opportunities available to businesses right now.\n\nNot because AI can talk.\n\nBecause AI is increasingly becoming capable of turning a conversation into action.\n\n## Sources\n\nGoogle — Gemini Live models https://blog.google/innovation-and-ai/models-and-research/gemini-models/\n\nAWS — Amazon Connect and agentic AI https://aws.amazon.com/blogs/contact-center/\n\nZendesk — Contact Center and voice AI https://www.zendesk.com/newsroom/\n\nOpenAI — Enterprise AI agents https://openai.com/business/",
+  "arabicStatus": "pending",
+  "englishStatus": "mirrored",
+  "seo": {
+    "title": {
+      "ar": "ماذا لو أصبح الكلام واجهة المستخدم الجديدة؟",
+      "en": "What If Talking Becomes the New User Interface?"
+    },
+    "description": {
+      "ar": "كيف يتغير تصميم المنتجات والخدمة عندما تصبح المحادثة هي طريقة التفاعل الأساسية.",
+      "en": "Instead of opening an app, searching through menus, filling out forms or waiting for an operator, they could simply explain what they want."
+    },
+    "keywords": {
+      "ar": [
+        "تجربة المستخدم",
+        "ماذا لو أصبح الكلام واجهة المستخدم الجديدة؟",
+        "ذكاء اصطناعي",
+        "هندسة برمجيات",
+        "هندسة المنتجات",
+        "التحول الرقمي",
+        "حبيب محمدوف",
+        "Pixel and Code"
+      ],
+      "en": [
+        "Experience design",
+        "What If Talking Becomes the New User Interface?",
+        "AI engineering",
+        "software engineering",
+        "product engineering",
+        "digital transformation",
+        "Habib Mammadov",
+        "Pixel & Code"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "ماذا لو أصبح الكلام واجهة المستخدم الجديدة؟",
+      "en": "What If Talking Becomes the New User Interface?"
+    },
+    "aiSummary": {
+      "ar": "كيف يتغير تصميم المنتجات والخدمة عندما تصبح المحادثة هي طريقة التفاعل الأساسية.",
+      "en": "Instead of opening an app, searching through menus, filling out forms or waiting for an operator, they could simply explain what they want."
+    },
+    "socialTitle": {
+      "ar": "ماذا لو أصبح الكلام واجهة المستخدم الجديدة؟",
+      "en": "What If Talking Becomes the New User Interface?"
+    },
+    "socialDescription": {
+      "ar": "كيف يتغير تصميم المنتجات والخدمة عندما تصبح المحادثة هي طريقة التفاعل الأساسية.",
+      "en": "Instead of opening an app, searching through menus, filling out forms or waiting for an operator, they could simply explain what they want."
+    },
+    "socialImage": "/articles/linkedin-08.jpg",
+    "socialImageAlt": {
+      "ar": "ماذا لو أصبح الكلام واجهة المستخدم الجديدة؟",
+      "en": "What If Talking Becomes the New User Interface?"
+    },
+    "canonicalPath": "/articles/what-if-talking-becomes-the-new-user-interface",
+    "noIndex": false,
+    "schemaType": "Article",
+    "changeFrequency": "monthly",
+    "priority": 0.7
+  }
+}

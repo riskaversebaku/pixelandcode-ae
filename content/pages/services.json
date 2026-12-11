@@ -1,0 +1,117 @@
+{
+  "_template": "services",
+  "pageKey": "services",
+  "seo": {
+    "title": {
+      "ar": "خدمات هندسة البرمجيات",
+      "en": "Software engineering services"
+    },
+    "description": {
+      "ar": "تطوير وكلاء الذكاء الاصطناعي، المنتجات الرقمية، منصات SaaS، التكاملات، الواجهات والاختبار والإطلاق.",
+      "en": "AI agents, digital products, SaaS platforms, integrations, experience engineering, QA and launch."
+    },
+    "keywords": {
+      "ar": [
+        "خدمات هندسة برمجيات",
+        "تطوير ذكاء اصطناعي",
+        "تطوير منتجات رقمية",
+        "تكامل وأنظمة",
+        "أتمتة أعمال",
+        "هندسة واجهات",
+        "تطوير منصات",
+        "استشارات تقنية"
+      ],
+      "en": [
+        "software engineering services Dubai",
+        "AI development services",
+        "digital product engineering",
+        "business automation services",
+        "enterprise frontend services",
+        "platform development",
+        "CRM ERP integration",
+        "technical consulting UAE"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "خدمات هندسة البرمجيات والذكاء الاصطناعي",
+      "en": "AI and software engineering services"
+    },
+    "aiSummary": {
+      "ar": "تشمل خدمات Pixel & Code الذكاء الاصطناعي والمنتجات الرقمية والأتمتة وهندسة الواجهات المؤسسية وتطوير المنصات والاستشارات التقنية.",
+      "en": "Pixel & Code services cover AI, digital products, automation, enterprise frontend engineering, platforms and technical consulting."
+    },
+    "socialTitle": {
+      "ar": "خدمات هندسة البرمجيات",
+      "en": "Software engineering services"
+    },
+    "socialDescription": {
+      "ar": "تطوير وكلاء الذكاء الاصطناعي، المنتجات الرقمية، منصات SaaS، التكاملات، الواجهات والاختبار والإطلاق.",
+      "en": "AI agents, digital products, SaaS platforms, integrations, experience engineering, QA and launch."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "خدمات هندسة البرمجيات — Pixel & Code",
+      "en": "Software engineering services — Pixel & Code"
+    },
+    "canonicalPath": "/services",
+    "noIndex": false,
+    "schemaType": "CollectionPage",
+    "changeFrequency": "weekly",
+    "priority": 0.9
+  },
+  "intro": {
+    "eyebrow": {
+      "ar": "الخدمات",
+      "en": "Services"
+    },
+    "title": {
+      "ar": "هندسة برمجيات مرتبطة",
+      "en": "Software engineering tied to"
+    },
+    "titleAccent": {
+      "ar": "بالنتيجة.",
+      "en": "the outcome."
+    },
+    "copy": {
+      "ar": "نغطي المسار الكامل من تحديد المشكلة وهندسة الحل إلى البناء والتكامل والاختبار والإطلاق. كل خدمة تقودها خبرة مباشرة، لا طبقات إدارة.",
+      "en": "We cover the path from problem definition and solution architecture through implementation, integration, testing and launch. Every service is senior-led."
+    }
+  },
+  "ctaLabel": {
+    "ar": "ناقش مشروعك",
+    "en": "Discuss a project"
+  },
+  "expertise": {
+    "eyebrow": {
+      "ar": "خبرات متخصصة",
+      "en": "Specialist expertise"
+    },
+    "title": {
+      "ar": "استكشف مجالات الهندسة الرئيسية بالتفصيل.",
+      "en": "Explore our core engineering disciplines in detail."
+    },
+    "disciplines": [
+      {
+        "href": "/ai-engineering",
+        "label": {
+          "ar": "هندسة الذكاء الاصطناعي",
+          "en": "AI Engineering"
+        }
+      },
+      {
+        "href": "/software-development",
+        "label": {
+          "ar": "تطوير البرمجيات",
+          "en": "Software Development"
+        }
+      },
+      {
+        "href": "/enterprise-engineering",
+        "label": {
+          "ar": "هندسة المؤسسات",
+          "en": "Enterprise Engineering"
+        }
+      }
+    ]
+  }
+}

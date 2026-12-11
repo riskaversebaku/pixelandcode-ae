@@ -1,0 +1,58 @@
+{
+  "serviceId": "enterprise-frontend",
+  "number": "04",
+  "icon": "platform",
+  "accent": "violet",
+  "eyebrow": {
+    "ar": "هندسة واجهات المؤسسات",
+    "en": "Enterprise frontend engineering"
+  },
+  "title": {
+    "ar": "واجهات مؤسسية قابلة للصيانة والتوسع",
+    "en": "Enterprise interfaces built to evolve"
+  },
+  "description": {
+    "ar": "ندعم الفرق في هندسة وتحديث تطبيقات React وNext.js وTypeScript المعقدة، مع مكونات قابلة لإعادة الاستخدام وأداء ووصول واختبارات عملية.",
+    "en": "We help teams architect and modernize complex React, Next.js and TypeScript applications with reusable systems, performance, accessibility and practical testing."
+  },
+  "deliverables": {
+    "ar": [
+      "هندسة وتحديث الواجهات",
+      "أنظمة تصميم ومكونات",
+      "إدارة الحالة والبيانات",
+      "أداء ووصول واختبارات"
+    ],
+    "en": [
+      "Frontend architecture and modernization",
+      "Design systems and components",
+      "State and server-state management",
+      "Performance, accessibility and testing"
+    ]
+  },
+  "outcome": {
+    "ar": "أطلق منتجاً يمكن أن ينمو مع العمل.",
+    "en": "Launch a product that can scale with the business."
+  },
+  "keywords": {
+    "ar": [
+      "واجهات مؤسسية قابلة للصيانة والتوسع",
+      "هندسة واجهات المؤسسات",
+      "هندسة وتحديث الواجهات",
+      "أنظمة تصميم ومكونات",
+      "إدارة الحالة والبيانات",
+      "أداء ووصول واختبارات",
+      "شركة تطوير برمجيات دبي",
+      "هندسة برمجيات الإمارات"
+    ],
+    "en": [
+      "Enterprise interfaces built to evolve",
+      "Enterprise frontend engineering",
+      "Frontend architecture and modernization",
+      "Design systems and components",
+      "State and server-state management",
+      "Performance, accessibility and testing",
+      "software development Dubai",
+      "software engineering UAE"
+    ]
+  }
+}

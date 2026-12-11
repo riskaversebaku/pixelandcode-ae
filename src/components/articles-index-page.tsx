@@ -1,9 +1,12 @@
 import { ArticleCard } from "@/components/article-card";
 import { CtaBand } from "@/components/cta-band";
+import { JsonLd } from "@/components/json-ld";
 import { PageIntro } from "@/components/page-intro";
 import type { Article } from "@/data/article-meta";
+import { cmsPages } from "@/data/cms-pages";
 import type { Locale } from "@/lib/i18n";
 import { LINKEDIN } from "@/lib/site";
+import { getPageStructuredData } from "@/lib/structured-data";
 
 export function ArticlesIndexPage({
   locale,
@@ -12,28 +15,19 @@ export function ArticlesIndexPage({
   locale: Locale;
   articles: Article[];
 }) {
-  const isAr = locale === "ar";
+  const content = cmsPages.articles;
 
   return (
     <>
+      <JsonLd data={getPageStructuredData(content.seo, locale)} />
       <PageIntro
-        eyebrow={isAr ? "الحقل المعرفي" : "Field notes"}
-        title={
-          isAr ? (
-            <>أفكار من <span>خط البناء.</span></>
-          ) : (
-            <>Notes from the <span>build line.</span></>
-          )
-        }
-        copy={
-          isAr
-            ? "مقالات عن وكلاء الذكاء الاصطناعي، هندسة المنتجات، والتحول الرقمي. المنشورات الأصلية متاحة أيضاً على LinkedIn."
-            : "Essays on AI agents, product engineering and digital transformation. The original publications are also available on LinkedIn."
-        }
+        eyebrow={content.intro.eyebrow[locale]}
+        title={<>{content.intro.title[locale]} <span>{content.intro.titleAccent[locale]}</span></>}
+        copy={content.intro.copy[locale]}
         aside={
           <div className="article-intro-meta">
-            <span><strong>{articles.length}</strong> {isAr ? "مقالات" : "articles"}</span>
-            <a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <span><strong>{articles.length}</strong> {content.countLabel[locale]}</span>
+            <a href={LINKEDIN} target="_blank" rel="noreferrer">{content.linkedinLabel}</a>
           </div>
         }
       />

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { ContactPage } from "@/components/contact-page";
+import { cmsPages } from "@/data/cms-pages";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact PIXEL & CODE",
-  description: "Discuss a software engineering, AI integration, automation or enterprise frontend project.",
-  alternates: { canonical: "/en/contact", languages: { ar: "/contact", en: "/en/contact" } },
-};
+export const metadata: Metadata = buildPageMetadata(
+  cmsPages.contact.seo,
+  "en",
+);
 
 export default function Page() {
   return <ContactPage locale="en" />;

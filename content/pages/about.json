@@ -1,0 +1,156 @@
+{
+  "_template": "about",
+  "pageKey": "about",
+  "seo": {
+    "title": {
+      "ar": "عن PIXEL & CODE",
+      "en": "About PIXEL & CODE"
+    },
+    "description": {
+      "ar": "شركة هندسة برمجيات وذكاء اصطناعي مسجلة في دبي ولها حضور هندسي في براغ.",
+      "en": "A Dubai-registered software engineering and AI company with an engineering presence in Prague."
+    },
+    "keywords": {
+      "ar": [
+        "Pixel and Code",
+        "شركة برمجيات دبي",
+        "شركة هندسة برمجيات الإمارات",
+        "تطوير برمجيات دبي",
+        "حبيب محمدوف",
+        "استوديو تطوير برمجيات",
+        "هندسة منتجات رقمية",
+        "شركة تقنية دبي براغ"
+      ],
+      "en": [
+        "Pixel & Code",
+        "Pixel and Code Dubai",
+        "software engineering company Dubai",
+        "custom software company UAE",
+        "Habib Mammadov",
+        "Dubai Prague software company",
+        "digital product engineering",
+        "enterprise software consultancy"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "شركة هندسة برمجيات في دبي",
+      "en": "software engineering company Dubai"
+    },
+    "aiSummary": {
+      "ar": "تأسست Pixel & Code – FZCO في يونيو 2025 في دبي، وتعمل مع فرق دولية من دبي وبراغ في هندسة المنتجات والذكاء الاصطناعي والمنصات المؤسسية.",
+      "en": "Pixel & Code – FZCO was established in Dubai in June 2025 and works with international teams from Dubai and Prague across product engineering, AI and enterprise platforms."
+    },
+    "socialTitle": {
+      "ar": "عن PIXEL & CODE",
+      "en": "About PIXEL & CODE"
+    },
+    "socialDescription": {
+      "ar": "شركة هندسة برمجيات وذكاء اصطناعي مسجلة في دبي ولها حضور هندسي في براغ.",
+      "en": "A Dubai-registered software engineering and AI company with an engineering presence in Prague."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "عن PIXEL & CODE — Pixel & Code",
+      "en": "About PIXEL & CODE — Pixel & Code"
+    },
+    "canonicalPath": "/about",
+    "noIndex": false,
+    "schemaType": "AboutPage",
+    "changeFrequency": "monthly",
+    "priority": 0.8
+  },
+  "intro": {
+    "eyebrow": {
+      "ar": "عن PIXEL & CODE",
+      "en": "About PIXEL & CODE"
+    },
+    "title": {
+      "ar": "هندسة دقيقة. ذكاء عملي.",
+      "en": "Precise engineering. Practical intelligence."
+    },
+    "copy": {
+      "ar": "PIXEL & CODE – FZCO شركة هندسة برمجيات مسجلة في دبي، تأسست في يونيو 2025، ولها حضور أوروبي في براغ.",
+      "en": "PIXEL & CODE – FZCO is a Dubai-registered software engineering company established in June 2025, with a European presence in Prague."
+    }
+  },
+  "belief": {
+    "eyebrow": {
+      "ar": "ما نؤمن به",
+      "en": "What we believe"
+    },
+    "title": {
+      "ar": "التقنية المتقدمة يجب أن تكون عملية وموثوقة.",
+      "en": "Advanced technology should be practical and dependable."
+    },
+    "copy": {
+      "ar": "نصمم ونطور وندمج حلولاً رقمية تساعد المؤسسات على حل المشكلات المعقدة وتبسيط العمليات وبناء تجارب برمجية أفضل. نجمع انضباط هندسة المؤسسات مع إمكانات الذكاء الاصطناعي الحديثة، مع التركيز على النتيجة وليس الضجيج.",
+      "en": "We design, develop and integrate digital solutions that help organizations solve complex problems, streamline operations and create better software experiences. Our work combines enterprise engineering discipline with modern AI capabilities, focused on outcomes rather than hype."
+    }
+  },
+  "principles": [
+    {
+      "title": {
+        "ar": "هندسة تقود التسليم",
+        "en": "Engineering-led delivery"
+      },
+      "copy": {
+        "ar": "نركز على البنية والجودة وقابلية الصيانة والتكامل الحقيقي، لا على مخرجات سريعة يصعب تشغيلها.",
+        "en": "We focus on architecture, quality, maintainability and real integration—not fast output that becomes difficult to operate."
+      }
+    },
+    {
+      "title": {
+        "ar": "ذكاء اصطناعي عملي",
+        "en": "Practical intelligence"
+      },
+      "copy": {
+        "ar": "نستخدم الذكاء الاصطناعي عندما يضيف قيمة قابلة للقياس داخل برنامج موثوق، لا كطبقة تسويقية منفصلة.",
+        "en": "We apply AI where it creates measurable value inside dependable software, not as a disconnected marketing layer."
+      }
+    },
+    {
+      "title": {
+        "ar": "تعاون مرن وواضح",
+        "en": "Flexible collaboration"
+      },
+      "copy": {
+        "ar": "نعمل عبر اكتشاف محدد، أو مشروع بنطاق واضح، أو دعم هندسي مستمر للفرق القائمة.",
+        "en": "Engage us for focused discovery, scoped delivery or ongoing specialist support within an existing team."
+      }
+    },
+    {
+      "title": {
+        "ar": "منظور دولي",
+        "en": "International perspective"
+      },
+      "copy": {
+        "ar": "شركة مسجلة في دبي بحضور هندسي في براغ وتعاون عن بُعد مع فرق دولية.",
+        "en": "A Dubai-registered company with an engineering presence in Prague, working remotely with international teams."
+      }
+    }
+  ],
+  "founder": {
+    "eyebrow": {
+      "ar": "المؤسس",
+      "en": "Founder"
+    },
+    "name": "Habib Mammadov",
+    "role": {
+      "ar": "المؤسس · مهندس برمجيات أول وذكاء اصطناعي",
+      "en": "Founder · Senior Software & AI Engineer"
+    },
+    "bio": {
+      "ar": "تتضمن خلفيته المهنية عملاً هندسياً في بيئات مؤسسية دولية مثل Pandora وNovartis، مع تركيز على React وNext.js وTypeScript وهندسة الواجهات الحديثة. تمتد اهتماماته الحالية إلى تطبيقات LLM والوكلاء وRAG والأتمتة وقابلية مراقبة الذكاء الاصطناعي.",
+      "en": "His professional background includes engineering work in international enterprise environments such as Pandora and Novartis, focused on React, Next.js, TypeScript and modern frontend architecture. His current work extends into LLM applications, agents, RAG, automation and AI observability."
+    },
+    "linkLabel": {
+      "ar": "عرض LinkedIn",
+      "en": "View LinkedIn"
+    },
+    "image": "/brand/habib-founder-color.jpg",
+    "imageAlt": {
+      "ar": "حبيب محمدوف، مؤسس PIXEL & CODE",
+      "en": "Habib Mammadov, founder of PIXEL & CODE"
+    }
+  }
+}

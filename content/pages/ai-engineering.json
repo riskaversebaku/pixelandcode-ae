@@ -1,0 +1,158 @@
+{
+  "_template": "capability",
+  "pageKey": "ai-engineering",
+  "seo": {
+    "title": {
+      "ar": "هندسة الذكاء الاصطناعي والأتمتة الذكية",
+      "en": "AI Engineering and Intelligent Automation"
+    },
+    "description": {
+      "ar": "وكلاء الذكاء الاصطناعي، RAG، تكامل نماذج اللغة، البحث الذكي، معالجة المستندات والتقييم والمراقبة.",
+      "en": "AI agents, RAG, LLM integrations, intelligent search, document workflows, evaluation and observability."
+    },
+    "keywords": {
+      "ar": [
+        "تطوير وكلاء ذكاء اصطناعي",
+        "هندسة الذكاء الاصطناعي دبي",
+        "تطبيقات LLM",
+        "نظام RAG",
+        "أتمتة المستندات بالذكاء الاصطناعي",
+        "مراقبة وكلاء AI",
+        "حوكمة الذكاء الاصطناعي",
+        "تكامل OpenAI",
+        "مساعد معرفة داخلي"
+      ],
+      "en": [
+        "enterprise AI agent development",
+        "AI engineering Dubai",
+        "LLM application development",
+        "RAG development company",
+        "AI document automation",
+        "AI agent observability",
+        "AI governance",
+        "OpenAI integration Dubai",
+        "internal knowledge assistant"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "تطوير وكلاء ذكاء اصطناعي للشركات",
+      "en": "enterprise AI agent development"
+    },
+    "aiSummary": {
+      "ar": "تقدم Pixel & Code هندسة تطبيقات الذكاء الاصطناعي، وكلاء متعددي الخطوات، RAG، معالجة المستندات، التقييم والمراقبة والموافقات البشرية.",
+      "en": "Pixel & Code provides AI engineering for multi-step agents, RAG, document workflows, evaluations, observability and human approvals."
+    },
+    "socialTitle": {
+      "ar": "هندسة الذكاء الاصطناعي والأتمتة الذكية",
+      "en": "AI Engineering and Intelligent Automation"
+    },
+    "socialDescription": {
+      "ar": "وكلاء الذكاء الاصطناعي، RAG، تكامل نماذج اللغة، البحث الذكي، معالجة المستندات والتقييم والمراقبة.",
+      "en": "AI agents, RAG, LLM integrations, intelligent search, document workflows, evaluation and observability."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "هندسة الذكاء الاصطناعي والأتمتة الذكية — Pixel & Code",
+      "en": "AI Engineering and Intelligent Automation — Pixel & Code"
+    },
+    "canonicalPath": "/ai-engineering",
+    "noIndex": false,
+    "schemaType": "Service",
+    "changeFrequency": "monthly",
+    "priority": 0.9
+  },
+  "intro": {
+    "eyebrow": {
+      "ar": "هندسة الذكاء الاصطناعي",
+      "en": "AI engineering"
+    },
+    "title": {
+      "ar": "ذكاء اصطناعي يعمل بعد العرض التجريبي.",
+      "en": "AI that works beyond the demo."
+    },
+    "copy": {
+      "ar": "نصمم وندمج تطبيقات ذكاء اصطناعي تتعامل مع معلومات وأنظمة أعمال حقيقية، مع صلاحيات وحدود ومراقبة واضحة.",
+      "en": "We design and integrate AI-enabled software that works with real business information and systems, with explicit permissions, controls and observability."
+    }
+  },
+  "capabilitiesSection": {
+    "eyebrow": {
+      "ar": "القدرات",
+      "en": "Capabilities"
+    },
+    "title": {
+      "ar": "من النموذج إلى تدفق موثوق",
+      "en": "From model to reliable workflow"
+    }
+  },
+  "capabilities": [
+    {
+      "title": {
+        "ar": "وكلاء وأدوات",
+        "en": "Agents and tool use"
+      },
+      "copy": {
+        "ar": "تدفقات متعددة الخطوات تربط النماذج بالأدوات والأنظمة والموافقات البشرية.",
+        "en": "Multi-step workflows connecting models to tools, business systems and human approvals."
+      }
+    },
+    {
+      "title": {
+        "ar": "RAG والمعرفة",
+        "en": "RAG and knowledge"
+      },
+      "copy": {
+        "ar": "مساعدات بحث ومعرفة تعتمد على مصادر المؤسسة مع استرجاع وإسناد واضح.",
+        "en": "Knowledge assistants grounded in organizational sources with explicit retrieval and citations."
+      }
+    },
+    {
+      "title": {
+        "ar": "المستندات والبحث",
+        "en": "Documents and search"
+      },
+      "copy": {
+        "ar": "استخراج منظم ومعالجة مستندات وبحث ذكي ضمن تدفقات قابلة للمراجعة.",
+        "en": "Structured extraction, document processing and intelligent search inside reviewable workflows."
+      }
+    },
+    {
+      "title": {
+        "ar": "المراقبة والتقييم",
+        "en": "Observability and evaluation"
+      },
+      "copy": {
+        "ar": "تتبّع التنفيذ، ومجموعات تقييم، وحواجز أمان لفهم السلوك وتحسين الموثوقية.",
+        "en": "Execution tracing, evaluation sets and guardrails to understand behavior and improve reliability."
+      }
+    }
+  ],
+  "applicationsSection": {
+    "eyebrow": {
+      "ar": "الاستخدام العملي",
+      "en": "Practical application"
+    },
+    "title": {
+      "ar": "أين نطبقه",
+      "en": "Where it applies"
+    }
+  },
+  "applications": {
+    "ar": [
+      "مساعدات المعرفة الداخلية والأسئلة على المستندات",
+      "دعم العملاء والفرق الداخلية",
+      "تدفقات البحث والتحليل",
+      "أتمتة عمليات أعمال متعددة الخطوات"
+    ],
+    "en": [
+      "Internal knowledge assistants and document Q&A",
+      "Customer and internal support augmentation",
+      "Research and analysis workflows",
+      "Multi-step business process automation"
+    ]
+  },
+  "note": {
+    "ar": "نميز بوضوح بين النماذج الأولية والقدرات المثبتة في الإنتاج، ونحدد المخاطر قبل اختيار النموذج أو البنية.",
+    "en": "We distinguish prototypes from production-proven capabilities and identify operational risks before selecting a model or architecture."
+  }
+}

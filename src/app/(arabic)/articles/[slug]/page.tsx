@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArticleDetailPage } from "@/components/article-detail-page";
 import { articles, getArticle } from "@/lib/articles";
-import { localizedArticleExcerpt, localizedArticleTitle } from "@/data/article-meta";
+import { buildArticleMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -19,17 +19,7 @@ export async function generateMetadata({
   const article = getArticle(slug);
   if (!article) return {};
 
-  return {
-    title: localizedArticleTitle("ar", article),
-    description: localizedArticleExcerpt("ar", article),
-    alternates: {
-      canonical: `/articles/${slug}`,
-      languages: {
-        ar: `/articles/${slug}`,
-        en: `/en/articles/${slug}`,
-      },
-    },
-  };
+  return buildArticleMetadata(article, "ar");
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

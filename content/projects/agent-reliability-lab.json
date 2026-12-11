@@ -1,0 +1,113 @@
+{
+  "slug": "agent-reliability-lab",
+  "kind": "open-source",
+  "featured": true,
+  "demoKey": "reliability-lab",
+  "demoTask": {
+    "ar": "شغّل سيناريو ثابتاً وقارن القرار المتوقع بقرار الوكيل وتفسيره.",
+    "en": "Run a fixed scenario and compare the expected decision with the simulated agent decision."
+  },
+  "year": "2026",
+  "category": {
+    "ar": "مفتوح المصدر",
+    "en": "Open source"
+  },
+  "client": "Open source",
+  "title": {
+    "ar": "Agent Reliability Lab",
+    "en": "Agent Reliability Lab"
+  },
+  "summary": {
+    "ar": "مختبر قابل للتشغيل يختبر ما إذا كان وكيل الذكاء الاصطناعي يتخذ قرارات صحيحة، لا فقط يستدعي الأدوات بنجاح.",
+    "en": "A deterministic lab that tests whether an AI agent makes the right business decision, not only whether its tool calls succeed."
+  },
+  "description": {
+    "ar": "يربط OpenTelemetry وJaejer مع مقيّم مستقل لسيناريوهات الدعم، ويكشف الحالة التي ينجح فيها التنفيذ تقنياً بينما يفشل القرار.",
+    "en": "Connects OpenTelemetry and Jaeger with an independent evaluator for support scenarios, exposing cases where execution succeeds while the business decision fails."
+  },
+  "seo": {
+    "title": {
+      "ar": "Agent Reliability Lab",
+      "en": "Agent Reliability Lab"
+    },
+    "description": {
+      "ar": "مختبر قابل للتشغيل يختبر ما إذا كان وكيل الذكاء الاصطناعي يتخذ قرارات صحيحة، لا فقط يستدعي الأدوات بنجاح.",
+      "en": "A deterministic lab that tests whether an AI agent makes the right business decision, not only whether its tool calls succeed."
+    },
+    "keywords": {
+      "ar": [
+        "Agent Reliability Lab",
+        "مفتوح المصدر",
+        "TypeScript",
+        "OpenTelemetry",
+        "Jaeger",
+        "Node.js",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "Agent Reliability Lab",
+        "Open source",
+        "TypeScript",
+        "OpenTelemetry",
+        "Jaeger",
+        "Node.js",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "Agent Reliability Lab",
+      "en": "Agent Reliability Lab"
+    },
+    "aiSummary": {
+      "ar": "مختبر قابل للتشغيل يختبر ما إذا كان وكيل الذكاء الاصطناعي يتخذ قرارات صحيحة، لا فقط يستدعي الأدوات بنجاح.",
+      "en": "A deterministic lab that tests whether an AI agent makes the right business decision, not only whether its tool calls succeed."
+    },
+    "socialTitle": {
+      "ar": "Agent Reliability Lab",
+      "en": "Agent Reliability Lab"
+    },
+    "socialDescription": {
+      "ar": "مختبر قابل للتشغيل يختبر ما إذا كان وكيل الذكاء الاصطناعي يتخذ قرارات صحيحة، لا فقط يستدعي الأدوات بنجاح.",
+      "en": "A deterministic lab that tests whether an AI agent makes the right business decision, not only whether its tool calls succeed."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "مشروع Agent Reliability Lab",
+      "en": "Agent Reliability Lab project"
+    },
+    "canonicalPath": "/portfolio/agent-reliability-lab",
+    "noIndex": false,
+    "schemaType": "SoftwareApplication",
+    "changeFrequency": "monthly",
+    "priority": 0.8
+  },
+  "highlights": {
+    "ar": [
+      "تتبع موزع",
+      "تقييم مستقل للقرار",
+      "سيناريوهات قابلة للتكرار",
+      "بوابة نشر"
+    ],
+    "en": [
+      "Distributed tracing",
+      "Independent decision evaluation",
+      "Reproducible scenarios",
+      "Deployment gate"
+    ]
+  },
+  "stack": [
+    "TypeScript",
+    "OpenTelemetry",
+    "Jaeger",
+    "Node.js"
+  ],
+  "imageAlt": {
+    "ar": "مشروع Agent Reliability Lab",
+    "en": "Agent Reliability Lab project"
+  },
+  "externalUrl": "https://github.com/riskaversebaku/agent-reliability-lab",
+  "repositoryUrl": "https://github.com/riskaversebaku/agent-reliability-lab",
+  "visual": "lab"
+}

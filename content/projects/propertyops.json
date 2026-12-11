@@ -1,0 +1,117 @@
+{
+  "slug": "propertyops",
+  "kind": "case-study",
+  "featured": true,
+  "demoKey": "property-approval",
+  "demoTask": {
+    "ar": "راجع طلب صيانة خيالياً ثم وافق عليه أو أجّله لمشاهدة الخطوة التالية.",
+    "en": "Review a fictional maintenance request, then approve or defer it to see the next step."
+  },
+  "year": "2026",
+  "category": {
+    "ar": "عقارات",
+    "en": "Real estate"
+  },
+  "client": "Property operations concept",
+  "title": {
+    "ar": "PropertyOps",
+    "en": "PropertyOps"
+  },
+  "summary": {
+    "ar": "منصة تشغيل ذكية تحوّل طلبات الصيانة غير المهيكلة إلى إجراءات موثقة ومحددة الصلاحيات.",
+    "en": "An intelligent operations platform that turns unstructured maintenance requests into validated, permission-aware workflows."
+  },
+  "description": {
+    "ar": "يتعامل PropertyOps مع طلب مستأجر بسيط كبداية لعملية كاملة: تحديد العقار، التحقق من السجل، تصنيف المشكلة، اختيار الإجراء المناسب، طلب موافقة بشرية عند الحاجة، ثم تسجيل النتيجة في سجل قابل للتدقيق. صُمم كنموذج عملي لمديري العقارات الذين يعملون حالياً بين البريد وExcel وأنظمة متعددة.",
+    "en": "PropertyOps treats a tenant message as the start of a complete operational workflow: identify the property, validate the record, classify the issue, select the right action, request human approval when needed, and record the outcome in an auditable trail. It is a working product concept for property teams currently moving work between email, spreadsheets and disconnected systems."
+  },
+  "seo": {
+    "title": {
+      "ar": "PropertyOps",
+      "en": "PropertyOps"
+    },
+    "description": {
+      "ar": "منصة تشغيل ذكية تحوّل طلبات الصيانة غير المهيكلة إلى إجراءات موثقة ومحددة الصلاحيات.",
+      "en": "An intelligent operations platform that turns unstructured maintenance requests into validated, permission-aware workflows."
+    },
+    "keywords": {
+      "ar": [
+        "PropertyOps",
+        "عقارات",
+        "Next.js",
+        "TypeScript",
+        "OpenTelemetry",
+        "Zod",
+        "SQLite",
+        "برمجيات عقارية دبي",
+        "تقنية عقارية",
+        "PropertyTech"
+      ],
+      "en": [
+        "PropertyOps",
+        "Real estate",
+        "Next.js",
+        "TypeScript",
+        "OpenTelemetry",
+        "Zod",
+        "SQLite",
+        "real estate software Dubai",
+        "PropTech UAE",
+        "property technology"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "PropertyOps",
+      "en": "PropertyOps"
+    },
+    "aiSummary": {
+      "ar": "منصة تشغيل ذكية تحوّل طلبات الصيانة غير المهيكلة إلى إجراءات موثقة ومحددة الصلاحيات.",
+      "en": "An intelligent operations platform that turns unstructured maintenance requests into validated, permission-aware workflows."
+    },
+    "socialTitle": {
+      "ar": "PropertyOps",
+      "en": "PropertyOps"
+    },
+    "socialDescription": {
+      "ar": "منصة تشغيل ذكية تحوّل طلبات الصيانة غير المهيكلة إلى إجراءات موثقة ومحددة الصلاحيات.",
+      "en": "An intelligent operations platform that turns unstructured maintenance requests into validated, permission-aware workflows."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "معاينة طلب الصيانة والموافقة عليه",
+      "en": "Maintenance request and approval preview"
+    },
+    "canonicalPath": "/portfolio/propertyops",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.8
+  },
+  "highlights": {
+    "ar": [
+      "طلبات صيانة ذكية",
+      "سياسات وموافقات بشرية",
+      "تتبع كامل للإجراء",
+      "تكامل مع الأنظمة القائمة"
+    ],
+    "en": [
+      "Intelligent maintenance requests",
+      "Policies and human approvals",
+      "Full action history",
+      "Integration with existing systems"
+    ]
+  },
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "OpenTelemetry",
+    "Zod",
+    "SQLite"
+  ],
+  "imageAlt": {
+    "ar": "معاينة طلب الصيانة والموافقة عليه",
+    "en": "Maintenance request and approval preview"
+  },
+  "imageKind": "concept",
+  "visual": "property-ops"
+}

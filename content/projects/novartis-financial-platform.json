@@ -1,0 +1,134 @@
+{
+  "slug": "novartis-financial-platform",
+  "kind": "case-study",
+  "featured": false,
+  "demoKey": "enterprise-finance-dashboard",
+  "demoTask": {
+    "ar": "استكشف الميزانية والإنفاق والتوقعات عبر مخطط D3 تفاعلي وجدول مالي كبير مبني على TanStack Table.",
+    "en": "Explore budget, spend and forecast through an interactive D3 chart and a large TanStack financial ledger."
+  },
+  "year": "2023",
+  "category": {
+    "ar": "مؤسسات",
+    "en": "Enterprise"
+  },
+  "client": "Novartis",
+  "brandMark": "N",
+  "brandLabel": "NOVARTIS / ENTERPRISE",
+  "attribution": {
+    "ar": "خبرة مهنية للمؤسس · لا تمثل عميلاً مباشراً لـ PIXEL & CODE",
+    "en": "Founder professional experience · not presented as a direct PIXEL & CODE client"
+  },
+  "title": {
+    "ar": "تحليلات مالية مؤسسية",
+    "en": "Enterprise Finance Analytics"
+  },
+  "summary": {
+    "ar": "مساهمة في لوحات تحكم وجداول بيانات مالية عالية الكثافة ضمن فريق تطبيق مؤسسي كبير.",
+    "en": "Contributed dashboard and dense-table interfaces within a large enterprise financial application team."
+  },
+  "description": {
+    "ar": "مساهمة في واجهات React وTypeScript لتحليل الميزانيات والإنفاق والتوقعات ومراكز التكلفة داخل تطبيق مالي مؤسسي. ركز العمل على تنظيم بيانات كثيفة في لوحات قابلة للقراءة وجداول قابلة للفرز والتصفية، مع الحفاظ على وضوح الحالات والتفاصيل ضمن فريق تسليم كبير.",
+    "en": "Contributed React and TypeScript interfaces for budgets, spend, forecasts and cost centres within an enterprise financial application. The work focused on turning information-dense data into readable dashboards and sortable, filterable tables while retaining clear status and record-level detail inside a larger delivery team."
+  },
+  "seo": {
+    "title": {
+      "ar": "تحليلات مالية مؤسسية",
+      "en": "Enterprise Finance Analytics"
+    },
+    "description": {
+      "ar": "مساهمة في لوحات تحكم وجداول بيانات مالية عالية الكثافة ضمن فريق تطبيق مؤسسي كبير.",
+      "en": "Contributed dashboard and dense-table interfaces within a large enterprise financial application team."
+    },
+    "keywords": {
+      "ar": [
+        "تحليلات مالية مؤسسية",
+        "مؤسسات",
+        "React 19",
+        "Next.js 15",
+        "TypeScript",
+        "D3.js",
+        "TanStack Table",
+        "Tailwind CSS",
+        "Responsive SVG",
+        "Intl",
+        "Accessibility",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "Enterprise Finance Analytics",
+        "Enterprise",
+        "React 19",
+        "Next.js 15",
+        "TypeScript",
+        "D3.js",
+        "TanStack Table",
+        "Tailwind CSS",
+        "Responsive SVG",
+        "Intl",
+        "Accessibility",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "تحليلات مالية مؤسسية",
+      "en": "Enterprise Finance Analytics"
+    },
+    "aiSummary": {
+      "ar": "مساهمة في لوحات تحكم وجداول بيانات مالية عالية الكثافة ضمن فريق تطبيق مؤسسي كبير.",
+      "en": "Contributed dashboard and dense-table interfaces within a large enterprise financial application team."
+    },
+    "socialTitle": {
+      "ar": "تحليلات مالية مؤسسية",
+      "en": "Enterprise Finance Analytics"
+    },
+    "socialDescription": {
+      "ar": "مساهمة في لوحات تحكم وجداول بيانات مالية عالية الكثافة ضمن فريق تطبيق مؤسسي كبير.",
+      "en": "Contributed dashboard and dense-table interfaces within a large enterprise financial application team."
+    },
+    "socialImage": "/projects/novartis-dashboard.jpg",
+    "socialImageAlt": {
+      "ar": "لوحة مالية تفاعلية ببيانات خيالية تعرض مخطط D3 للتوزيع الإقليمي",
+      "en": "Interactive fictional finance dashboard showing a D3 spend chart and regional allocation"
+    },
+    "canonicalPath": "/portfolio/novartis-financial-platform",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.65
+  },
+  "highlights": {
+    "ar": [
+      "مراقبة الميزانية والإنفاق",
+      "تحليل مراكز التكلفة",
+      "جداول قابلة للفرز والتصفية",
+      "واجهات React مؤسسية"
+    ],
+    "en": [
+      "Budget and spend monitoring",
+      "Cost-centre analysis",
+      "Sortable and filterable ledgers",
+      "Enterprise React interfaces"
+    ]
+  },
+  "stack": [
+    "React 19",
+    "Next.js 15",
+    "TypeScript",
+    "D3.js",
+    "TanStack Table",
+    "Tailwind CSS",
+    "Responsive SVG",
+    "Intl",
+    "Accessibility"
+  ],
+  "image": "/projects/novartis-dashboard.jpg",
+  "imageAlt": {
+    "ar": "لوحة مالية تفاعلية ببيانات خيالية تعرض مخطط D3 للتوزيع الإقليمي",
+    "en": "Interactive fictional finance dashboard showing a D3 spend chart and regional allocation"
+  },
+  "imageKind": "preview",
+  "visual": "finance"
+}

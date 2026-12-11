@@ -37,7 +37,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <Link href={localizedPath(locale, "/articles")}>{copy.nav.articles}</Link>
           <Link href={localizedPath(locale, "/about")}>{copy.nav.about}</Link>
           <Link href={localizedPath(locale, "/contact")}>{copy.nav.contact}</Link>
-          <Link href={alternatePath} onClick={switchLanguage}>{locale === "ar" ? "English" : "العربية"}</Link>
+          <Link href={alternatePath} onClick={switchLanguage}>{copy.footer.language}</Link>
         </div>
         <div className="footer-column">
           <span className="footer-label">{copy.footer.social}</span>
@@ -47,12 +47,12 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <a href={GITHUB} target="_blank" rel="noreferrer">
             GitHub ↗
           </a>
-          <a href={`mailto:${EMAIL}`}>Email ↗</a>
+          <a href={`mailto:${EMAIL}`}>{copy.footer.emailLabel}</a>
         </div>
         <div className="footer-location">
           <span className="status-dot" />
-          <span>{locale === "ar" ? "دبي، الإمارات العربية المتحدة" : "Dubai, United Arab Emirates"}</span>
-          <span>{locale === "ar" ? "نعمل مع فرق حول العالم" : "Working with teams worldwide"}</span>
+          <span>{copy.footer.location}</span>
+          <span>{copy.footer.global}</span>
         </div>
       </div>
       <div className="shell footer-bottom">

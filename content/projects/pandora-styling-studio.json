@@ -1,0 +1,192 @@
+{
+  "slug": "pandora-styling-studio",
+  "kind": "case-study",
+  "featured": true,
+  "showDemo": false,
+  "demoKey": "bracelet",
+  "demoTask": {
+    "ar": "ابحث عن تعليق، وغيّر العرض بين ثنائي وثلاثي الأبعاد، ورتب التكوين، ثم عاين إضافته إلى السلة.",
+    "en": "Find a charm, switch between 2D and 3D, reorder the composition and preview adding it to bag."
+  },
+  "year": "2024",
+  "category": {
+    "ar": "تجارة إلكترونية",
+    "en": "E-commerce"
+  },
+  "client": "Pandora",
+  "brandMark": "P",
+  "brandLabel": "PANDORA",
+  "attribution": {
+    "ar": "خبرة مهنية للمؤسس · لا تمثل عميلاً مباشراً لـ PIXEL & CODE",
+    "en": "Founder professional experience · not presented as a direct PIXEL & CODE client"
+  },
+  "title": {
+    "ar": "Pandora Styling Studio",
+    "en": "Pandora Styling Studio"
+  },
+  "summary": {
+    "ar": "تجربة تجارة إلكترونية لبناء أساور Pandora بصرياً، مع عرض ثنائي وثلاثي الأبعاد وأسعار وعروض مباشرة وإضافة التصميم كاملاً إلى السلة.",
+    "en": "Pandora's visual bracelet-customization experience with 2D and interactive 3D views, live pricing, promotions and whole-design add to bag."
+  },
+  "description": {
+    "ar": "ساهمت في Styling Studio كواجهة microfrontend مستقلة تُحمّل عبر Module Federation داخل متاجر Pandora. تجمع التجربة اختيار السوار والبحث عن التعليقات وترتيبها بالسحب، والتصيير ثنائي وثلاثي الأبعاد، والأسعار والعروض الخاصة بكل سوق، وإضافة التكوين كاملاً إلى السلة. يدعمها BFF عبر Modern.js يربط طبقة التجارة وبيانات المنتجات والبحث والمحتوى والأصول ثلاثية الأبعاد.",
+    "en": "Contributed to Styling Studio as an independently deployed microfrontend loaded through Module Federation across Pandora storefronts. The experience combines bracelet selection, charm search and drag reordering, 2D/3D visualization, market-aware pricing and promotions, and whole-design add to bag. A Modern.js BFF connects it to commerce, product, search, content and 3D-asset services."
+  },
+  "seo": {
+    "title": {
+      "ar": "Pandora Styling Studio",
+      "en": "Pandora Styling Studio"
+    },
+    "description": {
+      "ar": "تجربة تجارة إلكترونية لبناء أساور Pandora بصرياً، مع عرض ثنائي وثلاثي الأبعاد وأسعار وعروض مباشرة وإضافة التصميم كاملاً إلى السلة.",
+      "en": "Pandora's visual bracelet-customization experience with 2D and interactive 3D views, live pricing, promotions and whole-design add to bag."
+    },
+    "keywords": {
+      "ar": [
+        "Pandora Styling Studio",
+        "تجارة إلكترونية",
+        "React 18",
+        "TypeScript",
+        "Node.js",
+        "TanStack Query",
+        "Three.js",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Docker",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "Pandora Styling Studio",
+        "E-commerce",
+        "React 18",
+        "TypeScript",
+        "Node.js",
+        "TanStack Query",
+        "Three.js",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Docker",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "Pandora Styling Studio",
+      "en": "Pandora Styling Studio"
+    },
+    "aiSummary": {
+      "ar": "تجربة تجارة إلكترونية لبناء أساور Pandora بصرياً، مع عرض ثنائي وثلاثي الأبعاد وأسعار وعروض مباشرة وإضافة التصميم كاملاً إلى السلة.",
+      "en": "Pandora's visual bracelet-customization experience with 2D and interactive 3D views, live pricing, promotions and whole-design add to bag."
+    },
+    "socialTitle": {
+      "ar": "Pandora Styling Studio",
+      "en": "Pandora Styling Studio"
+    },
+    "socialDescription": {
+      "ar": "تجربة تجارة إلكترونية لبناء أساور Pandora بصرياً، مع عرض ثنائي وثلاثي الأبعاد وأسعار وعروض مباشرة وإضافة التصميم كاملاً إلى السلة.",
+      "en": "Pandora's visual bracelet-customization experience with 2D and interactive 3D views, live pricing, promotions and whole-design add to bag."
+    },
+    "socialImage": "/projects/pandora-live.jpg",
+    "socialImageAlt": {
+      "ar": "منشئ أساور Pandora مع كتالوج التعليقات وتكوين السوار المحدد",
+      "en": "Pandora bracelet builder showing the charm catalogue and selected bracelet"
+    },
+    "canonicalPath": "/portfolio/pandora-styling-studio",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.8
+  },
+  "aiIntegration": {
+    "ar": "لم يكن نموذج ذكاء اصطناعي ضمن نطاق المنتج. تعتمد التجربة على بيانات الكتالوج المنظمة وقواعد التكوين والبحث والتسعير والعروض.",
+    "en": "No AI model was part of the product scope. The experience is driven by structured catalogue data, composition rules, search, pricing and promotion services."
+  },
+  "caseStudy": {
+    "context": {
+      "ar": "يتيح Styling Studio للعملاء اختيار سوار وإضافة التعليقات وترتيبها ومشاهدة التصميم ثنائي أو ثلاثي الأبعاد مع أسعار وعروض دقيقة لكل سوق، ثم إضافة التصميم كاملاً إلى السلة.",
+      "en": "Styling Studio lets customers choose a bracelet, add and reorder charms, inspect the design in 2D or interactive 3D with market-accurate pricing and promotions, then add the complete composition to bag."
+    },
+    "challenge": {
+      "ar": "كان المطلوب تقديم تجربة تخصيص غنية تعمل داخل عدة متاجر وواجهات مضيفة، مع الحفاظ على أداء العرض ثلاثي الأبعاد، وقواعد التجارة لكل سوق، والوصولية، والتكامل دون ربط المنتج بمضيف واحد.",
+      "en": "The challenge was delivering a rich configurator across multiple storefront hosts while preserving 3D performance, market-specific commerce rules, accessibility and integration without coupling the product to one host."
+    },
+    "solution": {
+      "ar": "تم فصل التجربة كواجهة Module Federation مع حالة عميل وخادم مستقلة، وتحميل كسول للعرض ثلاثي الأبعاد، وBFF موحّد للمنتجات والبحث والأسعار والعروض والسلة والترجمات والأصول.",
+      "en": "The solution separates the experience as a Module Federation remote with dedicated client and server state, lazy-loaded 3D rendering, and a BFF for products, search, pricing, promotions, baskets, translations and assets."
+    }
+  },
+  "architecture": [
+    {
+      "name": {
+        "ar": "التكامل مع المتجر",
+        "en": "Storefront integration"
+      },
+      "description": {
+        "ar": "واجهة مستقلة تُحمّل عبر Module Federation داخل PWA وواجهات Spark، وتتواصل مع المضيف عبر أحداث PCP وعقود واضحة.",
+        "en": "An independently deployed Module Federation remote loaded by PWA and Spark storefronts, communicating through PCP events and explicit host contracts."
+      }
+    },
+    {
+      "name": {
+        "ar": "تجربة Styling Studio",
+        "en": "Styling Studio experience"
+      },
+      "description": {
+        "ar": "React 18 مع Zustand وTanStack Query والبحث الافتراضي والسحب باللمس، إضافة إلى عرض DOM ثنائي الأبعاد وThree.js ثلاثي الأبعاد.",
+        "en": "React 18 with Zustand, TanStack Query, virtualized discovery and touch drag-and-drop, plus DOM-based 2D and Three.js-powered 3D visualization."
+      }
+    },
+    {
+      "name": {
+        "ar": "واجهة BFF",
+        "en": "Backend for frontend"
+      },
+      "description": {
+        "ar": "خادم Modern.js للمنتجات والبحث والتكوين والأسعار والعروض والسلال والترجمات والأصول ثلاثية الأبعاد، مع تحقق وتخزين مؤقت ومراقبة.",
+        "en": "A Modern.js BFF for products, search, compositions, pricing, promotions, baskets, translations and 3D assets, with validation, caching and observability."
+      }
+    },
+    {
+      "name": {
+        "ar": "منظومة التجارة",
+        "en": "Commerce ecosystem"
+      },
+      "description": {
+        "ar": "تكامل مع DOL وSalesforce Commerce وBloomreach وAmplience وLaunchDarkly وTealium وNew Relic عبر بوابة Kong.",
+        "en": "Integration with DOL, Salesforce Commerce, Bloomreach, Amplience, LaunchDarkly, Tealium and New Relic through the Kong gateway."
+      }
+    }
+  ],
+  "highlights": {
+    "ar": [
+      "تخصيص ثنائي وثلاثي الأبعاد",
+      "أسعار وعروض مباشرة",
+      "بحث وترتيب التعليقات",
+      "إضافة التصميم كاملاً إلى السلة"
+    ],
+    "en": [
+      "2D and interactive 3D customization",
+      "Live pricing and promotions",
+      "Charm search and reordering",
+      "Whole-design add to bag"
+    ]
+  },
+  "stack": [
+    "React 18",
+    "TypeScript",
+    "Node.js",
+    "TanStack Query",
+    "Three.js",
+    "Tailwind CSS",
+    "Framer Motion",
+    "Docker"
+  ],
+  "image": "/projects/pandora-live.jpg",
+  "imageAlt": {
+    "ar": "منشئ أساور Pandora مع كتالوج التعليقات وتكوين السوار المحدد",
+    "en": "Pandora bracelet builder showing the charm catalogue and selected bracelet"
+  },
+  "imageKind": "production",
+  "visual": "pandora"
+}

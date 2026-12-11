@@ -1,0 +1,113 @@
+{
+  "slug": "users-widget",
+  "kind": "open-source",
+  "featured": false,
+  "demoKey": "users-widget",
+  "demoTask": {
+    "ar": "غيّر فترة التقرير لمشاهدة الإحصاءات والملخص المحدث.",
+    "en": "Switch the reporting range to see updated statistics and summary text."
+  },
+  "year": "2026",
+  "category": {
+    "ar": "مفتوح المصدر",
+    "en": "Open source"
+  },
+  "client": "Open source",
+  "title": {
+    "ar": "Users Widget",
+    "en": "Users Widget"
+  },
+  "summary": {
+    "ar": "مكوّن React قابل لإعادة الاستخدام لعرض إحصاءات المستخدمين، مع Storybook وواجهة API.",
+    "en": "A reusable React widget for user statistics, backed by a typed API and documented with Storybook."
+  },
+  "description": {
+    "ar": "مكوّن قابل للتوزيع مبني بـReact وTypeScript وVite، ويتضمن حالات تحميل وخطأ وحدود أمان وواجهة API صغيرة.",
+    "en": "A distributable component built with React, TypeScript and Vite, including loading and error states, error boundaries and a small API."
+  },
+  "seo": {
+    "title": {
+      "ar": "Users Widget",
+      "en": "Users Widget"
+    },
+    "description": {
+      "ar": "مكوّن React قابل لإعادة الاستخدام لعرض إحصاءات المستخدمين، مع Storybook وواجهة API.",
+      "en": "A reusable React widget for user statistics, backed by a typed API and documented with Storybook."
+    },
+    "keywords": {
+      "ar": [
+        "Users Widget",
+        "مفتوح المصدر",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Python",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "Users Widget",
+        "Open source",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Python",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "Users Widget",
+      "en": "Users Widget"
+    },
+    "aiSummary": {
+      "ar": "مكوّن React قابل لإعادة الاستخدام لعرض إحصاءات المستخدمين، مع Storybook وواجهة API.",
+      "en": "A reusable React widget for user statistics, backed by a typed API and documented with Storybook."
+    },
+    "socialTitle": {
+      "ar": "Users Widget",
+      "en": "Users Widget"
+    },
+    "socialDescription": {
+      "ar": "مكوّن React قابل لإعادة الاستخدام لعرض إحصاءات المستخدمين، مع Storybook وواجهة API.",
+      "en": "A reusable React widget for user statistics, backed by a typed API and documented with Storybook."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "مشروع Users Widget",
+      "en": "Users Widget project"
+    },
+    "canonicalPath": "/portfolio/users-widget",
+    "noIndex": false,
+    "schemaType": "SoftwareApplication",
+    "changeFrequency": "monthly",
+    "priority": 0.65
+  },
+  "highlights": {
+    "ar": [
+      "مكوّن قابل للنشر",
+      "React 19",
+      "Storybook",
+      "API بلغة Python"
+    ],
+    "en": [
+      "Publishable component",
+      "React 19",
+      "Storybook",
+      "Python API"
+    ]
+  },
+  "stack": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Python"
+  ],
+  "imageAlt": {
+    "ar": "مشروع Users Widget",
+    "en": "Users Widget project"
+  },
+  "externalUrl": "https://github.com/riskaversebaku/users-widget",
+  "repositoryUrl": "https://github.com/riskaversebaku/users-widget",
+  "visual": "widget"
+}

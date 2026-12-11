@@ -1,0 +1,98 @@
+{
+  "_template": "portfolio",
+  "pageKey": "portfolio",
+  "seo": {
+    "title": {
+      "ar": "الأعمال والمشاريع",
+      "en": "Work and projects"
+    },
+    "description": {
+      "ar": "مشاريع Pixel&Code ومساهماتها في المنتجات الرقمية والذكاء الاصطناعي والمنصات المؤسسية.",
+      "en": "Pixel&Code projects and contributions across digital products, AI and enterprise platforms."
+    },
+    "keywords": {
+      "ar": [
+        "أعمال تطوير برمجيات",
+        "محفظة ذكاء اصطناعي",
+        "دراسات حالة برمجية",
+        "برمجيات عقارية دبي",
+        "React وNext.js",
+        "مشاريع مفتوحة المصدر",
+        "منصات مؤسسية"
+      ],
+      "en": [
+        "software development portfolio",
+        "AI portfolio Dubai",
+        "software case studies",
+        "real estate software projects",
+        "React Next.js projects",
+        "open source projects",
+        "enterprise platform case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "أعمال تطوير برمجيات وذكاء اصطناعي",
+      "en": "AI and software development portfolio"
+    },
+    "aiSummary": {
+      "ar": "تضم محفظة Pixel & Code دراسات حالة في الذكاء الاصطناعي والبرمجيات العقارية والمنصات المؤسسية والتجارة الإلكترونية ومشاريع مفتوحة المصدر.",
+      "en": "The Pixel & Code portfolio includes AI, real estate software, enterprise platforms, e-commerce and open-source case studies."
+    },
+    "socialTitle": {
+      "ar": "الأعمال والمشاريع",
+      "en": "Work and projects"
+    },
+    "socialDescription": {
+      "ar": "مشاريع Pixel&Code ومساهماتها في المنتجات الرقمية والذكاء الاصطناعي والمنصات المؤسسية.",
+      "en": "Pixel&Code projects and contributions across digital products, AI and enterprise platforms."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "الأعمال والمشاريع — Pixel & Code",
+      "en": "Work and projects — Pixel & Code"
+    },
+    "canonicalPath": "/portfolio",
+    "noIndex": false,
+    "schemaType": "CollectionPage",
+    "changeFrequency": "weekly",
+    "priority": 0.9
+  },
+  "hero": {
+    "eyebrow": {
+      "ar": "الأعمال",
+      "en": "Selected work"
+    },
+    "title": {
+      "ar": "أنظمة رقمية مصممة للعمل الحقيقي.",
+      "en": "Digital systems designed for real work."
+    },
+    "copy": {
+      "ar": "دراسات حالة تشرح المشكلة، ونطاق المساهمة، والقرارات التقنية، ودور الذكاء الاصطناعي بوضوح—من دون صور زخرفية.",
+      "en": "Case studies explaining the problem, contribution, engineering decisions and role of AI clearly—without decorative imagery."
+    },
+    "stats": [
+      {
+        "label": {
+          "ar": "دراسات مختارة",
+          "en": "Selected studies"
+        },
+        "value": "04",
+        "detail": {
+          "ar": "04",
+          "en": "04"
+        }
+      },
+      {
+        "label": {
+          "ar": "التغطية",
+          "en": "Coverage"
+        },
+        "value": "",
+        "detail": {
+          "ar": "منتج · تقنية · ذكاء اصطناعي",
+          "en": "Product · Tech · AI"
+        }
+      }
+    ]
+  }
+}

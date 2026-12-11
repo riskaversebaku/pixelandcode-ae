@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Pixel &amp; Code — Articles</title>
+    <link>https://pixelandcode.ae/en/articles</link>
+    <description>Dubai-based software engineering and AI company building digital products, enterprise systems and AI applications.</description>
+    <language>en</language>
+    <item>
+      <title>Beyond the chatbot: building an operations platform that knows when to stop</title>
+      <link>https://pixelandcode.ae/en/articles/beyond-the-chatbot-building-an-operations-platform-that-knows-when-to-stop</link>
+      <guid>https://pixelandcode.ae/en/articles/beyond-the-chatbot-building-an-operations-platform-that-knows-when-to-stop</guid>
+      <pubDate>Sun, 06 Dec 2026 16:07:20 GMT</pubDate>
+      <category>AI systems</category>
+      <description>From emerging AI capabilities to real business value: building a reliable, human-controlled operational platform with React, Next.js, TypeScript and OpenTelemetry.</description>
+    </item>
+    <item>
+      <title>The Invisible Software Company</title>
+      <link>https://pixelandcode.ae/en/articles/the-invisible-software-company</link>
+      <guid>https://pixelandcode.ae/en/articles/the-invisible-software-company</guid>
+      <pubDate>Tue, 06 Oct 2026 23:35:07 GMT</pubDate>
+      <category>Product strategy</category>
+      <description>Yet behind that single purchase, there is a good chance companies like Stripe, Cloudflare, Okta, Twilio, Algolia or Avalara were involved.</description>
+    </item>
+    <item>
+      <title>The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off.</title>
+      <link>https://pixelandcode.ae/en/articles/the-next-ai-opportunity-is-not-another-chatbot-it-is-the-work-that-continues-after-everyon</link>
+      <guid>https://pixelandcode.ae/en/articles/the-next-ai-opportunity-is-not-another-chatbot-it-is-the-work-that-continues-after-everyon</guid>
+      <pubDate>Tue, 29 Sep 2026 07:31:54 GMT</pubDate>
+      <category>AI agents</category>
+      <description>OpenAI’s new Agents API is designed for long-running work that can continue for hours or days, use tools, work with files, coordinate sub-agents and save intermediate progress. OpenAI</description>
+    </item>
+    <item>
+      <title>What Happens to Websites and Mobile Apps When AI Becomes the Interface?</title>
+      <link>https://pixelandcode.ae/en/articles/what-happens-to-websites-and-mobile-apps-when-ai-becomes-the-interface</link>
+      <guid>https://pixelandcode.ae/en/articles/what-happens-to-websites-and-mobile-apps-when-ai-becomes-the-interface</guid>
+      <pubDate>Mon, 14 Sep 2026 10:18:31 GMT</pubDate>
+      <category>Product engineering</category>
+      <description>Customers download the application, learn its navigation, search through its content, complete forms, and eventually perform whatever action they came for.</description>
+    </item>
+    <item>
+      <title>What If Talking Becomes the New User Interface?</title>
+      <link>https://pixelandcode.ae/en/articles/what-if-talking-becomes-the-new-user-interface</link>
+      <guid>https://pixelandcode.ae/en/articles/what-if-talking-becomes-the-new-user-interface</guid>
+      <pubDate>Mon, 21 Sep 2026 08:32:21 GMT</pubDate>
+      <category>Experience design</category>
+      <description>Instead of opening an app, searching through menus, filling out forms or waiting for an operator, they could simply explain what they want.</description>
+    </item>
+    <item>
+      <title>Your AI Agent Is Running. But Can You Trust It?</title>
+      <link>https://pixelandcode.ae/en/articles/your-ai-agent-is-running-but-can-you-trust-it</link>
+      <guid>https://pixelandcode.ae/en/articles/your-ai-agent-is-running-but-can-you-trust-it</guid>
+      <pubDate>Sat, 14 Nov 2026 22:37:35 GMT</pubDate>
+      <category>AI reliability</category>
+      <description>I built an open-source reliability lab using TypeScript, OpenTelemetry, and Jaeger to explore why successful execution doesn&apos;t always mean correct decisions.</description>
+    </item>
+    <item>
+      <title>Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?</title>
+      <link>https://pixelandcode.ae/en/articles/your-business-has-five-systems-why-does-it-still-need-excel-to-make-a-decision</link>
+      <guid>https://pixelandcode.ae/en/articles/your-business-has-five-systems-why-does-it-still-need-excel-to-make-a-decision</guid>
+      <pubDate>Fri, 23 Oct 2026 05:47:51 GMT</pubDate>
+      <category>Digital strategy</category>
+      <description>The next opportunity in business software may not be another dashboard. It may be connecting the decisions that fall between existing systems.</description>
+    </item>
+    <item>
+      <title>Your E-Commerce Platform Has a Website. But Can an AI Agent Understand It?</title>
+      <link>https://pixelandcode.ae/en/articles/your-e-commerce-platform-has-a-website-but-can-an-ai-agent-understand-it</link>
+      <guid>https://pixelandcode.ae/en/articles/your-e-commerce-platform-has-a-website-but-can-an-ai-agent-understand-it</guid>
+      <pubDate>Fri, 16 Oct 2026 05:42:33 GMT</pubDate>
+      <category>E-commerce</category>
+      <description>From JSON-LD to typed APIs and agent-ready commerce: a practical engineering guide to building for human and machine customers.</description>
+    </item>
+    <item>
+      <title>Your Next Customer Onboarding Feature Might Be a Button: “Verify with EU Wallet”</title>
+      <link>https://pixelandcode.ae/en/articles/your-next-customer-onboarding-feature-might-be-a-button-verify-with-eu-wallet</link>
+      <guid>https://pixelandcode.ae/en/articles/your-next-customer-onboarding-feature-might-be-a-button-verify-with-eu-wallet</guid>
+      <pubDate>Fri, 06 Nov 2026 16:18:45 GMT</pubDate>
+      <category>Digital identity</category>
+      <description>How Europe&apos;s digital identity infrastructure could transform customer onboarding—and create a new generation of digital products.</description>
+    </item>
+  </channel>
+</rss>

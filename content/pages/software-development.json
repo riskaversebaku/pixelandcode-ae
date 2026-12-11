@@ -1,0 +1,158 @@
+{
+  "_template": "capability",
+  "pageKey": "software-development",
+  "seo": {
+    "title": {
+      "ar": "تطوير البرمجيات المخصصة",
+      "en": "Custom Software Development"
+    },
+    "description": {
+      "ar": "تطبيقات مؤسسية ومنصات SaaS وبوابات عملاء وأدوات داخلية وواجهات API وتكاملات.",
+      "en": "Tailored enterprise applications, SaaS platforms, customer portals, internal tools, APIs and integrations."
+    },
+    "keywords": {
+      "ar": [
+        "تطوير برمجيات مخصصة دبي",
+        "تطوير تطبيقات ويب",
+        "تطوير منصة SaaS",
+        "بوابة عملاء",
+        "واجهات API",
+        "تحديث تطبيقات المؤسسات",
+        "تطوير منتجات رقمية",
+        "تطوير Next.js",
+        "تطوير React"
+      ],
+      "en": [
+        "custom software development Dubai",
+        "web application development UAE",
+        "SaaS development company",
+        "customer portal development",
+        "API development Dubai",
+        "enterprise application modernization",
+        "digital product development",
+        "Next.js development Dubai",
+        "React application development"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "تطوير برمجيات مخصصة في دبي",
+      "en": "custom software development Dubai"
+    },
+    "aiSummary": {
+      "ar": "تبني Pixel & Code تطبيقات ومنصات مخصصة ومنتجات SaaS وبوابات عملاء وأدوات تشغيل وواجهات API وتكاملات.",
+      "en": "Pixel & Code builds custom applications, SaaS platforms, customer portals, operational tools, APIs and integrations."
+    },
+    "socialTitle": {
+      "ar": "تطوير البرمجيات المخصصة",
+      "en": "Custom Software Development"
+    },
+    "socialDescription": {
+      "ar": "تطبيقات مؤسسية ومنصات SaaS وبوابات عملاء وأدوات داخلية وواجهات API وتكاملات.",
+      "en": "Tailored enterprise applications, SaaS platforms, customer portals, internal tools, APIs and integrations."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "تطوير البرمجيات المخصصة — Pixel & Code",
+      "en": "Custom Software Development — Pixel & Code"
+    },
+    "canonicalPath": "/software-development",
+    "noIndex": false,
+    "schemaType": "Service",
+    "changeFrequency": "monthly",
+    "priority": 0.9
+  },
+  "intro": {
+    "eyebrow": {
+      "ar": "تطوير البرمجيات المخصصة",
+      "en": "Custom software development"
+    },
+    "title": {
+      "ar": "برمجيات مبنية حول عملك.",
+      "en": "Software built around your business."
+    },
+    "copy": {
+      "ar": "نبني تطبيقات ومنصات مخصصة تدعم متطلبات العمل الحالية وتستطيع التطور مع العمليات والفرق.",
+      "en": "We build tailored applications and platforms that support current business requirements and evolve with operations and teams."
+    }
+  },
+  "capabilitiesSection": {
+    "eyebrow": {
+      "ar": "القدرات",
+      "en": "Capabilities"
+    },
+    "title": {
+      "ar": "منتج كامل، لا واجهة منفصلة",
+      "en": "A complete product, not an isolated interface"
+    }
+  },
+  "capabilities": [
+    {
+      "title": {
+        "ar": "تطبيقات ومنصات",
+        "en": "Applications and platforms"
+      },
+      "copy": {
+        "ar": "تطبيقات مؤسسات ومنصات SaaS وبوابات عملاء وأدوات تشغيل داخلية.",
+        "en": "Enterprise applications, SaaS platforms, customer portals and internal operational tools."
+      }
+    },
+    {
+      "title": {
+        "ar": "واجهات API وتكامل",
+        "en": "APIs and integration"
+      },
+      "copy": {
+        "ar": "واجهات موثوقة وتكاملات وخدمات تربط المنتج بالأنظمة القائمة.",
+        "en": "Reliable APIs, integrations and services connecting the product to existing systems."
+      }
+    },
+    {
+      "title": {
+        "ar": "الهوية والصلاحيات",
+        "en": "Identity and permissions"
+      },
+      "copy": {
+        "ar": "مصادقة وأدوار وصلاحيات ومسارات آمنة مبنية وفق حاجة المستخدم.",
+        "en": "Authentication, roles, permissions and secure journeys designed around user needs."
+      }
+    },
+    {
+      "title": {
+        "ar": "التحديث المرحلي",
+        "en": "Practical modernization"
+      },
+      "copy": {
+        "ar": "تحديث تطبيقات قائمة بخطة تدريجية تقلل المخاطر وتحافظ على استمرارية العمل.",
+        "en": "Modernizing existing applications through staged plans that reduce risk and preserve continuity."
+      }
+    }
+  ],
+  "applicationsSection": {
+    "eyebrow": {
+      "ar": "الاستخدام العملي",
+      "en": "Practical application"
+    },
+    "title": {
+      "ar": "نماذج التعاون",
+      "en": "Typical engagements"
+    }
+  },
+  "applications": {
+    "ar": [
+      "إطلاق منتج أو MVP محدد",
+      "منصة تشغيل داخلية",
+      "بوابة عملاء أو شركاء",
+      "تحديث تطبيق وإعادة هندسة التكاملات"
+    ],
+    "en": [
+      "A focused product or MVP launch",
+      "An internal operations platform",
+      "A customer or partner portal",
+      "Application modernization and integration redesign"
+    ]
+  },
+  "note": {
+    "ar": "نبدأ من سير العمل والنتيجة المطلوبة، ثم نختار البنية والتقنيات المناسبة بدلاً من فرض قالب جاهز.",
+    "en": "We start with the workflow and required outcome, then select an appropriate architecture rather than forcing a predefined stack."
+  }
+}

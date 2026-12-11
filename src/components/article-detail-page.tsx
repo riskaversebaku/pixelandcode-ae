@@ -1,4 +1,5 @@
 import { Icon } from "@/components/icons";
+import { JsonLd } from "@/components/json-ld";
 import { PixelField } from "@/components/pixel-field";
 import type { Article, ArticleBlock } from "@/data/article-meta";
 import {
@@ -6,8 +7,10 @@ import {
   localizedArticleExcerpt,
   localizedArticleTitle,
 } from "@/data/article-meta";
+import { cmsSettings } from "@/lib/cms-settings";
 import { formatDate, localizedPath, ui, type Locale } from "@/lib/i18n";
 import { LINKEDIN } from "@/lib/site";
+import { getArticleSchema } from "@/lib/structured-data";
 import Link from "next/link";
 
 function looksLikeHeading(block: ArticleBlock) {
@@ -22,20 +25,22 @@ function looksLikeHeading(block: ArticleBlock) {
 
 export function ArticleDetailPage({ locale, article }: { locale: Locale; article: Article }) {
   const isAr = locale === "ar";
+  const labels = cmsSettings.articleDetail;
 
   return (
     <>
+      <JsonLd data={getArticleSchema(article, locale)} />
       <header className="motion-hero article-detail-header">
         <PixelField />
         <div className="shell">
           <Link className="text-link" href={localizedPath(locale, "/articles")}>
-            <Icon name="arrow-up" />{isAr ? "كل المقالات" : "All articles"}
+            <Icon name="arrow-up" />{labels.back[locale]}
           </Link>
           <div className="article-detail-heading" style={{ marginTop: 38 }}>
             <div className="article-detail-meta">
-              <span>{articleCategory(locale, article.slug)}</span>
+              <span>{articleCategory(locale, article)}</span>
               <span>{formatDate(locale, article.publishedAt)}</span>
-              <span>{article.readingMinutes} {isAr ? "دقيقة قراءة" : "min read"}</span>
+              <span>{article.readingMinutes} {ui[locale].common.readTime}</span>
             </div>
             <h1>{localizedArticleTitle(locale, article)}</h1>
             <p className="project-detail-intro">{localizedArticleExcerpt(locale, article)}</p>
@@ -51,11 +56,7 @@ export function ArticleDetailPage({ locale, article }: { locale: Locale; article
         <div className="shell article-content-layout">
           <aside className="article-aside">
             <span className="article-aside-label">{ui[locale].common.originalArticle}</span>
-            <p>
-              {isAr
-                ? "هذه نسخة مرآة للمقال المنشور على LinkedIn. النص الكامل محفوظ بلغته الأصلية الإنجليزية."
-                : "This page mirrors the article published on LinkedIn. Use the original post for reactions and comments."}
-            </p>
+            <p>{labels.mirrorNote[locale]}</p>
             <a className="button button-ghost" href={article.url} target="_blank" rel="noreferrer">
               LinkedIn <Icon name="arrow" />
             </a>
@@ -63,7 +64,7 @@ export function ArticleDetailPage({ locale, article }: { locale: Locale; article
           <article className="article-prose" lang="en" dir="ltr">
             {isAr && (
               <div className="article-language-note">
-                المقالة منشورة باللغة الإنجليزية في الأصل. أضفنا عنواناً وملخصاً عربياً لتسهيل الوصول إليها.
+                {labels.languageNote.ar}
               </div>
             )}
             {article.blocks.map((block, index) => {
@@ -84,7 +85,7 @@ export function ArticleDetailPage({ locale, article }: { locale: Locale; article
             })}
             <div className="article-follow">
               <a href={LINKEDIN} target="_blank" rel="noreferrer">
-                Follow Habib on LinkedIn <Icon name="arrow" />
+                {labels.follow[locale]} <Icon name="arrow" />
               </a>
             </div>
           </article>

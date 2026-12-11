@@ -1,0 +1,178 @@
+{
+  "_template": "contact",
+  "pageKey": "contact",
+  "seo": {
+    "title": {
+      "ar": "تواصل مع PIXEL & CODE",
+      "en": "Contact PIXEL & CODE"
+    },
+    "description": {
+      "ar": "ناقش مشروع هندسة برمجيات أو ذكاء اصطناعي أو أتمتة أو واجهات مؤسسية.",
+      "en": "Discuss a software engineering, AI integration, automation or enterprise frontend project."
+    },
+    "keywords": {
+      "ar": [
+        "تواصل Pixel and Code",
+        "شركة برمجيات دبي",
+        "استشارة ذكاء اصطناعي",
+        "تطوير برمجيات مخصصة",
+        "أتمتة أعمال دبي",
+        "بريد شركة برمجيات"
+      ],
+      "en": [
+        "contact Pixel & Code",
+        "software company Dubai contact",
+        "AI consulting Dubai",
+        "custom software quote",
+        "business automation consultation",
+        "enterprise software consulting"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "تواصل مع شركة تطوير برمجيات دبي",
+      "en": "contact software development company Dubai"
+    },
+    "aiSummary": {
+      "ar": "تواصل مع Pixel & Code لمناقشة مشروع ذكاء اصطناعي أو تطبيق مخصص أو تكامل أو أتمتة أو هندسة واجهات مؤسسية.",
+      "en": "Contact Pixel & Code to discuss an AI, custom software, integration, automation or enterprise frontend project."
+    },
+    "socialTitle": {
+      "ar": "تواصل مع PIXEL & CODE",
+      "en": "Contact PIXEL & CODE"
+    },
+    "socialDescription": {
+      "ar": "ناقش مشروع هندسة برمجيات أو ذكاء اصطناعي أو أتمتة أو واجهات مؤسسية.",
+      "en": "Discuss a software engineering, AI integration, automation or enterprise frontend project."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "تواصل مع PIXEL & CODE — Pixel & Code",
+      "en": "Contact PIXEL & CODE — Pixel & Code"
+    },
+    "canonicalPath": "/contact",
+    "noIndex": false,
+    "schemaType": "ContactPage",
+    "changeFrequency": "monthly",
+    "priority": 0.7
+  },
+  "intro": {
+    "eyebrow": {
+      "ar": "تواصل معنا",
+      "en": "Contact"
+    },
+    "title": {
+      "ar": "لديك تحدٍ معقد؟ لنُهندس الحل.",
+      "en": "Have a complex challenge? Let's engineer the solution."
+    },
+    "copy": {
+      "ar": "شاركنا المشكلة والنظام الحالي والنتيجة التي تريد الوصول إليها. سنعود إليك بالأسئلة المناسبة والخطوة العملية التالية.",
+      "en": "Tell us about the problem, current system and outcome you need. We will respond with the right questions and a practical next step."
+    }
+  },
+  "direct": {
+    "eyebrow": {
+      "ar": "اتصال مباشر",
+      "en": "Direct contact"
+    },
+    "linkedinLabel": {
+      "ar": "LinkedIn ↗",
+      "en": "LinkedIn ↗"
+    },
+    "locations": [
+      {
+        "text": {
+          "ar": "شركة مسجلة في دبي، الإمارات العربية المتحدة.",
+          "en": "Registered in Dubai, United Arab Emirates."
+        }
+      },
+      {
+        "text": {
+          "ar": "حضور هندسي في براغ، جمهورية التشيك.",
+          "en": "Engineering presence in Prague, Czech Republic."
+        }
+      },
+      {
+        "text": {
+          "ar": "تعاون دولي عن بُعد.",
+          "en": "International remote collaboration."
+        }
+      }
+    ]
+  },
+  "form": {
+    "labels": {
+      "name": {
+        "ar": "الاسم",
+        "en": "Name"
+      },
+      "email": {
+        "ar": "بريد العمل",
+        "en": "Business email"
+      },
+      "company": {
+        "ar": "الشركة",
+        "en": "Company"
+      },
+      "projectType": {
+        "ar": "نوع المشروع",
+        "en": "Project type"
+      },
+      "selectArea": {
+        "ar": "اختر مجالاً",
+        "en": "Select an area"
+      },
+      "planning": {
+        "ar": "الميزانية أو الجدول الزمني — اختياري",
+        "en": "Budget or timeline — optional"
+      },
+      "description": {
+        "ar": "صف المشروع أو المشكلة",
+        "en": "Describe the project or problem"
+      },
+      "submit": {
+        "ar": "إنشاء رسالة",
+        "en": "Create email"
+      },
+      "privacy": {
+        "ar": "لا يخزن هذا الموقع البيانات. سيفتح الإرسال تطبيق البريد لديك برسالة جاهزة للمراجعة.",
+        "en": "This site does not store form data. Submitting opens your email application with a prepared message for review."
+      },
+      "submitted": {
+        "ar": "تم إعداد الرسالة في تطبيق البريد.",
+        "en": "Your message has been prepared in your email application."
+      }
+    },
+    "projectOptions": [
+      {
+        "label": {
+          "ar": "هندسة الذكاء الاصطناعي",
+          "en": "AI engineering"
+        }
+      },
+      {
+        "label": {
+          "ar": "برمجيات مخصصة",
+          "en": "Custom software"
+        }
+      },
+      {
+        "label": {
+          "ar": "هندسة واجهات مؤسسية",
+          "en": "Enterprise frontend"
+        }
+      },
+      {
+        "label": {
+          "ar": "أتمتة وتكامل",
+          "en": "Automation and integration"
+        }
+      },
+      {
+        "label": {
+          "ar": "استشارة تقنية",
+          "en": "Technical consulting"
+        }
+      }
+    ]
+  }
+}

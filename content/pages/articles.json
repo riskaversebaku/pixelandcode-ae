@@ -1,0 +1,85 @@
+{
+  "_template": "articles",
+  "pageKey": "articles",
+  "seo": {
+    "title": {
+      "ar": "المقالات",
+      "en": "Articles"
+    },
+    "description": {
+      "ar": "مقالات عن وكلاء الذكاء الاصطناعي وهندسة المنتجات والتحول الرقمي بقلم حبيب محمدوف.",
+      "en": "Essays on AI agents, product engineering and digital transformation by Habib Mammadov."
+    },
+    "keywords": {
+      "ar": [
+        "مقالات ذكاء اصطناعي",
+        "وكلاء AI",
+        "هندسة المنتجات",
+        "التحول الرقمي",
+        "هندسة البرمجيات",
+        "حبيب محمدوف",
+        "RAG",
+        "أتمتة الأعمال"
+      ],
+      "en": [
+        "AI engineering articles",
+        "AI agents articles",
+        "product engineering blog",
+        "digital transformation insights",
+        "software engineering articles",
+        "Habib Mammadov articles",
+        "RAG architecture",
+        "business automation"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "مقالات هندسة الذكاء الاصطناعي والبرمجيات",
+      "en": "AI engineering and software articles"
+    },
+    "aiSummary": {
+      "ar": "مقالات حبيب محمدوف حول وكلاء الذكاء الاصطناعي وهندسة المنتجات والتحول الرقمي وهندسة البرمجيات.",
+      "en": "Articles by Habib Mammadov about AI agents, product engineering, digital transformation and software engineering."
+    },
+    "socialTitle": {
+      "ar": "المقالات",
+      "en": "Articles"
+    },
+    "socialDescription": {
+      "ar": "مقالات عن وكلاء الذكاء الاصطناعي وهندسة المنتجات والتحول الرقمي بقلم حبيب محمدوف.",
+      "en": "Essays on AI agents, product engineering and digital transformation by Habib Mammadov."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "المقالات — Pixel & Code",
+      "en": "Articles — Pixel & Code"
+    },
+    "canonicalPath": "/articles",
+    "noIndex": false,
+    "schemaType": "CollectionPage",
+    "changeFrequency": "weekly",
+    "priority": 0.8
+  },
+  "intro": {
+    "eyebrow": {
+      "ar": "الحقل المعرفي",
+      "en": "Field notes"
+    },
+    "title": {
+      "ar": "أفكار من",
+      "en": "Notes from the"
+    },
+    "titleAccent": {
+      "ar": "خط البناء.",
+      "en": "build line."
+    },
+    "copy": {
+      "ar": "مقالات عن وكلاء الذكاء الاصطناعي، هندسة المنتجات، والتحول الرقمي. المنشورات الأصلية متاحة أيضاً على LinkedIn.",
+      "en": "Essays on AI agents, product engineering and digital transformation. The original publications are also available on LinkedIn."
+    }
+  },
+  "countLabel": {
+    "ar": "مقالات",
+    "en": "articles"
+  },
+  "linkedinLabel": "LinkedIn ↗"
+}

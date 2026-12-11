@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+import { cmsSettings } from "@/lib/cms-settings";
 
 const CONTAINER_ID =
-  process.env.NEXT_PUBLIC_GTM_CONTAINER_ID || "GTM-W3H5B55R";
+  process.env.NEXT_PUBLIC_GTM_CONTAINER_ID ||
+  cmsSettings.analytics.gtmContainerId;
 const allowLocalhost =
   process.env.NEXT_PUBLIC_GTM_ALLOW_LOCALHOST === "true";
 

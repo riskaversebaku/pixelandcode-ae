@@ -1,0 +1,192 @@
+{
+  "slug": "questerland-reservation-platform",
+  "kind": "case-study",
+  "featured": true,
+  "demoKey": "booking",
+  "demoTask": {
+    "ar": "اختر حجم الفريق ويوماً وموعداً متاحاً لعرض سعر الفريق بتوقيت براغ.",
+    "en": "Choose a team size, day and available time to see the per-team price in Prague-local time."
+  },
+  "year": "2024",
+  "category": {
+    "ar": "منتجات رقمية",
+    "en": "Digital products"
+  },
+  "client": "Questerland",
+  "brandMark": "Q",
+  "brandLabel": "QUESTERLAND",
+  "title": {
+    "ar": "منصة حجوزات وتشغيل Questerland",
+    "en": "Questerland Reservation & Operations Platform"
+  },
+  "summary": {
+    "ar": "منظومة متكاملة للحجز وتشغيل صالة ألعاب الهروب، تربط تجربة العميل بالجدولة والطلبات والصور وأدوات الفريق الداخلية.",
+    "en": "An integrated booking and venue-operations platform connecting the customer journey with schedules, orders, photos and internal team tools."
+  },
+  "description": {
+    "ar": "طورت منظومة متعددة التطبيقات تضم واجهات React مدمجة داخل WordPress، وواجهة API عبر Express، ووحدات Odoo 18 للحجوزات وأعياد الميلاد والتقارير وإدارة الموظفين، إلى جانب أدوات Laravel التشغيلية القائمة. تغطي المنظومة الحجوزات العامة والجماعية، وعروض أعياد الميلاد، والإلغاء، ومشاركة الطلب، وصور العملاء، والجداول والحجوزات المحجوبة.",
+    "en": "Built a multi-application platform spanning React microfrontends embedded in WordPress, an Express API, Odoo 18 modules for reservations, birthdays, reporting and staff management, plus the established Laravel operations tools. The system covers public and group bookings, birthday quotes and orders, cancellation, share links, customer photos, schedules and operational blockings."
+  },
+  "seo": {
+    "title": {
+      "ar": "منصة حجوزات وتشغيل Questerland",
+      "en": "Questerland Reservation & Operations Platform"
+    },
+    "description": {
+      "ar": "منظومة متكاملة للحجز وتشغيل صالة ألعاب الهروب، تربط تجربة العميل بالجدولة والطلبات والصور وأدوات الفريق الداخلية.",
+      "en": "An integrated booking and venue-operations platform connecting the customer journey with schedules, orders, photos and internal team tools."
+    },
+    "keywords": {
+      "ar": [
+        "منصة حجوزات وتشغيل Questerland",
+        "منتجات رقمية",
+        "React 18",
+        "TypeScript",
+        "Express",
+        "Node.js",
+        "Odoo 18",
+        "PostgreSQL",
+        "WordPress",
+        "Laravel",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "Questerland Reservation & Operations Platform",
+        "Digital products",
+        "React 18",
+        "TypeScript",
+        "Express",
+        "Node.js",
+        "Odoo 18",
+        "PostgreSQL",
+        "WordPress",
+        "Laravel",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "منصة حجوزات وتشغيل Questerland",
+      "en": "Questerland Reservation & Operations Platform"
+    },
+    "aiSummary": {
+      "ar": "منظومة متكاملة للحجز وتشغيل صالة ألعاب الهروب، تربط تجربة العميل بالجدولة والطلبات والصور وأدوات الفريق الداخلية.",
+      "en": "An integrated booking and venue-operations platform connecting the customer journey with schedules, orders, photos and internal team tools."
+    },
+    "socialTitle": {
+      "ar": "منصة حجوزات وتشغيل Questerland",
+      "en": "Questerland Reservation & Operations Platform"
+    },
+    "socialDescription": {
+      "ar": "منظومة متكاملة للحجز وتشغيل صالة ألعاب الهروب، تربط تجربة العميل بالجدولة والطلبات والصور وأدوات الفريق الداخلية.",
+      "en": "An integrated booking and venue-operations platform connecting the customer journey with schedules, orders, photos and internal team tools."
+    },
+    "socialImage": "/projects/questerland-schedule.jpg",
+    "socialImageAlt": {
+      "ar": "جدول الحجز العلني في Questerland مع اختيار عدد اللاعبين والأيام والمدة والأسعار",
+      "en": "Questerland public booking schedule with player count, dates, times and team prices"
+    },
+    "canonicalPath": "/portfolio/questerland-reservation-platform",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.8
+  },
+  "aiIntegration": {
+    "ar": "لا يستخدم تدفق الإنتاج الحالي نموذج ذكاء اصطناعي. توفر بيانات الحجز أساساً نظيفاً للتنبؤ بالطلب ودعم الحجز المساعد مستقبلاً.",
+    "en": "The current production flow does not use an AI model. Its reservation data provides a clean foundation for future demand forecasting and assisted booking support."
+  },
+  "caseStudy": {
+    "context": {
+      "ar": "تخدم المنظومة جلسات مدتها 60 دقيقة لفرق من 2 إلى 5 لاعبين، مع توفر التجربة باللغتين التشيكية والإنجليزية وتسعير على مستوى الفريق، إضافة إلى حجوزات المجموعات وأعياد الميلاد.",
+      "en": "The platform supports 60-minute sessions for teams of 2–5 players, CZ/EN availability and team-level pricing, alongside group reservations and birthday experiences."
+    },
+    "challenge": {
+      "ar": "كان التحدي هو توحيد تجربة عميل مستضافة داخل WordPress مع قواعد توفر وتسعير وإلغاء معقدة، وفي الوقت نفسه تزويد فريق الصالة بأدوات تشغيل وتقارير وصلاحيات دون ربط الواجهة العامة مباشرة بالنظام الداخلي.",
+      "en": "The challenge was unifying a WordPress-hosted customer experience with complex availability, pricing and cancellation rules while giving venue staff operational, reporting and permission tools without coupling the public UI directly to the back office."
+    },
+    "solution": {
+      "ar": "تفصل البنية واجهات React المصغرة عن طبقة API وعن Odoo، مع مكوّن WordPress مخصص للعزل والتحميل، وعقود API للتحقق والتوفر والعروض والطلبات، ووحدات Odoo أصلية للتشغيل اليومي.",
+      "en": "The architecture separates React microfrontends, the API layer and Odoo, using a dedicated WordPress integration plugin, validated contracts for availability, quotes and orders, and native Odoo modules for daily operations."
+    }
+  },
+  "architecture": [
+    {
+      "name": {
+        "ar": "تجربة العميل",
+        "en": "Customer experience"
+      },
+      "description": {
+        "ar": "واجهات React وTypeScript للحجز وأعياد الميلاد وصور العملاء، تُحمّل كواجهات مصغرة داخل WordPress مع عزل Shadow DOM.",
+        "en": "React and TypeScript reservation, birthday and customer-photo microfrontends embedded in WordPress with Shadow DOM isolation."
+      }
+    },
+    {
+      "name": {
+        "ar": "واجهة API",
+        "en": "API layer"
+      },
+      "description": {
+        "ar": "خدمة Express للتحقق من الطلبات والتوفر والأسعار والطلبات والإلغاء وروابط المشاركة وتنزيل الصور.",
+        "en": "An Express service handling validation, availability, quotes, orders, cancellation, share links and photo delivery."
+      }
+    },
+    {
+      "name": {
+        "ar": "العمليات",
+        "en": "Operations"
+      },
+      "description": {
+        "ar": "وحدات Odoo 18 للحجوزات وطلبات أعياد الميلاد والكتالوج والتقارير والفوترة وصلاحيات الموظفين وإدارة إصدارات الواجهات.",
+        "en": "Odoo 18 modules for reservations, birthday orders, catalogue, reports, invoicing, staff permissions and microfrontend release management."
+      }
+    },
+    {
+      "name": {
+        "ar": "الأدوات القائمة",
+        "en": "Established tooling"
+      },
+      "description": {
+        "ar": "لوحة Laravel لإدارة الجداول والحجوزات المحجوبة والمخزون والشهادات والتقارير والصور وتكامل Telegram.",
+        "en": "A Laravel operations console for schedules, blockings, inventory, certificates, reports, photos and Telegram integration."
+      }
+    }
+  ],
+  "highlights": {
+    "ar": [
+      "حجوزات عامة وجماعية",
+      "عروض وطلبات أعياد الميلاد",
+      "العمليات والتقارير",
+      "واجهات مصغرة داخل WordPress"
+    ],
+    "en": [
+      "Public and group reservations",
+      "Birthday quotes and orders",
+      "Operations and reporting",
+      "WordPress microfrontend delivery"
+    ]
+  },
+  "stack": [
+    "React 18",
+    "TypeScript",
+    "Express",
+    "Node.js",
+    "Odoo 18",
+    "PostgreSQL",
+    "WordPress",
+    "Laravel"
+  ],
+  "image": "/projects/questerland-schedule.jpg",
+  "imageAlt": {
+    "ar": "جدول الحجز العلني في Questerland مع اختيار عدد اللاعبين والأيام والمدة والأسعار",
+    "en": "Questerland public booking schedule with player count, dates, times and team prices"
+  },
+  "imageKind": "production",
+  "externalUrl": "https://questerland.cz/unikovy-pokoj-carodejnicka-skola/#rozvrh",
+  "externalLabel": {
+    "ar": "عرض نظام الحجز المباشر",
+    "en": "View live reservation system"
+  },
+  "visual": "questerland"
+}

@@ -1,8 +1,9 @@
-export const SITE_URL = "https://pixelandcode.ae";
-export const EMAIL = "info@pixelandcode.ae";
-export const LINKEDIN =
-  "https://www.linkedin.com/in/habib-mammadov-68654a3b/";
-export const GITHUB = "https://github.com/riskaversebaku";
+import { cmsSettings } from "@/lib/cms-settings";
+
+export const SITE_URL = cmsSettings.siteUrl;
+export const EMAIL = cmsSettings.email;
+export const LINKEDIN = cmsSettings.linkedinUrl;
+export const GITHUB = cmsSettings.githubUrl;
 
 export const companies = [
   "Pandora",

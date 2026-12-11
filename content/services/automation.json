@@ -1,0 +1,58 @@
+{
+  "serviceId": "automation",
+  "number": "03",
+  "icon": "automation",
+  "accent": "orange",
+  "eyebrow": {
+    "ar": "تكامل وأتمتة",
+    "en": "Integration and automation"
+  },
+  "title": {
+    "ar": "اربط أنظمتك وأزل العمل اليدوي بينها",
+    "en": "Connect your stack. Remove the manual work."
+  },
+  "description": {
+    "ar": "نربط CRM وERP والمدفوعات والحجوزات والأنظمة الداخلية ضمن تدفق واضح يقلل نقل البيانات والخطوات المتكررة.",
+    "en": "We connect CRM, ERP, payments, bookings and internal systems into clear workflows that reduce manual handoffs and operational drag."
+  },
+  "deliverables": {
+    "ar": [
+      "تكاملات CRM وERP",
+      "تدفقات Webhooks",
+      "مزامنة البيانات",
+      "بوابات دفع وحجوزات"
+    ],
+    "en": [
+      "CRM and ERP integrations",
+      "Webhook workflows",
+      "Data synchronisation",
+      "Payment and booking gateways"
+    ]
+  },
+  "outcome": {
+    "ar": "قلّل نقل البيانات والعمل اليدوي.",
+    "en": "Reduce manual handoffs between systems."
+  },
+  "keywords": {
+    "ar": [
+      "اربط أنظمتك وأزل العمل اليدوي بينها",
+      "تكامل وأتمتة",
+      "تكاملات CRM وERP",
+      "تدفقات Webhooks",
+      "مزامنة البيانات",
+      "بوابات دفع وحجوزات",
+      "شركة تطوير برمجيات دبي",
+      "هندسة برمجيات الإمارات"
+    ],
+    "en": [
+      "Connect your stack. Remove the manual work.",
+      "Integration and automation",
+      "CRM and ERP integrations",
+      "Webhook workflows",
+      "Data synchronisation",
+      "Payment and booking gateways",
+      "software development Dubai",
+      "software engineering UAE"
+    ]
+  }
+}

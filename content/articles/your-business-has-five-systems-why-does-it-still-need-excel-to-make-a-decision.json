@@ -1,0 +1,82 @@
+{
+  "slug": "your-business-has-five-systems-why-does-it-still-need-excel-to-make-a-decision",
+  "title": {
+    "ar": "لديك خمسة أنظمة… فلماذا ما زلت تحتاج Excel لاتخاذ قرار؟",
+    "en": "Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?"
+  },
+  "excerpt": {
+    "ar": "الفرصة ليست في لوحة تحكم أخرى، بل في ربط القرارات التي تسقط بين الأنظمة الحالية.",
+    "en": "The next opportunity in business software may not be another dashboard. It may be connecting the decisions that fall between existing systems."
+  },
+  "category": {
+    "ar": "تحول رقمي",
+    "en": "Digital strategy"
+  },
+  "tone": "orange",
+  "sourceUrl": "https://www.linkedin.com/pulse/your-business-has-five-systems-why-does-still-need-excel-mammadov-81i9f",
+  "publishedAt": "2026-10-23T05:47:51.000+00:00",
+  "readingMinutes": 5,
+  "coverUrl": "https://media.licdn.com/dms/image/v2/D4D12AQGymoNP9YEEqA/article-cover_image-shrink_720_1280/B4DaFnS3dDKYAQ-/0/1792734367548?e=2147483647&v=beta&t=_kQeGMkLPgQXi5oswhN-dXZXTYx9pfXUqYr2NRva27c",
+  "localCover": "/articles/linkedin-04.jpg",
+  "bodyEn": "The next opportunity in business software may not be another dashboard. It may be connecting the decisions that fall between existing systems.\n\nMost growing companies don't have a shortage of software.\n\nThey have accounting software.\n\nA CRM.\n\nAn inventory management system.\n\nA payment provider.\n\nAn ERP.\n\nAnd probably several spreadsheets connecting everything that doesn't quite fit together.\n\nEach system does its job.\n\nYet somehow, when management needs an answer to a relatively simple question, the process still involves exporting CSV files, comparing numbers, sending emails, and waiting for someone to reconcile the results.\n\nThe problem isn't always that businesses need better software. It's that their existing software doesn't work together well enough.\n\n## A recent development caught my attention\n\nOn October 12, 2026, SAP announced new capabilities connecting finance operations, embedded payments, enterprise performance management, and AI automation.\n\nOne of the problems SAP highlighted was the separation between invoice approval and payment execution.\n\nA company may know an invoice is approved, but completing the payment still requires moving into another workflow.\n\nPlanning, financial reporting, and operational decisions can be similarly disconnected.\n\nWhat interests me isn't the announcement of another enterprise software feature.\n\nIt's what this reveals about a much broader business problem.\n\nCompanies have digitized individual departments without necessarily digitizing the processes connecting them.\n\nAnd those connections are often where the real inefficiency lives.\n\n## Imagine a growing wholesale distributor\n\nA distributor receives hundreds of orders every week.\n\nIts systems already contain nearly everything management needs to know.\n\nThe CRM knows which customers are ordering.\n\nThe warehouse system knows what's available.\n\nThe ERP knows what needs replenishing.\n\nThe accounting system knows which invoices remain unpaid.\n\nThe payment provider knows which transactions have settled.\n\nBut imagine the sales director asking:\n\n\"Can we accept this large customer order without creating a cash-flow problem next month?\"\n\nAnswering that question might require someone to:\n\n- Check available inventory.\n- Review incoming stock and supplier lead times.\n- Calculate the actual margin.\n- Check the customer's payment history.\n- Review outstanding supplier invoices.\n- Estimate the effect on cash flow.\n\nThe information exists.\n\nBut the decision still requires manual coordination.\n\nNow imagine an internal application that brings these facts together.\n\nA sales manager opens a customer order and sees:\n\nOrder value: €48,000 Estimated gross margin: 23% Inventory: Partially available Supplier replenishment: 12 days Customer overdue balance: €9,500 Decision: Finance approval required\n\nInstead of emailing five departments, the manager can initiate a structured approval process.\n\nFinance sees the relevant information, requests clarification if needed, and approves or rejects the order.\n\nThe warehouse receives instructions only after approval.\n\nEvery decision is recorded.\n\nThis isn't futuristic technology.\n\nIt's a practical digital product built around a real business process.\n\n## Why this matters now\n\nTwo developments make this particularly relevant.\n\nFirst, enterprise software providers are increasingly bringing payments, automation, and operational processes closer together.\n\nSAP's recent announcement is one example.\n\nSecond, European businesses are preparing for more structured financial reporting.\n\nThe European Commission's October 9 update on VAT fraud prevention highlighted the longer-term transition toward mandatory electronic invoicing and digital reporting for certain cross-border transactions under VAT in the Digital Age.\n\nThat doesn't mean every company needs to replace its accounting system.\n\nBut it reinforces the value of reliable, structured financial information that can move between systems.\n\nBusinesses that still depend on manual reconciliation may find these changes harder to accommodate.\n\n## The opportunity isn't necessarily another ERP\n\nWhen companies experience these problems, the instinct is often to replace the existing system.\n\nSometimes that's necessary.\n\nBut replacing an ERP can be expensive, disruptive, and risky.\n\nA more practical approach may be to build a focused application around the workflows that are currently broken.\n\nFor example:\n\nAn order profitability and approval platform\n\nConnect CRM, inventory, accounting, and pricing information so commercial teams can evaluate orders before committing.\n\nA supplier operations portal\n\nGive suppliers one place to confirm orders, update delivery dates, submit documents, and resolve discrepancies.\n\nAn accounts receivable workflow\n\nConnect invoices, payment status, customer communications, and escalation rules to reduce manual follow-ups.\n\nAn operational exception management system\n\nInstead of making employees inspect multiple dashboards, surface the orders, payments, or deliveries that actually need attention.\n\nThese aren't necessarily products that require a massive engineering team or a multi-year transformation program.\n\nA focused application can start with one workflow, integrate with existing systems through APIs, and expand as the business demonstrates value.\n\n## Where AI fits—and where it doesn't\n\nAI can help interpret documents, summarize discrepancies, classify requests, or suggest the next action.\n\nBut I wouldn't begin by putting an AI agent in charge of the entire process.\n\nI'd start with the fundamentals:\n\nReliable data.\n\nClear business rules.\n\nSecure integrations.\n\nPermissions.\n\nApproval workflows.\n\nAudit trails.\n\nThen introduce AI where it can remove specific manual work.\n\nAutomation is only valuable when the underlying process is trustworthy.\n\n## My perspective\n\nAs a software engineer, I find this category of problem particularly interesting.\n\nBuilding a beautiful interface is important.\n\nBut sometimes the most valuable application isn't the one with the most impressive UI.\n\nIt's the one that eliminates the spreadsheet everyone depends on.\n\nThe one that removes three approval emails.\n\nThe one that lets a sales manager make a decision in two minutes instead of two days.\n\nThe one that connects information the business already owns but cannot easily use.\n\nAnd that's where I believe many companies still have significant opportunities for digital transformation.\n\nNot by adding more software to an already complicated environment.\n\nBut by building the missing connections between the systems they already have.\n\nHere's the question I'd ask business owners and product leaders:\n\nWhat's the most important decision in your company that still requires someone to manually combine information from several different systems?\n\nThat might be the best place to start your next digital product.\n\n## Sources\n\n1. SAP News Center — SAP Advances Finance Operations with Embedded Payments, New Consolidation Capabilities, and Expanded AI (October 12, 2026)\n\nhttps://news.sap.com/2026/10/sap-advances-finance-operations-embedded-payments-new-consolidation-capabilities-expanded-ai/\n\n2. European Commission — Commission Proposes Extending Key Anti-VAT Fraud Tools Until June 2030 (October 9, 2026)\n\nhttps://taxation-customs.ec.europa.eu/news/commission-proposes-extending-key-anti-vat-fraud-tools-until-june-2030-2026-10-09_en\n\nThe distributor example and proposed applications are illustrative scenarios, not products announced by SAP.\n\n#DigitalTransformation #BusinessAutomation #ProductEngineering #EnterpriseSoftware #SoftwareArchitecture",
+  "arabicStatus": "pending",
+  "englishStatus": "mirrored",
+  "seo": {
+    "title": {
+      "ar": "لديك خمسة أنظمة… فلماذا ما زلت تحتاج Excel لاتخاذ قرار؟",
+      "en": "Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?"
+    },
+    "description": {
+      "ar": "الفرصة ليست في لوحة تحكم أخرى، بل في ربط القرارات التي تسقط بين الأنظمة الحالية.",
+      "en": "The next opportunity in business software may not be another dashboard. It may be connecting the decisions that fall between existing systems."
+    },
+    "keywords": {
+      "ar": [
+        "تحول رقمي",
+        "لديك خمسة أنظمة… فلماذا ما زلت تحتاج Excel لاتخاذ قرار؟",
+        "ذكاء اصطناعي",
+        "هندسة برمجيات",
+        "هندسة المنتجات",
+        "التحول الرقمي",
+        "حبيب محمدوف",
+        "Pixel and Code"
+      ],
+      "en": [
+        "Digital strategy",
+        "Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?",
+        "AI engineering",
+        "software engineering",
+        "product engineering",
+        "digital transformation",
+        "Habib Mammadov",
+        "Pixel & Code"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "لديك خمسة أنظمة… فلماذا ما زلت تحتاج Excel لاتخاذ قرار؟",
+      "en": "Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?"
+    },
+    "aiSummary": {
+      "ar": "الفرصة ليست في لوحة تحكم أخرى، بل في ربط القرارات التي تسقط بين الأنظمة الحالية.",
+      "en": "The next opportunity in business software may not be another dashboard. It may be connecting the decisions that fall between existing systems."
+    },
+    "socialTitle": {
+      "ar": "لديك خمسة أنظمة… فلماذا ما زلت تحتاج Excel لاتخاذ قرار؟",
+      "en": "Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?"
+    },
+    "socialDescription": {
+      "ar": "الفرصة ليست في لوحة تحكم أخرى، بل في ربط القرارات التي تسقط بين الأنظمة الحالية.",
+      "en": "The next opportunity in business software may not be another dashboard. It may be connecting the decisions that fall between existing systems."
+    },
+    "socialImage": "/articles/linkedin-04.jpg",
+    "socialImageAlt": {
+      "ar": "لديك خمسة أنظمة… فلماذا ما زلت تحتاج Excel لاتخاذ قرار؟",
+      "en": "Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?"
+    },
+    "canonicalPath": "/articles/your-business-has-five-systems-why-does-it-still-need-excel-to-make-a-decision",
+    "noIndex": false,
+    "schemaType": "Article",
+    "changeFrequency": "monthly",
+    "priority": 0.7
+  }
+}

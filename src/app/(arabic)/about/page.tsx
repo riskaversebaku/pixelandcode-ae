@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { AboutPage } from "@/components/about-page";
+import { cmsPages } from "@/data/cms-pages";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "عن PIXEL & CODE",
-  description: "شركة هندسة برمجيات وذكاء اصطناعي مسجلة في دبي ولها حضور هندسي في براغ.",
-  alternates: { canonical: "/about", languages: { ar: "/about", en: "/en/about" } },
-};
+export const metadata: Metadata = buildPageMetadata(
+  cmsPages.about.seo,
+  "ar",
+);
 
 export default function Page() {
   return <AboutPage locale="ar" />;

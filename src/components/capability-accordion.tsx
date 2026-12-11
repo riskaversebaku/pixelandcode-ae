@@ -1,24 +1,15 @@
 "use client";
 
 import { Accordion } from "@base-ui/react/accordion";
-import { services } from "@/data/site-content";
-import type { Locale } from "@/lib/i18n";
+import { cmsServices as services } from "@/data/cms-services";
+import { ui, type Locale } from "@/lib/i18n";
 
 export function CapabilityAccordion({ locale }: { locale: Locale }) {
-  const outcomes = {
-    "01": locale === "ar" ? "قلّل وقت المراجعة دون التخلي عن التحكم." : "Reduce review time without losing control.",
-    "02": locale === "ar" ? "انتقل من الفكرة إلى إصدار قابل للاستخدام." : "Move from idea to a usable release.",
-    "03": locale === "ar" ? "قلّل نقل البيانات والعمل اليدوي." : "Reduce manual handoffs between systems.",
-    "04": locale === "ar" ? "أطلق منتجاً يمكن أن ينمو مع العمل." : "Launch a product that can scale with the business.",
-    "05": locale === "ar" ? "اجعل التدفقات المعقدة أوضح للفريق." : "Make complex workflows clearer for your team.",
-    "06": locale === "ar" ? "أطلق بأدلة، لا بانتظار المفاجآت." : "Ship with evidence, not surprises.",
-  };
-
   return (
     <Accordion.Root
       defaultValue={["01"]}
       className="border-t border-line"
-      aria-label={locale === "ar" ? "قدرات Pixel&Code" : "Pixel&Code capabilities"}
+      aria-label={ui[locale].common.capabilitiesLabel}
     >
       {services.map((service) => (
         <Accordion.Item key={service.id} value={service.number} className="capability-item border-b border-line">
@@ -27,7 +18,7 @@ export function CapabilityAccordion({ locale }: { locale: Locale }) {
               <span className="text-[10px] tracking-[0.12em] text-muted">{service.number}</span>
               <span>
                 <strong className="block text-lg font-semibold">{service.title[locale]}</strong>
-                <span className="mt-1 block text-sm text-muted">{outcomes[service.number as keyof typeof outcomes]}</span>
+                <span className="mt-1 block text-sm text-muted">{service.outcome[locale]}</span>
               </span>
               <span className="accordion-icon" aria-hidden="true" />
             </Accordion.Trigger>

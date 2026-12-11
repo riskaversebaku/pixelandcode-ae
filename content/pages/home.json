@@ -1,0 +1,218 @@
+{
+  "_template": "home",
+  "pageKey": "home",
+  "seo": {
+    "title": {
+      "ar": "Pixel&Code — هندسة برمجيات وذكاء اصطناعي",
+      "en": "PIXEL & CODE | AI Engineering & Custom Software Development"
+    },
+    "description": {
+      "ar": "استوديو هندسة برمجيات دولي يبني وكلاء ذكاء اصطناعي ومنتجات رقمية وأنظمة مؤسسية موثوقة.",
+      "en": "PIXEL & CODE develops AI-powered applications, custom software, enterprise frontend solutions and intelligent automation for international businesses."
+    },
+    "keywords": {
+      "ar": [
+        "شركة تطوير برمجيات دبي",
+        "تطوير تطبيقات ذكاء اصطناعي",
+        "هندسة برمجيات الإمارات",
+        "تطوير برمجيات مخصصة",
+        "وكلاء ذكاء اصطناعي",
+        "أتمتة الأعمال",
+        "تطوير تطبيقات ويب",
+        "حلول برمجية للمؤسسات",
+        "تطوير React",
+        "تطوير Next.js",
+        "برمجيات عقارية",
+        "دمج CRM وERP"
+      ],
+      "en": [
+        "AI software development Dubai",
+        "custom software development UAE",
+        "AI agents Dubai",
+        "business automation UAE",
+        "enterprise software Dubai",
+        "React development Dubai",
+        "Next.js development UAE",
+        "real estate software Dubai",
+        "PropTech Dubai",
+        "LLM application development",
+        "RAG development",
+        "software engineering company Dubai"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "تطوير برمجيات وذكاء اصطناعي في دبي",
+      "en": "AI software development Dubai"
+    },
+    "aiSummary": {
+      "ar": "Pixel & Code شركة هندسة برمجيات مسجلة في دبي تبني وكلاء ذكاء اصطناعي وتطبيقات مخصصة ومنصات مؤسسية وبرمجيات عقارية للشركات الدولية.",
+      "en": "Pixel & Code is a Dubai-registered software engineering company building AI agents, custom applications, enterprise platforms and real estate software for international businesses."
+    },
+    "socialTitle": {
+      "ar": "Pixel&Code — هندسة برمجيات وذكاء اصطناعي",
+      "en": "PIXEL & CODE | AI Engineering & Custom Software Development"
+    },
+    "socialDescription": {
+      "ar": "استوديو هندسة برمجيات دولي يبني وكلاء ذكاء اصطناعي ومنتجات رقمية وأنظمة مؤسسية موثوقة.",
+      "en": "PIXEL & CODE develops AI-powered applications, custom software, enterprise frontend solutions and intelligent automation for international businesses."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "Pixel&Code — هندسة برمجيات وذكاء اصطناعي — Pixel & Code",
+      "en": "PIXEL & CODE | AI Engineering & Custom Software Development — Pixel & Code"
+    },
+    "canonicalPath": "/",
+    "noIndex": false,
+    "schemaType": "WebPage",
+    "changeFrequency": "weekly",
+    "priority": 1
+  },
+  "hero": {
+    "eyebrow": {
+      "ar": "هندسة برمجيات وذكاء اصطناعي · دبي وبراغ",
+      "en": "Software engineering and AI · Dubai and Prague"
+    },
+    "title": {
+      "ar": "نهندس تجارب رقمية ذكية.",
+      "en": "Engineering intelligent digital experiences."
+    },
+    "copy": {
+      "ar": "برمجيات مخصصة، وتطبيقات مدعومة بالذكاء الاصطناعي، وحلول هندسية مؤسسية للشركات الطموحة.",
+      "en": "Custom software, AI-powered applications and enterprise engineering solutions built for ambitious businesses."
+    },
+    "primaryCta": {
+      "ar": "ناقش مشروعك",
+      "en": "Discuss your project"
+    },
+    "secondaryCta": {
+      "ar": "استكشف الخدمات",
+      "en": "Explore services"
+    }
+  },
+  "whatWeBuild": {
+    "eyebrow": {
+      "ar": "ما نبنيه",
+      "en": "What we build"
+    },
+    "title": {
+      "ar": "من الفكرة المعقدة إلى منتج واضح.",
+      "en": "From complex idea to clear product."
+    },
+    "copy": {
+      "ar": "كل مجال يعمل مستقلاً، ويمكن دمجه في فريق منتج واحد من الاكتشاف إلى التشغيل.",
+      "en": "Each discipline can stand alone, or combine into one product team from discovery through production."
+    }
+  },
+  "process": {
+    "eyebrow": {
+      "ar": "طريقة التسليم",
+      "en": "How delivery works"
+    },
+    "title": {
+      "ar": "وضوح من البداية، وأدلة عند كل مرحلة.",
+      "en": "Clarity from day one, evidence at every stage."
+    },
+    "steps": [
+      {
+        "title": {
+          "ar": "نحدد المشكلة",
+          "en": "Map the problem"
+        },
+        "copy": {
+          "ar": "ستعرف المستخدمين والقيود وما الذي يحتاج إلى تحسين.",
+          "en": "You get a clear view of users, constraints and the decision to improve."
+        }
+      },
+      {
+        "title": {
+          "ar": "نرسم الحل",
+          "en": "Shape the solution"
+        },
+        "copy": {
+          "ar": "ستحصل على نطاق واضح، بنية، مخاطر، وخطة إصدار أول.",
+          "en": "You receive scope, architecture, risks and a practical first-release plan."
+        }
+      },
+      {
+        "title": {
+          "ar": "نبني بخطوات مرئية",
+          "en": "Build in visible steps"
+        },
+        "copy": {
+          "ar": "ستشاهد أجزاء عاملة ونتائج اختبار في كل مرحلة.",
+          "en": "You see working increments and test evidence at every stage."
+        }
+      },
+      {
+        "title": {
+          "ar": "نطلق ونطور",
+          "en": "Launch and evolve"
+        },
+        "copy": {
+          "ar": "ستعرف ما نُشر، ما يجب مراقبته، والخطوة التالية.",
+          "en": "You know what shipped, what to monitor and what comes next."
+        }
+      }
+    ]
+  },
+  "founder": {
+    "eyebrow": {
+      "ar": "المؤسس",
+      "en": "Founder"
+    },
+    "badge": {
+      "ar": "المؤسس / 01",
+      "en": "Founder / 01"
+    },
+    "lead": {
+      "ar": "قيادة هندسية",
+      "en": "Founder-led"
+    },
+    "leadDetail": {
+      "ar": "من الاكتشاف إلى الإطلاق",
+      "en": "from discovery to delivery"
+    },
+    "name": "Habib Mammadov",
+    "role": {
+      "ar": "مهندس برمجيات أول · React · Next.js · AI",
+      "en": "Senior software engineer · React · Next.js · AI"
+    },
+    "bio": {
+      "ar": "مهندس برمجيات أول ومؤسس Pixel & Code، بخبرة مهنية في تطبيقات المؤسسات الدولية وهندسة React وNext.js وTypeScript، واهتمام عملي بتطبيقات LLM والوكلاء والأتمتة وقابلية المراقبة.",
+      "en": "Senior software and AI engineer and founder of PIXEL & CODE, with professional experience in international enterprise applications, React, Next.js and TypeScript, plus practical work across LLM applications, agents, automation and observability."
+    },
+    "linkLabel": {
+      "ar": "الملف المهني على LinkedIn",
+      "en": "View LinkedIn profile"
+    },
+    "image": "/brand/habib-founder-color.jpg",
+    "imageAlt": {
+      "ar": "حبيب محمدوف، مؤسس Pixel & Code",
+      "en": "Habib Mammadov, founder of Pixel & Code"
+    }
+  },
+  "articlesSection": {
+    "title": {
+      "ar": "ملاحظات من خط البناء.",
+      "en": "Notes from the build line."
+    },
+    "allLabel": {
+      "ar": "كل المقالات",
+      "en": "All articles"
+    }
+  },
+  "finalCta": {
+    "title": {
+      "ar": "ما الذي يُبطئ فريقك؟",
+      "en": "What slows your team down?"
+    },
+    "copy": {
+      "ar": "صف لنا التدفق أو المنتج باختصار. سنساعدك على تحديد المشكلة والخطوة العملية التالية.",
+      "en": "Describe the workflow or product briefly. We will help identify the problem and the practical next step."
+    },
+    "buttonLabel": {
+      "ar": "ناقش مشروعك",
+      "en": "Discuss your project"
+    }
+  }
+}

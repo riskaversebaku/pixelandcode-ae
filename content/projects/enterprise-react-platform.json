@@ -1,0 +1,114 @@
+{
+  "slug": "enterprise-react-platform",
+  "kind": "case-study",
+  "featured": false,
+  "demoKey": "component-system",
+  "demoTask": {
+    "ar": "غيّر كثافة أحد المكونات وحالته لفحص واجهة النتيجة.",
+    "en": "Change a sample component's density and state to inspect the resulting interface."
+  },
+  "year": "2022",
+  "category": {
+    "ar": "مؤسسات",
+    "en": "Enterprise"
+  },
+  "client": "Enterprise platform",
+  "title": {
+    "ar": "منصة React مؤسسية",
+    "en": "Enterprise React Platform"
+  },
+  "summary": {
+    "ar": "هندسة واجهات لمنصة React كبيرة مع نظام مكونات، أمان أنواع، وأداء محدود في CI.",
+    "en": "Frontend engineering for a large React platform with a shared component system, strict typing and performance budgets in CI."
+  },
+  "description": {
+    "ar": "عمل متدرج على منصة نمت عضوياً لسنوات، بهدف توحيد الأنماط وتقليل التكرار وتحسين سرعة الفرق دون إعادة كتابة كاملة.",
+    "en": "Incremental work on a platform that had grown organically for years, aligning patterns, reducing duplication and improving team velocity without a disruptive rewrite."
+  },
+  "seo": {
+    "title": {
+      "ar": "منصة React مؤسسية",
+      "en": "Enterprise React Platform"
+    },
+    "description": {
+      "ar": "هندسة واجهات لمنصة React كبيرة مع نظام مكونات، أمان أنواع، وأداء محدود في CI.",
+      "en": "Frontend engineering for a large React platform with a shared component system, strict typing and performance budgets in CI."
+    },
+    "keywords": {
+      "ar": [
+        "منصة React مؤسسية",
+        "مؤسسات",
+        "React",
+        "TypeScript",
+        "React Query",
+        "Playwright",
+        "CI/CD",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "Enterprise React Platform",
+        "Enterprise",
+        "React",
+        "TypeScript",
+        "React Query",
+        "Playwright",
+        "CI/CD",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "منصة React مؤسسية",
+      "en": "Enterprise React Platform"
+    },
+    "aiSummary": {
+      "ar": "هندسة واجهات لمنصة React كبيرة مع نظام مكونات، أمان أنواع، وأداء محدود في CI.",
+      "en": "Frontend engineering for a large React platform with a shared component system, strict typing and performance budgets in CI."
+    },
+    "socialTitle": {
+      "ar": "منصة React مؤسسية",
+      "en": "Enterprise React Platform"
+    },
+    "socialDescription": {
+      "ar": "هندسة واجهات لمنصة React كبيرة مع نظام مكونات، أمان أنواع، وأداء محدود في CI.",
+      "en": "Frontend engineering for a large React platform with a shared component system, strict typing and performance budgets in CI."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "تصور بصري لمنصة React مؤسسية",
+      "en": "Abstract enterprise React platform visual"
+    },
+    "canonicalPath": "/portfolio/enterprise-react-platform",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.65
+  },
+  "highlights": {
+    "ar": [
+      "نظام مكونات مشترك",
+      "TypeScript صارم",
+      "ميزانيات أداء",
+      "اختبارات متعددة المستويات"
+    ],
+    "en": [
+      "Shared component system",
+      "Strict TypeScript",
+      "Performance budgets",
+      "Layered testing"
+    ]
+  },
+  "stack": [
+    "React",
+    "TypeScript",
+    "React Query",
+    "Playwright",
+    "CI/CD"
+  ],
+  "imageAlt": {
+    "ar": "تصور بصري لمنصة React مؤسسية",
+    "en": "Abstract enterprise React platform visual"
+  },
+  "visual": "platform"
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "colonnade-insurance",
+  "kind": "case-study",
+  "featured": false,
+  "demoKey": "insurance-cover",
+  "demoTask": {
+    "ar": "اختر مستوى تغطية نموذجياً لمراجعة ملخص وثيقة المثال.",
+    "en": "Choose a sample coverage level to review the example policy summary."
+  },
+  "year": "2023",
+  "category": {
+    "ar": "منتجات رقمية",
+    "en": "Digital products"
+  },
+  "client": "Colonnade",
+  "title": {
+    "ar": "رحلة شراء التأمين",
+    "en": "Insurance Purchasing Journey"
+  },
+  "summary": {
+    "ar": "مساهمة في رحلة رقمية لشراء التأمين، تركز على خطوات مفهومة ومعلومات واضحة.",
+    "en": "Contributed to a digital customer journey for purchasing insurance with clear steps and careful information design."
+  },
+  "description": {
+    "ar": "التأمين قرار مدروس؛ يحتاج العميل إلى فهم المعلومات المطلوبة وموقعه في الرحلة وما سيحدث بعدها. ساهمت ضمن فريق التسليم في تجربة العميل الرقمية.",
+    "en": "Insurance is a considered purchase. Customers need to understand what is requested, where they are in the process and what happens next. I contributed within the customer-facing delivery team."
+  },
+  "seo": {
+    "title": {
+      "ar": "رحلة شراء التأمين",
+      "en": "Insurance Purchasing Journey"
+    },
+    "description": {
+      "ar": "مساهمة في رحلة رقمية لشراء التأمين، تركز على خطوات مفهومة ومعلومات واضحة.",
+      "en": "Contributed to a digital customer journey for purchasing insurance with clear steps and careful information design."
+    },
+    "keywords": {
+      "ar": [
+        "رحلة شراء التأمين",
+        "منتجات رقمية",
+        "React",
+        "TypeScript",
+        "Insurance UX",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "Insurance Purchasing Journey",
+        "Digital products",
+        "React",
+        "TypeScript",
+        "Insurance UX",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "رحلة شراء التأمين",
+      "en": "Insurance Purchasing Journey"
+    },
+    "aiSummary": {
+      "ar": "مساهمة في رحلة رقمية لشراء التأمين، تركز على خطوات مفهومة ومعلومات واضحة.",
+      "en": "Contributed to a digital customer journey for purchasing insurance with clear steps and careful information design."
+    },
+    "socialTitle": {
+      "ar": "رحلة شراء التأمين",
+      "en": "Insurance Purchasing Journey"
+    },
+    "socialDescription": {
+      "ar": "مساهمة في رحلة رقمية لشراء التأمين، تركز على خطوات مفهومة ومعلومات واضحة.",
+      "en": "Contributed to a digital customer journey for purchasing insurance with clear steps and careful information design."
+    },
+    "socialImage": "/projects/colonnade.png",
+    "socialImageAlt": {
+      "ar": "واجهة بدء مطالبة تأمين من Colonnade",
+      "en": "Colonnade claims registration interface"
+    },
+    "canonicalPath": "/portfolio/colonnade-insurance",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.65
+  },
+  "highlights": {
+    "ar": [
+      "رحلة شراء منظمة",
+      "وضوح المعلومات",
+      "خطوات قابلة للفهم",
+      "تجربة عميل"
+    ],
+    "en": [
+      "Structured purchasing flow",
+      "Information clarity",
+      "Understandable steps",
+      "Customer experience"
+    ]
+  },
+  "stack": [
+    "React",
+    "TypeScript",
+    "Insurance UX"
+  ],
+  "image": "/projects/colonnade.png",
+  "imageAlt": {
+    "ar": "واجهة بدء مطالبة تأمين من Colonnade",
+    "en": "Colonnade claims registration interface"
+  },
+  "imageKind": "reference",
+  "visual": "insurance"
+}

@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { CapabilityPage, capabilityContent } from "@/components/capability-page";
+import { CapabilityPage } from "@/components/capability-page";
+import { cmsPages } from "@/data/cms-pages";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "هندسة الذكاء الاصطناعي والأتمتة الذكية",
-  description: "وكلاء الذكاء الاصطناعي، RAG، تكامل نماذج اللغة، البحث الذكي، معالجة المستندات والتقييم والمراقبة.",
-  alternates: { canonical: "/ai-engineering", languages: { ar: "/ai-engineering", en: "/en/ai-engineering" } },
-};
+export const metadata: Metadata = buildPageMetadata(
+  cmsPages.aiEngineering.seo,
+  "ar",
+);
 
 export default function Page() {
-  return <CapabilityPage locale="ar" content={capabilityContent.ai} />;
+  return <CapabilityPage locale="ar" content={cmsPages.aiEngineering} />;
 }

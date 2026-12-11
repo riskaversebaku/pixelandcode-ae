@@ -1,9 +1,9 @@
 import Link from "next/link";
-import type { Locale } from "@/lib/i18n";
+import { localizedPath, ui, type Locale } from "@/lib/i18n";
 
 export function Logo({ locale }: { locale: Locale }) {
   return (
-    <Link className="logo" href={locale === "ar" ? "/" : "/en"} aria-label="Pixel & Code home">
+    <Link className="logo" href={localizedPath(locale)} aria-label={ui[locale].common.homeLabel}>
       <span className="logo-type">
         Pixel<span>&amp;</span>Code
       </span>

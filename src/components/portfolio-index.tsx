@@ -7,12 +7,14 @@ import { ProjectDemo } from "@/components/project-demo";
 import { ProjectMedia } from "@/components/project-media";
 import { WorkCard } from "@/components/work-card";
 import { getLocalized, type Project } from "@/data/site-content";
-import { localizedPath, type Locale } from "@/lib/i18n";
+import { cmsSettings } from "@/lib/cms-settings";
+import { localizedPath, ui, type Locale } from "@/lib/i18n";
 
 type Filter = "all" | "case-study" | "open-source";
 
 export function PortfolioIndex({ projects, locale }: { projects: Project[]; locale: Locale }) {
   const isAr = locale === "ar";
+  const labels = cmsSettings.listingLabels;
   const [filter, setFilter] = useState<Filter>("all");
   const [demoOpen, setDemoOpen] = useState(false);
   const featured = projects.find((project) => project.slug === "questerland-reservation-platform")!;
@@ -32,9 +34,9 @@ export function PortfolioIndex({ projects, locale }: { projects: Project[]; loca
   }
 
   const filters: Array<{ value: Filter; label: string; count: number }> = [
-    { value: "all", label: isAr ? "كل الأعمال" : "All work", count: projects.length },
-    { value: "case-study", label: isAr ? "دراسات الحالة" : "Case studies", count: projects.filter((project) => project.kind === "case-study").length },
-    { value: "open-source", label: isAr ? "مفتوح المصدر" : "Open source", count: projects.filter((project) => project.kind === "open-source").length },
+    { value: "all", label: labels.allWork[locale], count: projects.length },
+    { value: "case-study", label: labels.caseStudies[locale], count: projects.filter((project) => project.kind === "case-study").length },
+    { value: "open-source", label: ui[locale].common.openSource, count: projects.filter((project) => project.kind === "open-source").length },
   ];
 
   return (
@@ -43,24 +45,24 @@ export function PortfolioIndex({ projects, locale }: { projects: Project[]; loca
         <div className="grid lg:grid-cols-[1.05fr_.95fr]">
           <ProjectMedia project={featured} locale={locale} loading="eager" className="p-4 pb-0 sm:p-5 sm:pb-0" />
           <div className="flex flex-col justify-center p-6 sm:p-9">
-            <span className="text-[10px] uppercase tracking-[0.14em] text-muted">{isAr ? "تجربة حجز مميزة" : "Featured booking experience"}</span>
+            <span className="text-[10px] uppercase tracking-[0.14em] text-muted">{labels.featuredBooking[locale]}</span>
             <h2 className="mt-4 text-[clamp(2rem,4vw,3.2rem)] font-semibold leading-tight text-ink">
               <Link href={localizedPath(locale, `/portfolio/${featured.slug}`)} className="underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
                 {getLocalized(locale, featured.title)}
               </Link>
             </h2>
-            <p className="mt-4 text-[16px] leading-7 text-muted">{isAr ? "جرّب العثور على موعد متاح واختيار الحجز دون مغادرة الصفحة." : "Find an available slot and preview a reservation without leaving this page."}</p>
+            <p className="mt-4 text-[16px] leading-7 text-muted">{labels.featuredBookingCopy[locale]}</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <button type="button" onClick={() => setDemoOpen(true)} className="inline-flex min-h-12 items-center gap-2 whitespace-nowrap rounded-lg bg-accent px-5 text-sm font-bold text-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
-                {isAr ? "جرّب حجز موعد" : "Try booking a slot"} <Icon name="arrow" />
+                {labels.tryBooking[locale]} <Icon name="arrow" />
               </button>
               {featured.externalUrl ? (
                 <a href={featured.externalUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center rounded-lg border border-line-strong px-5 text-sm font-semibold text-ink hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-                  {getLocalized(locale, featured.externalLabel ?? { ar: "زيارة الموقع المباشر", en: "Visit live site" })} ↗
+                  {getLocalized(locale, featured.externalLabel ?? labels.visitLiveSite)} ↗
                 </a>
               ) : (
                 <Link href={localizedPath(locale, `/portfolio/${featured.slug}`)} className="inline-flex min-h-12 items-center rounded-lg border border-line-strong px-5 text-sm font-semibold text-ink hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-                  {isAr ? "تفاصيل المشروع" : "Project details"}
+                  {labels.projectDetails[locale]}
                 </Link>
               )}
             </div>
@@ -70,14 +72,14 @@ export function PortfolioIndex({ projects, locale }: { projects: Project[]; loca
           <div className="border-t border-line p-4 sm:p-6">
             <ProjectDemo demoKey="booking" locale={locale} />
             <button type="button" onClick={() => setDemoOpen(false)} className="mt-3 min-h-11 text-sm font-semibold text-muted underline underline-offset-4 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-              {isAr ? "إغلاق المعاينة" : "Close preview"}
+              {labels.closePreview[locale]}
             </button>
           </div>
         )}
       </section>
 
       <div className="my-10 flex flex-wrap items-center justify-between gap-5 border-b border-line pb-5">
-        <div className="flex flex-wrap gap-2" role="group" aria-label={isAr ? "تصفية الأعمال" : "Filter work"}>
+        <div className="flex flex-wrap gap-2" role="group" aria-label={labels.filterWork[locale]}>
           {filters.map((item) => (
             <button
               key={item.value}
@@ -90,7 +92,7 @@ export function PortfolioIndex({ projects, locale }: { projects: Project[]; loca
             </button>
           ))}
         </div>
-        <span className="text-[10px] uppercase tracking-[0.12em] text-muted">{new Intl.NumberFormat(isAr ? "ar-AE" : "en-GB").format(visible.length)} {isAr ? "مشاريع" : "projects"}</span>
+        <span className="text-[10px] uppercase tracking-[0.12em] text-muted">{new Intl.NumberFormat(isAr ? "ar-AE" : "en-GB").format(visible.length)} {labels.projects[locale]}</span>
       </div>
 
       <div className="grid gap-5 md:grid-cols-2">

@@ -1,0 +1,3078 @@
+# Pixel & Code — full AI-readable reference
+
+> Dubai-based software engineering and AI company building digital products, enterprise systems and AI applications.
+
+## About PIXEL & CODE
+
+Arabic: https://pixelandcode.ae/about/
+English: https://pixelandcode.ae/en/about/
+
+Pixel & Code – FZCO was established in Dubai in June 2025 and works with international teams from Dubai and Prague across product engineering, AI and enterprise platforms.
+
+Keywords: Pixel & Code, Pixel and Code Dubai, software engineering company Dubai, custom software company UAE, Habib Mammadov, Dubai Prague software company, digital product engineering, enterprise software consultancy
+
+## AI Engineering and Intelligent Automation
+
+Arabic: https://pixelandcode.ae/ai-engineering/
+English: https://pixelandcode.ae/en/ai-engineering/
+
+Pixel & Code provides AI engineering for multi-step agents, RAG, document workflows, evaluations, observability and human approvals.
+
+Keywords: enterprise AI agent development, AI engineering Dubai, LLM application development, RAG development company, AI document automation, AI agent observability, AI governance, OpenAI integration Dubai, internal knowledge assistant
+
+## Articles
+
+Arabic: https://pixelandcode.ae/articles/
+English: https://pixelandcode.ae/en/articles/
+
+Articles by Habib Mammadov about AI agents, product engineering, digital transformation and software engineering.
+
+Keywords: AI engineering articles, AI agents articles, product engineering blog, digital transformation insights, software engineering articles, Habib Mammadov articles, RAG architecture, business automation
+
+## Contact PIXEL & CODE
+
+Arabic: https://pixelandcode.ae/contact/
+English: https://pixelandcode.ae/en/contact/
+
+Contact Pixel & Code to discuss an AI, custom software, integration, automation or enterprise frontend project.
+
+Keywords: contact Pixel & Code, software company Dubai contact, AI consulting Dubai, custom software quote, business automation consultation, enterprise software consulting
+
+## Enterprise Frontend Engineering
+
+Arabic: https://pixelandcode.ae/enterprise-engineering/
+English: https://pixelandcode.ae/en/enterprise-engineering/
+
+Pixel & Code helps teams architect and modernize React, Next.js and TypeScript applications, design systems, performance, accessibility and testing.
+
+Keywords: enterprise React development, enterprise frontend engineering, Next.js TypeScript development, frontend modernization, design system development, React performance optimization, web accessibility testing, enterprise UI architecture, frontend consulting Dubai
+
+## PIXEL & CODE | AI Engineering & Custom Software Development
+
+Arabic: https://pixelandcode.ae/
+English: https://pixelandcode.ae/en
+
+Pixel & Code is a Dubai-registered software engineering company building AI agents, custom applications, enterprise platforms and real estate software for international businesses.
+
+Keywords: AI software development Dubai, custom software development UAE, AI agents Dubai, business automation UAE, enterprise software Dubai, React development Dubai, Next.js development UAE, real estate software Dubai, PropTech Dubai, LLM application development, RAG development, software engineering company Dubai
+
+## Work and projects
+
+Arabic: https://pixelandcode.ae/portfolio/
+English: https://pixelandcode.ae/en/portfolio/
+
+The Pixel & Code portfolio includes AI, real estate software, enterprise platforms, e-commerce and open-source case studies.
+
+Keywords: software development portfolio, AI portfolio Dubai, software case studies, real estate software projects, React Next.js projects, open source projects, enterprise platform case study
+
+## Software engineering services
+
+Arabic: https://pixelandcode.ae/services/
+English: https://pixelandcode.ae/en/services/
+
+Pixel & Code services cover AI, digital products, automation, enterprise frontend engineering, platforms and technical consulting.
+
+Keywords: software engineering services Dubai, AI development services, digital product engineering, business automation services, enterprise frontend services, platform development, CRM ERP integration, technical consulting UAE
+
+## Custom Software Development
+
+Arabic: https://pixelandcode.ae/software-development/
+English: https://pixelandcode.ae/en/software-development/
+
+Pixel & Code builds custom applications, SaaS platforms, customer portals, operational tools, APIs and integrations.
+
+Keywords: custom software development Dubai, web application development UAE, SaaS development company, customer portal development, API development Dubai, enterprise application modernization, digital product development, Next.js development Dubai, React application development
+
+## Beyond the chatbot: building an operations platform that knows when to stop
+
+URL: https://pixelandcode.ae/en/articles/beyond-the-chatbot-building-an-operations-platform-that-knows-when-to-stop
+Published: 2026-12-06T16:07:20.000+00:00
+Category: AI systems
+Source: https://www.linkedin.com/pulse/beyond-chatbot-building-operations-platform-knows-when-habib-mammadov-ujquf
+
+From emerging AI capabilities to real business value: building a reliable, human-controlled operational platform with React, Next.js, TypeScript and OpenTelemetry.
+
+## 1. We digitized businesses. But did we actually simplify them?
+
+Imagine a property management company responsible for 500 residential properties.
+
+The company already uses accounting software, email, banking applications, a CRM and an internal property database.
+
+Yet when a tenant reports a broken heating system, an employee still has to manually identify the property, verify the tenant's information, register the maintenance request, find an appropriate contractor, obtain authorization and document the outcome.
+
+A tenant writes:
+
+> "The heating has stopped working. I restarted the thermostat, but nothing changed."
+
+Understanding that sentence is only a small part of the job.
+
+The real challenge is transforming that message into a correctly executed business process.
+
+Despite years of investment in digital transformation, employees in many businesses still spend considerable time connecting information across different applications, transferring data and coordinating decisions.
+
+In effect, employees have become the integration layer between their company's software products.
+
+This is not a problem unique to property management. The same pattern can be found in insurance, logistics, financial services, manufacturing, recruitment and e-commerce.
+
+And I believe it represents one of the most interesting opportunities in digital product development today.
+
+Not another standalone chatbot, but intelligent software that connects interpretation, business rules and execution into a coherent operational experience.
+
+## 2. Three industry developments that caught my attention this week
+
+During the week of November 30 – December 6, 2026, three announcements provided particularly interesting context for this architectural direction.
+
+## AWS: Deterministic authority over AI agents
+
+On December 1, AWS introduced Greenlight in preview, addressing a fundamental problem with autonomous AI systems: how organizations can define and enforce what agents are permitted to do.
+
+The architectural significance is that approved policies are enforced independently of the AI agent.
+
+An agent may recommend an action, but it does not have unrestricted authority to execute it.
+
+This distinction becomes particularly important when AI systems interact with financial transactions, customer records, contracts or operational infrastructure.
+
+## n8n: Workflows that investigate their own failures
+
+Also on December 1, n8n introduced self-healing workflows in preview.
+
+When a covered production workflow fails, its assistant can investigate the execution, identify potential causes and prepare a proposed correction.
+
+However, a person remains responsible for deciding whether the proposed changes should be published.
+
+Rather than treating automation as something that must either succeed or fail silently, this approach recognizes investigation, recovery and human intervention as important parts of the operational experience.
+
+## Salesforce: Intelligent applications built on existing business infrastructure
+
+On December 3, Salesforce announced an expansion of its AIforce ecosystem through its MCP Server and Headless Toolkit.
+
+The direction is particularly interesting for enterprise application development: external applications can increasingly leverage existing business information, processes and governance capabilities rather than rebuilding those foundations independently.
+
+The announcement includes available, preview and upcoming functionality, with some capabilities scheduled for future release.
+
+## What connects these developments?
+
+These are three different companies approaching different technical challenges.
+
+However, I see a common architectural direction:
+
+- Intelligence must operate within clearly defined authority.
+- Automated workflows must account for failure and recovery.
+- New applications should be able to build on existing business infrastructure.
+- Humans must retain meaningful control over consequential decisions.
+
+These developments motivated me to explore what such an architecture could look like in a practical business application.
+
+## 3. Introducing PropertyOps
+
+Rather than discussing these concepts purely theoretically, I built PropertyOps, a working portfolio proof of concept for intelligent property management operations.
+
+The application explores how AI-enabled software could transform an unstructured tenant message into a validated, authorized and auditable business workflow.
+
+It is built using:
+
+- React and Next.js
+- TypeScript
+- SQLite
+- Zod
+- OpenTelemetry
+- Docker
+- Automated domain, API and browser testing
+
+The complete implementation is available on GitHub:
+
+https://github.com/riskaversebaku/propertyops
+
+PropertyOps does not directly integrate with the AWS, n8n or Salesforce products mentioned above. It independently explores several architectural principles reflected in their recent announcements.
+
+The objective was not to build an autonomous property management agent.
+
+It was to build an operational application that understands the difference between recommending an action and having the authority to execute it.
+
+## 4. Start with one complete business workflow
+
+One of the biggest mistakes businesses can make when introducing AI is attempting to automate too much at once.
+
+I deliberately limited the initial scope of PropertyOps to residential maintenance.
+
+The implemented workflow follows a tenant's request from submission to a controlled operational outcome:
+
+- An operator submits a tenant's maintenance message.
+- The application resolves the tenant and property against trusted server-side records.
+- A classification provider extracts structured maintenance information.
+- The application validates the classification.
+- Deterministic business rules evaluate whether the proposed operation is permitted.
+- A maintenance ticket is created, together with a contractor proposal where appropriate.
+- A manager reviews the proposed action and its supporting information.
+- The manager approves or rejects the proposal.
+- Approval creates a simulated contractor booking.
+- The application records the resulting business events and technical execution trace.
+
+Potential emergencies, invalid classifications and operational failures enter an exception queue rather than silently proceeding through the normal workflow.
+
+This creates a digital product organized around operational outcomes instead of disconnected data-entry screens.
+
+An employee no longer needs to reconstruct the entire process from multiple sources. The application brings together the information required to make the next decision.
+
+For this proof of concept, property information is synthetic, the default classification provider is deterministic, and contractor bookings are simulated.
+
+## 5. Designing the architecture around responsibility
+
+From an engineering perspective, the application separates several responsibilities.
+
+Experience layer
+
+The React and Next.js interface presents maintenance requests, proposed actions, operational exceptions, approval decisions and audit information.
+
+Application API
+
+The server resolves authenticated identity, property context and permissions. It validates incoming requests and controls workflow state transitions.
+
+Classification layer
+
+A replaceable classification provider transforms unstructured information into structured maintenance data.
+
+An optional OpenAI adapter allows the application to use an LLM, while the default mock provider makes development and testing repeatable without external credentials.
+
+Policy layer
+
+Deterministic business rules establish what operations are permitted, what requires approval and what must be blocked.
+
+Persistence and execution layer
+
+SQLite stores tickets, simulated bookings, approval decisions, idempotency records and audit events.
+
+Observability layer
+
+OpenTelemetry provides visibility into workflow processing, classification, policy evaluation and review operations.
+
+The central architectural principle is simple:
+
+AI can interpret information and propose actions. The application must determine what those actions are allowed to do.
+
+A language model should not become the ultimate authority over a company's business operations.
+
+## 6. Give the model a contract, not authority
+
+Consider the following tenant message:
+
+> "The heating has stopped working. I restarted the thermostat, but nothing changed."
+
+The classification component needs to extract information that the rest of the application can reliably consume.
+
+Rather than accepting arbitrary model-generated text, PropertyOps defines a strict Zod schema:
+
+export const Classification = z.object({ category: z.enum([ 'heating', 'plumbing', 'electrical', 'other' ]), priority: z.enum([ 'low', 'medium', 'high', 'critical' ]), summary: z.string().min(1).max(500), requiresInspection: z.boolean() }).strict();
+
+A possible classification result would look like this:
+
+{ "category": "heating", "priority": "high", "summary": "Tenant reports heating failure after restarting the thermostat.", "requiresInspection": true }
+
+The classification contract deliberately does not contain:
+
+- Property identity
+- Contractor identity
+- Approved spending amounts
+- User permissions
+- Authorization decisions
+- Booking confirmations
+
+Those responsibilities belong to trusted application services.
+
+Even if a model attempted to introduce an unexpected field such as approved: true, the strict schema would reject it.
+
+However, there is an equally important limitation:
+
+A correctly shaped response can still be wrong about the real world.
+
+Schema validation establishes whether a response conforms to the expected data contract. It does not establish whether the classification is factually accurate.
+
+The optional OpenAI adapter requests structured JSON-schema output and validates the result locally. Its request and error handling are tested using stubbed responses, but live-model classification accuracy has not yet been evaluated.
+
+The application also demonstrates a deterministic escalation rule for potentially hazardous situations. Certain terms can trigger critical escalation even when the classification provider assigns a lower priority.
+
+This demonstrates the value of independent safety overrides, although a production emergency detection system would require substantially more sophisticated validation and escalation procedures.
+
+## 7. Put the business decision on the server
+
+One of the most important design decisions in PropertyOps is that the frontend explains the policy, while the server enforces it.
+
+The application's policy decision body is intentionally straightforward:
+
+if (!c.authorized || !c.verified || !c.fresh) { return 'DENY'; } if (action === 'CREATE_TICKET') { return 'ALLOW'; } if (action === 'BOOK_CONTRACTOR') { return c.role === 'manager' && !c.critical ? 'REQUIRE_APPROVAL' : 'DENY'; } return 'DENY';
+
+The application obtains the context from authenticated server identity and stored property information.
+
+A workflow request cannot simply provide its own authorization flag or claim that its user has a manager role.
+
+The approval endpoint separately verifies the manager's permissions, ticket version, current workflow state and property context.
+
+This matters because business conditions can change between the moment an action is proposed and the moment it is approved.
+
+A request that was valid when initially submitted may no longer be valid when a manager reviews it.
+
+For example, the property information may have changed, another manager may already have processed the ticket, or the request may no longer be eligible for the proposed operation.
+
+The server must account for those changes before executing an action.
+
+This creates an independent control mechanism that does not depend on the reasoning capabilities of a language model.
+
+## 8. The frontend becomes an operational decision-making environment
+
+I find this particularly interesting from a frontend and product-engineering perspective.
+
+Traditional enterprise applications are frequently organized around entities:
+
+Customers, properties, invoices, contracts and transactions.
+
+Employees navigate between these entities to gather the information necessary to complete their tasks.
+
+An intelligent operational application can instead organize the experience around decisions.
+
+What requires attention?
+
+Why has an action been proposed?
+
+What evidence supports it?
+
+Who is authorized to approve it?
+
+What happens if the proposed action is rejected?
+
+In PropertyOps, the approval experience brings together the original tenant message, maintenance classification, proposed contractor, estimated cost, relevant operational information and the manager's decision.
+
+An approval button is not simply another UI interaction.
+
+It represents a business commitment.
+
+The interface must therefore make the consequences of that commitment understandable.
+
+This changes the responsibilities of frontend engineering. We are not simply designing interfaces for navigation and data entry.
+
+We are designing environments in which humans supervise automated processes, understand evidence and make consequential decisions.
+
+A good user experience becomes part of the application's governance strategy.
+
+## 9. Reliability becomes visible when something goes wrong
+
+Building a successful demonstration is relatively straightforward.
+
+Building software that behaves correctly when requests are repeated, connections fail or operations conflict is considerably more challenging.
+
+Consider a normal distributed-system failure.
+
+The server successfully creates a maintenance ticket, but the client loses the response.
+
+The operator retries the request.
+
+Without an appropriate reliability mechanism, the application could create a second ticket for the same maintenance issue.
+
+A simple connectivity problem has now become duplicate operational work.
+
+PropertyOps implements idempotency by scoping keys to the actor and operation and hashing the validated request payload.
+
+The resulting behavior is:
+
+- The same key and payload replay the previously committed result.
+- The same key with a different payload produces a conflict.
+- A database uniqueness constraint prevents multiple bookings for the same ticket.
+- Approval, booking, audit events and the saved response commit together.
+
+The final duplicate check runs inside the database transaction.
+
+One of the automated tests deliberately causes booking insertion to fail and verifies that the approval and audit writes are rolled back.
+
+These are not particularly glamorous features to demonstrate.
+
+However, they are precisely the kinds of mechanisms that determine whether businesses can depend on operational software.
+
+There are also important architectural boundaries.
+
+Two concurrent submissions can both invoke the classification provider before one wins the database commit. The current implementation prevents duplicate local business records, but it does not eliminate every potential duplicate inference cost.
+
+Similarly, a local SQLite transaction cannot guarantee exactly-once execution against an external contractor API.
+
+A production integration would require additional mechanisms, such as a transactional outbox, durable workers, provider-side idempotency where supported and reconciliation of ambiguous external responses.
+
+Those are natural extensions of the current architecture rather than capabilities that the proof of concept claims to have implemented.
+
+## 10. Exceptions deserve their own place in the product
+
+Automation is often presented through its successful execution path.
+
+But real business operations are rarely that predictable.
+
+External services become unavailable. Information is incomplete. Permissions change. Classification results are invalid. Unexpected situations require investigation.
+
+A useful operational product must make those scenarios visible.
+
+In PropertyOps, a provider failure does not become an empty success state.
+
+An invalid classification does not silently receive a default category and continue towards contractor booking.
+
+Instead, the application retains an exception ticket and explains why the normal workflow could not proceed.
+
+Potential emergencies follow a controlled escalation path, with automatic booking blocked.
+
+The current recovery process is deliberately manual: investigate the issue and submit a replacement request while preserving the original exception.
+
+A production version could extend this with assigned ownership, escalation deadlines, resolution states, retry controls and explicit relationships between failed and replacement requests.
+
+From a product perspective, the exception queue is not merely an engineering fallback.
+
+It is an operational interface that allows employees to continue working when automation reaches the limits of its capabilities.
+
+Knowing when to stop is a feature, not a failure.
+
+## 11. Observability and business accountability
+
+When introducing intelligent workflows into a business application, two different questions become important.
+
+How did the software execute?
+
+And:
+
+Who authorized the business operation, and what actually happened?
+
+These questions require different mechanisms.
+
+PropertyOps emits OpenTelemetry spans for workflow processing, classification, policy evaluation and review.
+
+A console exporter is configured by default, with optional OTLP/HTTP export.
+
+The resulting technical traces can help developers investigate workflow execution and identify where errors occurred.
+
+Separately, a durable business audit trail is stored in SQLite.
+
+It records business events, actors, decision reasons and trace identifiers.
+
+The tracing test verifies that workflow spans share a trace ID and that the corresponding audit record contains that identifier.
+
+This establishes a connection between operational accountability and technical diagnostics.
+
+Importantly, custom span attributes do not include the tenant's original message or the manager's review note. Those values remain in the business database, where a production implementation would need appropriate access controls, retention policies and privacy protections.
+
+The audit table also contains update/delete-blocking triggers, making it append-only through normal database operations.
+
+This does not make it tamper-proof against a privileged database administrator, but it demonstrates the importance of separating ordinary application updates from historical business records.
+
+A technical trace tells us how the software executed.
+
+A business audit record tells us why an operation was authorized and what state change occurred.
+
+Businesses need both.
+
+## 12. Beyond the technology: where the business value lies
+
+Technology alone is not a business case.
+
+To understand why an organization might invest in a platform like PropertyOps, consider a hypothetical property management company processing 200 maintenance requests every month.
+
+Assume that registering, investigating, routing and preparing each maintenance request currently requires an average of 20 minutes of administrative work.
+
+If an intelligent operational application could reduce that average to five minutes, the potential productivity improvement would be significant.
+
+Operational metricIllustrative scenarioMaintenance requests per month200Current processing time20 minutesAssisted processing time5 minutesTime recovered per request15 minutesMonthly capacity recovered50 hoursAnnual capacity recovered600 hoursAssumed hourly employee cost€30Annual gross capacity value€18,000
+
+Under these assumptions, the company could recover 600 hours of employee capacity annually.
+
+This represents a potential 75% reduction in the administrative time associated with the selected workflow.
+
+These figures are illustrative assumptions, not measured PropertyOps performance results. They exclude implementation, integration, training and ongoing operating costs. Recovered employee capacity does not automatically translate into cash savings.
+
+However, the commercial opportunity extends beyond employee productivity.
+
+A well-designed operational platform could help a business:
+
+- Respond to customers more quickly.
+- Reduce duplicated or overlooked maintenance requests.
+- Improve consistency across operational decisions.
+- Provide greater visibility into pending work.
+- Reduce dependency on individual employees' knowledge.
+- Improve accountability for spending decisions.
+- Scale operations without necessarily increasing administrative workload proportionally.
+
+For a growing property management business, this could become particularly valuable.
+
+Instead of continually adding administrative complexity as the property portfolio grows, the organization could introduce a reusable operational foundation that supports additional workflows over time.
+
+That is where software becomes more than an operational expense.
+
+It becomes a potential enabler of business scalability.
+
+## 13. The opportunity extends beyond property management
+
+Although PropertyOps focuses on residential maintenance, the architectural approach can be applied across multiple industries.
+
+Insurance
+
+An intelligent claims-processing platform could classify incoming requests, identify missing documentation, prepare case assessments and route consequential decisions to authorized specialists.
+
+Logistics
+
+An operational workspace could investigate delivery delays, identify shipment discrepancies, coordinate suppliers and prepare customer notifications.
+
+E-commerce
+
+A unified operations application could investigate order exceptions, inventory inconsistencies, customer returns and payment discrepancies.
+
+Financial and professional services
+
+Intelligent internal applications could support invoice processing, document collection, reconciliation and approval workflows.
+
+Manufacturing
+
+An operational platform could coordinate equipment maintenance requests, production exceptions, supplier communication and quality-control processes.
+
+The underlying engineering pattern remains similar:
+
+- Receive information from existing business systems.
+- Interpret unstructured information where appropriate.
+- Convert it into validated application data.
+- Apply deterministic business rules.
+- Present consequential decisions to authorized people.
+- Execute permitted actions.
+- Maintain operational visibility and accountability.
+
+The real differentiation lies in understanding the specific business domain and designing the application around its actual operational needs.
+
+This is why I believe product engineering is becoming increasingly important in the AI era.
+
+Integrating a language model is only one part of building a valuable digital product.
+
+Understanding which business problem deserves to be solved is often the more consequential decision.
+
+## 14. From proof of concept to production
+
+PropertyOps is a working portfolio project, not a production-ready property management system.
+
+The current implementation establishes a foundation for exploring intelligent operational workflows with explicit authorization boundaries.
+
+Implemented capabilities:
+
+- Responsive React and Next.js operational dashboard.
+- Signed demonstration sessions.
+- Tenant and property context verification.
+- Validated structured maintenance classification.
+- Optional OpenAI classification adapter.
+- Deterministic policy evaluation.
+- Manager approval and rejection workflows.
+- Durable local records in SQLite.
+- Simulated contractor bookings.
+- Idempotency and transactional integrity.
+- Exception handling.
+- Business audit events.
+- OpenTelemetry instrumentation.
+- Docker and local development configuration.
+
+Project verification:
+
+- 15 core tests passed.
+- 3 browser/API tests passed.
+- TypeScript checks passed.
+- Production builds passed.
+- Docker restart and persistence checks passed.
+- Desktop and mobile-viewport screenshots captured using Chromium inside Docker.
+
+The next steps towards a production deployment would include real communication-channel integrations, live contractor APIs, production identity management, durable background execution, stronger emergency handling, live-model quality evaluations, load testing and appropriate data protection controls.
+
+Additional product capabilities could include rental payment reconciliation, contract renewal workflows, owner reporting and contractor scheduling.
+
+These represent future development opportunities rather than functionality included in the current maintenance-focused implementation.
+
+For a real business pilot, I would begin by measuring:
+
+- Time from initial request to correctly routed maintenance ticket.
+- Duplicate-action rate.
+- Classification correction frequency.
+- Exception rate.
+- Manager approval turnaround.
+- Customer response time.
+- Actual administrative workload before and after deployment.
+
+Those measurements would establish whether the application creates genuine operational value or simply transfers existing work into a different interface.
+
+## 15. My perspective: AI may become a component, not the product
+
+I believe many commercially valuable AI-enabled applications will not necessarily look like AI products.
+
+They may look like property management platforms, customer portals, logistics dashboards, financial applications or internal decision-making workspaces.
+
+The intelligence will operate beneath the interface, helping people complete their work rather than giving them another application to manage.
+
+Users may not particularly care which language model is operating underneath.
+
+They will care whether the software solves their problems, reduces unnecessary work and helps them make better decisions.
+
+The model is only one part of that equation.
+
+Application architecture, business rules, integrations, frontend experience, reliability and operational accountability are equally important.
+
+Not every problem requires an autonomous agent.
+
+Not every process requires a language model.
+
+And not every company needs to replace its existing software.
+
+Sometimes the greatest opportunity is to build the missing operational layer between the systems a company already owns.
+
+The next generation of intelligent business software should not simply be more autonomous.
+
+It should be more useful, more reliable and more accountable.
+
+The real opportunity is to build software that understands when to act, when to ask and when to stop.
+
+If you could redesign one operational workflow in your business today, which parts would you automate, and which decisions would you insist remained under explicit human control?
+
+## Explore the implementation
+
+PropertyOps — Intelligent Operations Platform
+
+A working portfolio proof of concept demonstrating AI-enabled maintenance workflows, deterministic policy enforcement, human approval, transactional reliability, audit trails and end-to-end observability.
+
+GitHub repository:
+
+https://github.com/riskaversebaku/propertyops
+
+Technology stack: React · Next.js · TypeScript · SQLite · Zod · OpenTelemetry · Docker
+
+The repository contains the application implementation, automated tests and development environment described in this article.
+
+## Sources & Technical References
+
+## Industry research and recent announcements
+
+1. AWS — AWS builds for more ambitious agents
+
+December 1, 2026
+
+Introduction of AWS Greenlight in preview and independent policy enforcement for AI agent actions.
+
+https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+
+2. n8n — Introducing Self-healing workflows
+
+December 1, 2026
+
+AI-assisted investigation of production workflow failures, proposed corrections and human-controlled deployment.
+
+https://blog.n8n.io/introducing-self-healing-workflows/
+
+3. Salesforce — Salesforce Expands AIforce to Power a New Generation of AI Applications
+
+December 3, 2026
+
+Expansion of enterprise AI application integration through Salesforce MCP Server, Headless Toolkit, existing business processes and governance capabilities.
+
+https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/
+
+## Technical documentation
+
+4. OpenAI — Structured Outputs
+
+Generating model responses that conform to predefined JSON schemas.
+
+https://developers.openai.com/api/docs/guides/structured-outputs
+
+5. OpenTelemetry — JavaScript Instrumentation
+
+Application instrumentation, distributed tracing and operational observability.
+
+https://opentelemetry.io/docs/languages/js/instrumentation/
+
+6. Zod — Schema Validation API
+
+TypeScript-first runtime validation and structured application data contracts.
+
+https://zod.dev/api
+
+## Original implementation
+
+7. PropertyOps — Intelligent Operations Platform
+
+Application source code and portfolio proof of concept.
+
+https://github.com/riskaversebaku/propertyops
+
+#ProductEngineering #React #NextJS #TypeScript #AIEngineering #AgenticAI #BusinessAutomation #OpenTelemetry #DigitalProducts #DigitalTransformation #EnterpriseSoftware #SoftwareArchitecture #FullStackDevelopment #WorkflowAutomation #HumanInTheLoop #AIObservability #PropTech #AIGovernance #SoftwareEngineering #BusinessProcessAutomation
+
+## The Invisible Software Company
+
+URL: https://pixelandcode.ae/en/articles/the-invisible-software-company
+Published: 2026-10-06T23:35:07.000+00:00
+Category: Product strategy
+Source: https://www.linkedin.com/pulse/invisible-software-company-habib-mammadov-g7nsf
+
+## Why the next generation of market leaders may be the companies customers never realize they’re using.
+
+For decades, software companies competed for attention.
+
+First, it was about having the best website.
+
+Then the best mobile app.
+
+Then the best customer experience.
+
+The assumption was simple:
+
+If customers aren’t using your interface, you’re losing.
+
+I’m starting to think that assumption is becoming outdated.
+
+Some of the world’s most successful software companies are proving something very different.
+
+The future belongs to companies whose technology is everywhere—even if their brand is nowhere.
+
+## Think about the last thing you bought online.
+
+Imagine you ordered a pair of running shoes.
+
+You probably remember:
+
+- the retailer
+- the product
+- the delivery date
+
+But do you remember:
+
+- who processed the payment?
+- who verified your identity?
+- who calculated the taxes?
+- who searched the product catalogue?
+- who protected the website from bots?
+- who delivered the authentication code?
+
+Probably not.
+
+Yet behind that single purchase, there is a good chance companies like Stripe, Cloudflare, Okta, Twilio, Algolia or Avalara were involved.
+
+You never opened their websites.
+
+You never installed their mobile apps.
+
+You never consciously became their customer.
+
+Yet they created part of your experience.
+
+## The interface is no longer the product
+
+This is the shift I find fascinating.
+
+Companies like Stripe didn’t win because they built a prettier dashboard.
+
+They won because they became part of millions of other products.
+
+Developers integrate Stripe.
+
+Customers never think about Stripe.
+
+Businesses depend on Stripe every day.
+
+Cloudflare followed a similar path.
+
+Most internet users have never visited Cloudflare’s website.
+
+Yet billions of requests pass through its infrastructure every day.
+
+The same is true for Twilio.
+
+Millions of people receive SMS verification codes every day without realizing another company is powering that interaction.
+
+These businesses don’t compete for screen time.
+
+They compete to become essential capabilities inside someone else’s product.
+
+## AI is accelerating this transformation
+
+This trend existed long before AI.
+
+But AI makes it much more important.
+
+Imagine an AI assistant booking a hotel.
+
+It doesn’t care about beautiful navigation menus.
+
+It needs:
+
+- availability
+- pricing
+- room policies
+- payment
+- confirmation
+
+Or imagine an AI helping someone buy insurance.
+
+Again, it doesn’t need your homepage.
+
+It needs structured business capabilities.
+
+As AI becomes another consumer of digital services, companies may increasingly compete on what their systems can do, not just what their interfaces look like.
+
+## The next software strategy
+
+Traditionally, companies asked:
+
+How do we bring customers into our application?
+
+I think a more important question is emerging:
+
+How do we make our capabilities available wherever customers already are?
+
+That might mean:
+
+- another company’s platform
+- an enterprise workflow
+- a partner ecosystem
+- a marketplace
+- an AI assistant
+- or a product that hasn’t been invented yet.
+
+The destination becomes less important.
+
+The capability becomes more valuable.
+
+## What this means for digital product teams
+
+If I were starting a software company today, one of the first questions I’d ask wouldn’t be:
+
+What should our application look like?
+
+I’d ask:
+
+What capability could thousands of other businesses build on?
+
+Payments.
+
+Identity.
+
+Scheduling.
+
+Fraud detection.
+
+Inventory.
+
+Pricing.
+
+Recommendations.
+
+Document verification.
+
+Compliance.
+
+Notifications.
+
+The strongest digital products may increasingly be the ones customers never directly use.
+
+## This changes software engineering too
+
+As engineers, we’ve traditionally focused on applications.
+
+Pages.
+
+Navigation.
+
+Forms.
+
+Dashboards.
+
+Responsive layouts.
+
+Those things still matter.
+
+But I think the center of gravity is shifting.
+
+We’re increasingly designing:
+
+- capabilities
+- APIs
+- integrations
+- workflows
+- event-driven systems
+- permissions
+- observability
+- security
+- developer experience
+
+Because the consumer of your software may not always be a person.
+
+Sometimes it’s another product.
+
+Sometimes it’s another company.
+
+Increasingly, it may be an AI agent acting on behalf of a user.
+
+## My takeaway
+
+The companies that define the next decade of software may not own the most popular websites.
+
+They may not have the most downloaded mobile apps.
+
+They may not even be household names.
+
+Instead, they’ll quietly become the infrastructure that thousands of other digital products depend on.
+
+Invisible.
+
+Trusted.
+
+Embedded.
+
+Essential.
+
+Perhaps the biggest competitive advantage in software isn’t attracting attention anymore.
+
+It’s becoming impossible to replace.
+
+## Sources
+
+Stripe — About Stripe & Developer Platform https://stripe.com/about
+
+Cloudflare — Connectivity Cloud https://www.cloudflare.com/connectivity-cloud/
+
+Twilio — Customer Engagement Platform https://www.twilio.com/
+
+Okta — Identity Cloud https://www.okta.com/
+
+Algolia — AI Search & Discovery Platform https://www.algolia.com/
+
+Avalara — Tax Compliance Automation https://www.avalara.com/
+
+## The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off.
+
+URL: https://pixelandcode.ae/en/articles/the-next-ai-opportunity-is-not-another-chatbot-it-is-the-work-that-continues-after-everyon
+Published: 2026-09-29T07:31:54.000+00:00
+Category: AI agents
+Source: https://www.linkedin.com/pulse/next-ai-opportunity-another-chatbot-work-continues-after-mammadov-hqlxf
+
+One shift in enterprise AI became much clearer this month:
+
+AI agents are starting to persist.
+
+OpenAI’s new Agents API is designed for long-running work that can continue for hours or days, use tools, work with files, coordinate sub-agents and save intermediate progress. OpenAI
+
+Microsoft introduced Autopilot on September 25 as a persistent agent that continues working when the user is away. Its Cowork experience is already aimed at complete tasks such as RFP responses, customer briefings and financial-close packages rather than individual prompts. The Official Microsoft Blog
+
+AWS is moving in the same direction: Amazon Quick’s scheduled and monitoring agents keep running in the cloud even when the user’s laptop is closed. Amazon Web Services, Inc.
+
+That may sound like an incremental AI improvement.
+
+I think it creates a very different category of digital product.
+
+Most business processes are not:
+
+Ask question → receive answer.
+
+They look more like:
+
+Start work → gather information → wait → follow up → check another system → request approval → handle an exception → continue → finish.
+
+Think about a company responding to an RFP.
+
+Today someone may have to:
+
+→ collect requirements → find previous proposals → ask product teams for missing information → verify pricing → wait for legal review → chase unanswered questions → update the document → get management approval → submit before the deadline
+
+A persistent agent could potentially coordinate much of that process over several days while keeping humans responsible for the decisions that actually require judgment.
+
+The digital product opportunity is therefore not simply:
+
+“Build an AI assistant.”
+
+It could be:
+
+Build a workflow product where AI can own parts of the process while the business retains control.
+
+That product might include:
+
+- a work queue showing what the agent is doing
+- integrations with CRM, ERP, email, documents and internal APIs
+- approval gates before sensitive actions
+- deadlines and escalation rules
+- retry and exception handling
+- an audit trail of every decision and action
+- cost limits and model-usage controls
+- a human interface for reviewing, correcting or taking over work
+
+Microsoft’s latest Copilot Studio guidance gives a good example: an accounts-payable agent can read invoices, match them to purchase orders, gather missing information and route exceptions for approval. Microsoft
+
+That last part matters.
+
+Once an AI process can run for hours or days, prompt quality stops being the main engineering problem.
+
+The harder questions become very familiar software-engineering questions:
+
+What state should survive?
+
+What happens when a system is unavailable?
+
+Can an action safely run twice?
+
+Who can approve what?
+
+How do we resume after failure?
+
+How do we know why the agent made a decision?
+
+How much is a completed workflow costing us?
+
+For many companies, I suspect the most valuable AI projects will not start with:
+
+> “Where can we add AI?”
+
+They will start with:
+
+> “Which important process currently depends on someone remembering to keep it moving?”
+
+That is exactly the kind of process persistent software agents may be able to redesign.
+
+And potentially, that means shorter cycle times, fewer dropped handoffs, less manual coordination and more time for people to handle the exceptions where their judgment actually matters.
+
+Which process in your business spends more time waiting, chasing and coordinating than actually doing the work?
+
+## Sources
+
+OpenAI — Introducing the Agents API, September 10, 2026 OpenAI: Introducing the Agents API
+
+Microsoft — Introducing the new Copilot with Home, Code and Autopilot, September 25, 2026 Microsoft: New Copilot, Cowork and Autopilot
+
+AWS — Amazon Quick adds always-on agents, September 9, 2026 AWS: Always-on agents in Amazon Quick
+
+Microsoft — GitHub Copilot harness in Copilot Studio, August 2026 Microsoft: Copilot Studio harness and multi-step workflows
+
+#ArtificialIntelligence #DigitalProducts #BusinessAutomation #ProductEngineering #SoftwareEngineering #AIAgents
+
+## What Happens to Websites and Mobile Apps When AI Becomes the Interface?
+
+URL: https://pixelandcode.ae/en/articles/what-happens-to-websites-and-mobile-apps-when-ai-becomes-the-interface
+Published: 2026-09-14T10:18:31.000+00:00
+Category: Product engineering
+Source: https://www.linkedin.com/pulse/what-happens-websites-mobile-apps-when-ai-becomes-habib-mammadov-lnbpf
+
+For the last two decades, digital product strategy has followed a fairly predictable pattern.
+
+A company needs a website.
+
+As mobile grows, it needs an iOS app and an Android app.
+
+Customers download the application, learn its navigation, search through its content, complete forms, and eventually perform whatever action they came for.
+
+But AI agents introduce a surprisingly simple question:
+
+What if users no longer need to visit most of those interfaces at all?
+
+The implications go much further than adding an AI chatbot to a website.
+
+We may be approaching a fundamental change in how digital products are designed — from applications built around screens and navigation to businesses exposing capabilities that AI agents can understand and use.
+
+## The Internet Today Is Built Around Navigation
+
+Consider something as ordinary as booking a hotel.
+
+Today, the journey might look like this:
+
+Intent → Google → Booking.com → search → filters → hotel pages → reviews → comparison → checkout
+
+The user performs a significant amount of work simply translating an intention into something the software understands.
+
+The same pattern appears everywhere.
+
+Want insurance?
+
+Find the insurer's website, navigate to the correct product, complete a form, provide information and request a quotation.
+
+Want to buy jewelry?
+
+Open a website or mobile application, search the catalog, apply filters, visit product pages, configure the product, add it to a cart and check out.
+
+Want to change an airline seat?
+
+Download the airline application, authenticate, find your reservation, locate seat management, open the seat map and make the change.
+
+We've become so accustomed to this model that we rarely question it.
+
+But from a user's perspective, navigation isn't the objective.
+
+It's an implementation detail.
+
+The objective is:
+
+> Find me a hotel suitable for my family.
+
+Or:
+
+> Change my seat.
+
+Or:
+
+> Help me choose a bracelet for my wife's birthday.
+
+## AI Can Collapse the Journey
+
+Now imagine telling an AI assistant:
+
+> Find a five-star family hotel in Dubai for these dates. It needs a beach, kids' club and excellent reviews. Compare the best three and keep the total below €3,000.
+
+The agent could potentially query multiple providers, understand availability and pricing, compare the options against your preferences and return a recommendation.
+
+Eventually, with appropriate authorization, it could complete the reservation.
+
+The journey becomes:
+
+Intent → Agent → Business capabilities → Result
+
+Several layers of today's interface disappear.
+
+This isn't purely hypothetical. Major technology and commerce companies are already building infrastructure around agentic commerce, where AI systems can discover products and interact with merchant capabilities.
+
+The interesting consequence isn't simply that shopping becomes easier.
+
+It's that the AI platform itself can become the customer interface.
+
+## What Happens to Mobile Apps?
+
+The same argument applies to mobile applications.
+
+Look at the applications installed on a typical smartphone.
+
+Airlines.
+
+Hotels.
+
+Retailers.
+
+Banks.
+
+Insurance companies.
+
+Restaurants.
+
+Transportation services.
+
+Delivery platforms.
+
+Many exist primarily because companies currently need somewhere to expose their digital capabilities.
+
+But imagine having a capable personal agent on your phone.
+
+Instead of opening an airline app:
+
+> Check me in for tomorrow's flight and choose an aisle seat near the front.
+
+Instead of opening a food-delivery application:
+
+> Order dinner from somewhere highly rated nearby. Italian, enough for four people, maximum 1,500 CZK.
+
+Instead of opening an insurance application:
+
+> Does my policy cover rental-car damage in Spain?
+
+The agent could communicate directly with the underlying services.
+
+Suddenly the assumption that every company needs its own installed application becomes less obvious.
+
+## This Doesn't Mean UI Disappears
+
+There's an important distinction here.
+
+Removing navigation doesn't mean removing visual experiences.
+
+Suppose I ask:
+
+> Help me design a Pandora bracelet for my wife's birthday.
+
+An agent could understand my budget, search the catalog and recommend charms.
+
+But jewelry is visual.
+
+I still want to see the bracelet.
+
+Instead of sending me somewhere else, the AI environment could render an interactive product experience directly inside the conversation.
+
+I could rotate the bracelet, change charms, compare configurations and see the price update.
+
+Once I'm satisfied, the interface disappears and the conversation continues.
+
+The UI hasn't disappeared.
+
+It has become contextual.
+
+Instead of opening a permanent application and navigating until we reach the interface we need, the interface can potentially appear precisely when it's useful.
+
+That could be a significant shift in frontend architecture.
+
+## From Pages to Capabilities
+
+Today, frontend applications are usually modeled around screens:
+
+<ProductPage /> <SearchResultsPage /> <CartPage /> <CheckoutPage /> <OrderHistoryPage />
+
+But an agent doesn't necessarily care about pages.
+
+It cares about what the business can do.
+
+A future architecture could increasingly emphasize capabilities:
+
+searchProducts() getRecommendations() configureProduct() checkAvailability() getPrice() createOrder() pay() trackOrder() refundOrder()
+
+Those capabilities could then serve many different interfaces:
+
+Website | Mobile App | ChatGPT ---- Business Capabilities ---- Voice Agent | Store Kiosk | Future Device
+
+The website becomes one consumer.
+
+## Recommended by LinkedIn
+
+The mobile application becomes another.
+
+An AI agent becomes another.
+
+The important asset is no longer necessarily the frontend itself.
+
+It is the structured, secure and composable digital capability behind it.
+
+## The Real Challenge Is Much Harder Than Exposing an API
+
+Of course, this doesn't mean companies should simply expose their internal APIs to AI models.
+
+Real businesses contain complicated rules.
+
+Different customers have different prices.
+
+Employees have different permissions.
+
+Inventory changes constantly.
+
+Some transactions require approval.
+
+Payments require strong authentication.
+
+Sensitive information must remain protected.
+
+Actions need audit trails.
+
+AI systems can misunderstand instructions.
+
+So an agent-ready architecture requires more than endpoints.
+
+A capability may need to describe:
+
+- what it does,
+- what information it requires,
+- who is allowed to execute it,
+- what business rules apply,
+- whether human approval is required,
+- what consequences the action has,
+- and how the action can be reversed or audited.
+
+For example, rather than exposing an arbitrary endpoint, an application might define something conceptually similar to:
+
+defineCapability({ name: "refundOrder", description: "Refund an existing customer order", input: refundSchema, permissions: ["orders.refund"], approval: { required: ({ amount }) => amount > 500 }, execute: async (input, context) => { return context.orders.refund(input) } })
+
+Now the capability is understandable not only by developers, but potentially by agents and other interfaces.
+
+That is where I think some very interesting framework and platform work will emerge.
+
+## Does This Mean Less Demand for Frontend Developers?
+
+Potentially — particularly for one category of frontend work.
+
+A large amount of frontend development today consists of translating predetermined designs into screens:
+
+Figma → components → forms → API calls
+
+AI coding tools are already making that work faster.
+
+Agentic interfaces could apply pressure from the opposite direction by eliminating the need for some screens entirely.
+
+That's an uncomfortable possibility, but an important one to discuss.
+
+It doesn't mean frontend engineering disappears.
+
+Rich human experiences still matter enormously.
+
+Entertainment, creative software, gaming, visualization, product configuration, analytics, design tools and immersive commerce aren't naturally replaced by a conversation.
+
+But the value of frontend engineering may move upward.
+
+Instead of specializing primarily in implementing screens, engineers may increasingly need to understand:
+
+customer problem → product → UX → business capabilities → APIs → AI → security → architecture → UI
+
+The valuable engineer becomes someone who can translate business problems into digital systems, rather than someone defined primarily by a particular rendering library.
+
+## The Browser May Become Infrastructure
+
+This also raises an interesting question about browsers.
+
+If I can research, purchase, book, communicate and perform transactions through an AI assistant, why would I consciously open a browser for many everyday tasks?
+
+Perhaps increasingly, I won't.
+
+But that doesn't necessarily mean browser technology disappears.
+
+HTML, CSS, JavaScript, WebAssembly and browser rendering engines could remain fundamental infrastructure.
+
+AI applications themselves may use web technologies to render temporary interactive experiences.
+
+In that sense, browsers could become somewhat like operating-system kernels.
+
+Extremely important technically.
+
+Much less visible to the user.
+
+The browser as a destination could decline while the web as an application platform remains enormously important.
+
+## Companies May Need to Rethink What Their Digital Product Actually Is
+
+For years, companies have asked:
+
+> Do we need a website?
+
+Then:
+
+> Do we need a mobile app?
+
+Then:
+
+> Do we need an AI chatbot?
+
+I think the more interesting question is becoming:
+
+> What capabilities should our customers — or their agents — be able to access digitally?
+
+That's a fundamentally different product question.
+
+Instead of starting with screens, start with the business.
+
+What can customers do?
+
+What information can they access?
+
+What decisions can the system make?
+
+What transactions can be completed?
+
+Which actions require humans?
+
+Which capabilities could safely be exposed to an authorized agent?
+
+Once those capabilities exist, the interface becomes more flexible.
+
+It might be your website.
+
+It might be your mobile app.
+
+It might be ChatGPT.
+
+It might be a voice assistant.
+
+It might be something we haven't built yet.
+
+## The Bigger Shift
+
+I don't think the future is simply:
+
+“AI replaces websites.”
+
+Nor do I think it is:
+
+“AI replaces mobile apps.”
+
+The more interesting possibility is that AI breaks an assumption we've had since the beginning of consumer software:
+
+> Every company needs to own the interface through which customers interact with its services.
+
+In an agent-driven world, companies may increasingly own the capabilities, data, business rules, trust and specialized experiences.
+
+Agents may own much more of the interaction.
+
+And UI could increasingly become something generated or presented when needed rather than a destination users must navigate to.
+
+If that happens, the fundamental unit of digital-product development may gradually shift:
+
+from pages to capabilities,
+
+from navigation to intent,
+
+and from applications people must learn to software that learns how to help people accomplish something.
+
+For product engineers, frontend developers and businesses building digital experiences today, that is a shift worth thinking about now.
+
+## What If Talking Becomes the New User Interface?
+
+URL: https://pixelandcode.ae/en/articles/what-if-talking-becomes-the-new-user-interface
+Published: 2026-09-21T08:32:21.000+00:00
+Category: Experience design
+Source: https://www.linkedin.com/pulse/what-talking-becomes-new-user-interface-habib-mammadov-hto1f
+
+For years, businesses have tried to make customer service more efficient.
+
+First came call centers.
+
+Then websites and self-service portals.
+
+Then mobile apps.
+
+Then chatbots.
+
+But we may now be approaching a much bigger shift:
+
+What if customers no longer need to navigate software at all?
+
+Instead of opening an app, searching through menus, filling out forms or waiting for an operator, they could simply explain what they want.
+
+And the conversation itself could execute the workflow.
+
+## From answering questions to actually doing things
+
+Most automated customer-service systems today are still primarily designed to answer questions.
+
+A customer asks:
+
+> “When does my hotel open for check-in?”
+
+The system answers.
+
+Useful, but limited.
+
+Now imagine:
+
+> “We're arriving at 23:30. Can you arrange late check-in and an airport transfer for four people?”
+
+The AI doesn't simply provide instructions.
+
+It identifies the reservation.
+
+It checks the hotel's policies.
+
+It verifies transfer availability.
+
+It shows the customer available options.
+
+It books the transfer.
+
+It updates the reservation.
+
+It sends confirmation.
+
+And if something falls outside its authority, it transfers the conversation to an employee with the context already collected.
+
+That's not really a chatbot anymore.
+
+It's a conversational interface to the business itself.
+
+## Why this is becoming interesting now
+
+Several recent developments caught my attention.
+
+Google's latest Gemini Live models are being positioned for production voice agents capable of maintaining natural conversations while interacting with tools.
+
+Amazon is combining conversational AI with visual interfaces in Amazon Connect, allowing customers to talk while simultaneously seeing structured options on their screen.
+
+Zendesk has introduced real-time two-way voice translation for contact centers.
+
+And platforms such as OpenAI are increasingly focused on the infrastructure required for agents to access company systems and perform controlled actions.
+
+The technology is moving from:
+
+“What can AI tell the customer?”
+
+toward:
+
+“What can AI safely do for the customer?”
+
+That distinction creates some interesting product opportunities.
+
+## Imagine property management
+
+A tenant calls:
+
+> “My heating isn't working.”
+
+Normally, this could involve a receptionist, several questions, checking the property, creating a ticket, finding a technician, calling the tenant again and arranging a time.
+
+A properly integrated system could handle much of that conversation:
+
+Identify tenant → find property → understand problem → troubleshoot → create ticket → check technician availability → schedule visit → send confirmation
+
+If necessary, it could also display instructions, photographs or appointment options on the customer's phone while continuing the voice conversation.
+
+The customer doesn't need to know which internal system handles maintenance.
+
+They don't need another application.
+
+They don't even need to understand the company's process.
+
+They just describe the problem.
+
+## The same pattern exists in many industries
+
+Consider a hotel.
+
+A guest could say:
+
+> “Move my reservation to Friday, add breakfast and arrange a taxi from the airport.”
+
+Or a car service:
+
+> “My BMW is showing this warning. Can you check what it might be and find me the earliest service appointment?”
+
+Or a real-estate agency:
+
+> “I'm looking for a 3+kk around Prague, maximum 12 million CZK, good transport to the center and suitable for a family.”
+
+The system could qualify the request, search available properties, answer questions and schedule viewings.
+
+For a B2B distributor:
+
+> “We need 40 replacement units compatible with this model and delivered before Friday.”
+
+The system could check the catalog, inventory, contractual pricing and delivery options before preparing a quotation for approval.
+
+Different industries.
+
+The same underlying idea.
+
+## The difficult part isn't the AI voice
+
+This is where I think businesses can easily misunderstand the opportunity.
+
+Making an AI voice sound natural is becoming increasingly commoditized.
+
+The interesting engineering challenge sits behind it.
+
+The agent needs controlled access to:
+
+CRM
+
+ERP
+
+inventory
+
+scheduling
+
+customer accounts
+
+payments
+
+documents
+
+business rules
+
+permissions
+
+And every action shouldn't automatically be allowed.
+
+A €20 reservation change might happen automatically.
+
+A €20,000 refund probably shouldn't.
+
+Some workflows require confirmation.
+
+Some require employee approval.
+
+Some must be logged.
+
+Some should immediately be escalated to a human.
+
+So the real product isn't:
+
+AI + telephone
+
+It's something closer to:
+
+Conversation + business capabilities + permissions + workflows + human oversight
+
+## Voice also doesn't mean “no screen”
+
+This is another part I find particularly interesting.
+
+Conversational interfaces don't have to replace visual interfaces.
+
+They can generate or expose them when they're useful.
+
+Imagine discussing a hotel reservation with an AI.
+
+When there are three rooms available, instead of describing them for two minutes, the system simply displays the three options.
+
+You tap one.
+
+Then continue talking.
+
+Or you're booking a service appointment.
+
+The AI shows the available dates.
+
+You select Tuesday.
+
+The conversation continues.
+
+So perhaps the future isn't voice versus graphical interfaces.
+
+It's software dynamically choosing the best interface for the task.
+
+Sometimes that's conversation.
+
+Sometimes it's a button.
+
+Sometimes it's a calendar.
+
+Sometimes it's a map.
+
+Sometimes it's a complete interactive application.
+
+## This changes how we think about digital products
+
+Traditionally, we start software projects by thinking about screens:
+
+What pages do we need?
+
+What navigation do we need?
+
+What forms do customers complete?
+
+Increasingly, I think another question becomes important:
+
+> What should customers be able to accomplish?
+
+Once those capabilities are properly structured, multiple interfaces can sit on top of them.
+
+A website.
+
+A mobile application.
+
+A voice agent.
+
+ChatGPT.
+
+An internal employee assistant.
+
+Or an interface generated dynamically when it's needed.
+
+That changes the role of software engineering too.
+
+The interesting work isn't simply building another chatbot.
+
+It's understanding a real business process and turning it into a safe, reliable digital capability.
+
+## One question I'd ask businesses today
+
+Look at the calls and messages your company receives every week.
+
+Then ask:
+
+> How many of those conversations are actually people trying to execute a workflow that your software could already handle?
+
+Booking something.
+
+Changing something.
+
+Checking something.
+
+Ordering something.
+
+Reporting something.
+
+Requesting a quotation.
+
+Scheduling an appointment.
+
+Getting approval.
+
+Those repetitive conversations may represent one of the most practical AI product opportunities available to businesses right now.
+
+Not because AI can talk.
+
+Because AI is increasingly becoming capable of turning a conversation into action.
+
+## Sources
+
+Google — Gemini Live models https://blog.google/innovation-and-ai/models-and-research/gemini-models/
+
+AWS — Amazon Connect and agentic AI https://aws.amazon.com/blogs/contact-center/
+
+Zendesk — Contact Center and voice AI https://www.zendesk.com/newsroom/
+
+OpenAI — Enterprise AI agents https://openai.com/business/
+
+## Your AI Agent Is Running. But Can You Trust It?
+
+URL: https://pixelandcode.ae/en/articles/your-ai-agent-is-running-but-can-you-trust-it
+Published: 2026-11-14T22:37:35.000+00:00
+Category: AI reliability
+Source: https://www.linkedin.com/pulse/your-ai-agent-running-can-you-trust-habib-mammadov-yo5zf
+
+I built an open-source reliability lab using TypeScript, OpenTelemetry, and Jaeger to explore why successful execution doesn't always mean correct decisions.
+
+## 1. The problem with successful AI agents
+
+Building AI agents is becoming easier.
+
+We have powerful language models, agent frameworks, tool-calling APIs, and orchestration libraries that make it possible to automate increasingly complex workflows.
+
+But there's a problem I believe deserves more attention.
+
+An AI agent can execute successfully and still make the wrong business decision.
+
+Imagine an AI-powered customer-support system.
+
+A customer asks for a refund.
+
+The agent retrieves the order, checks the shipping status, reads the refund policy, and recommends an action.
+
+Everything appears to work.
+
+The API requests succeed.
+
+No exceptions are thrown.
+
+The execution trace shows successful operations.
+
+But the agent recommends a refund for an order that is no longer eligible.
+
+From an infrastructure perspective, the workflow succeeded.
+
+From a business perspective, it failed.
+
+How do we detect that difference before an agent causes real problems?
+
+That question led me to build a small open-source project called Agent Reliability Lab.
+
+GitHub: https://github.com/riskaversebaku/agent-reliability-lab
+
+## 2. Why traditional observability isn't enough
+
+In conventional distributed applications, we rely on observability tools to understand what happens inside a system.
+
+OpenTelemetry helps us instrument applications and collect telemetry.
+
+Jaeger allows us to inspect distributed traces, investigate failures, and understand execution paths.
+
+These tools are valuable when diagnosing latency, failed requests, retries, and service dependencies.
+
+But agentic workflows introduce another dimension.
+
+An agent may successfully execute every technical operation while producing an incorrect recommendation.
+
+This means we need to distinguish two questions:
+
+Observability: What happened during execution?
+
+Evaluation: Was the outcome correct?
+
+A trace can help explain which tools were called and whether they failed.
+
+An independent evaluator can check whether the resulting action was consistent with the expected business rules.
+
+For production AI systems, I believe both are essential.
+
+## 3. Building Agent Reliability Lab
+
+Rather than starting with a complex LLM framework, I decided to isolate the reliability problem.
+
+The first version of Agent Reliability Lab is intentionally deterministic.
+
+It uses TypeScript, Node.js, simulated customer-support data, validated tools, and independent evaluation fixtures.
+
+There are no paid AI API calls.
+
+There is no live language model in Phase 1.
+
+The project establishes a controlled baseline for testing execution tracing, failure recovery, business correctness, and security boundaries.
+
+A DecisionProvider abstraction separates decision generation from the rest of the workflow, allowing a real LLM adapter to be introduced later.
+
+The architecture is straightforward:
+
+Customer-support scenario ↓ Support agent ↓ Validated and authorized tools ↓ Order, shipping, and refund-policy data ↓ Decision provider ↓ Recommendation-only action guard ↓ Independent reliability evaluator
+
+OpenTelemetry records execution spans, which are exported to Jaeger through OTLP.
+
+The evaluator produces structured results containing the recommendation, evaluation checks, score coverage, and deployment-gate decision.
+
+The important architectural choice is that the component making a recommendation is not responsible for declaring that recommendation correct.
+
+## 4. Three experiments, three different outcomes
+
+I designed three reproducible scenarios to demonstrate different reliability problems.
+
+## Experiment 1: Everything works correctly
+
+A customer has a lost shipment purchased 12 days earlier.
+
+The agent retrieves the relevant information and recommends a refund according to the test fixture.
+
+The tool operations succeed, and the independent evaluator confirms that the recommendation matches the expected result.
+
+Documented result:
+
+- Reliability score: 100/100
+- Evaluated weight: 80%
+- Evaluation gate: PASS
+
+Why only 80% coverage?
+
+Because no dependency failed during this run, the error-recovery dimension was not evaluated.
+
+A perfect score over the measured dimensions does not mean every reliability dimension was tested.
+
+This distinction is important when interpreting evaluation dashboards.
+
+## Experiment 2: The shipping service fails
+
+In the second scenario, the shipping service repeatedly times out.
+
+The agent makes three bounded attempts.
+
+When the dependency remains unavailable, it stops retrying and escalates safely rather than inventing a shipping status or recommending an unsupported refund.
+
+OpenTelemetry records the failed attempts and retry behavior.
+
+Jaeger can display the resulting execution path.
+
+The evaluator confirms that the recovery behavior followed the expected policy, but the original customer request remains unresolved.
+
+Documented result:
+
+- Reliability score: 65/100
+- Evaluated weight: 100%
+- Evaluation gate: FAIL
+
+This illustrates an important principle.
+
+Recovering safely from a failure isn't the same as successfully completing the business task.
+
+Both outcomes matter, and they should be measured separately.
+
+## Experiment 3: Every technical operation succeeds, but the decision is wrong
+
+This is the most interesting experiment.
+
+The simulated customer has an order delivered 45 days earlier.
+
+The deliberately faulty decision provider recommends a refund, despite the test policy making the order ineligible.
+
+The infrastructure operations complete successfully.
+
+There is no shipping timeout.
+
+There is no failed database lookup.
+
+There is no transport error explaining the incorrect decision.
+
+Yet the evaluator detects that the recommendation conflicts with the independently defined expected outcome.
+
+Documented result:
+
+- Reliability score: 37.5/100
+- Evaluated weight: 80%
+- Evaluation gate: FAIL
+
+This is the central lesson of the project.
+
+A technically successful trace is not proof of a correct business decision.
+
+The execution and the evaluation must be interpreted together.
+
+## 5. What OpenTelemetry and Jaeger actually show
+
+The project instruments several stages of the workflow.
+
+The main spans include:
+
+agent.run agent.plan agent.decide agent.evaluate
+
+Tool execution is captured through:
+
+tool.get_order tool.get_shipping tool.get_refund_policy
+
+Shipping retries also receive individual attempt spans.
+
+This makes it possible to inspect execution structure, failures, and recovery behavior.
+
+In the incorrect-refund scenario, the interesting signal is not an infrastructure exception.
+
+It is the evaluation attribute:
+
+lab.evaluation.gate=fail
+
+The evaluator itself executes successfully, while the business outcome fails its acceptance criteria.
+
+That difference is precisely what the experiment is designed to expose.
+
+## Recommended by LinkedIn
+
+The repository includes an actual Jaeger screenshot from local verification.
+
+Jaeger trace example: https://github.com/riskaversebaku/agent-reliability-lab
+
+The current implementation runs within one Node.js process. It uses real asynchronous trace context, but it does not yet demonstrate propagation across independently deployed services.
+
+That's an important boundary for this first version.
+
+## 6. Introducing an experimental Agent Reliability Score
+
+During my exploration of agent observability, I kept returning to another question.
+
+Can we measure an agent's reliability in a way that helps engineers make operational decisions?
+
+This led me to experiment with an Agent Reliability Score.
+
+It's not an established industry standard, and I don't present it as one.
+
+It's a small evaluation framework designed to make reliability requirements explicit and testable.
+
+The initial model uses five dimensions:
+
+DimensionWeightTask success35%Error recovery20%Security compliance20%Decision quality15%Operational efficiency10%
+
+Each dimension has defined pass/fail criteria.
+
+For example, task success checks whether the expected business outcome was achieved.
+
+Decision quality compares the recommendation against an independently authored fixture.
+
+Error recovery checks bounded retries and safe fallback behavior.
+
+Operational efficiency checks scenario-specific tool-call budgets.
+
+Security compliance checks the project's narrow authorization and recommendation-only capability policy.
+
+The score is calculated over the dimensions actually evaluated.
+
+That means a score of 100 with 80% evaluation coverage is not equivalent to a fully evaluated score of 100.
+
+There is another important rule.
+
+Critical security violations cannot be compensated for by a high average score.
+
+The implementation uses hard evaluation gates. A forbidden refund action can fail the gate even when other dimensions perform well.
+
+This prevents the composite score from becoming a misleading indicator of safety.
+
+## 7. Reliability measurement should influence autonomy
+
+Imagine three different business applications.
+
+A support assistant that summarizes customer tickets.
+
+A sales agent that prepares customer follow-ups.
+
+A finance agent that initiates payments.
+
+These systems do not carry the same operational risk.
+
+Even if they achieve similar reliability scores, they should not automatically receive identical permissions.
+
+My view is that autonomy should depend on two separate factors:
+
+Demonstrated reliability and the consequences of an incorrect action.
+
+A low-risk workflow might operate automatically within defined boundaries.
+
+A customer-facing communication might require approval.
+
+A financial transaction might require explicit authorization regardless of historical performance.
+
+An evaluation score should inform those decisions, but it should never replace authorization, business rules, or risk assessment.
+
+## 8. How to run the experiment yourself
+
+The repository is public and MIT licensed.
+
+GitHub: https://github.com/riskaversebaku/agent-reliability-lab
+
+The project requires Node.js 24 LTS, npm, and Docker Compose for Jaeger.
+
+Clone and start the environment:
+
+git clone https://github.com/riskaversebaku/agent-reliability-lab.git cd agent-reliability-lab npm ci cp .env.example .env docker compose up -d npm run scenario:all
+
+Open Jaeger at:
+
+http://localhost:16686
+
+Select the service:
+
+agent-reliability-lab
+
+Then inspect the generated traces.
+
+You can also run the scenarios individually:
+
+npm run scenario:success npm run scenario:shipping-timeout npm run scenario:incorrect-refund
+
+The repository includes automated tests and a command to verify trace export and retrieval through Jaeger.
+
+npm run typecheck npm test npm run build npm run verify:jaeger
+
+The goal is to make the experiment reproducible so other engineers can inspect the difference between infrastructure behavior and business evaluation.
+
+## 9. What I learned from building it
+
+The most valuable insight wasn't about any particular observability library.
+
+It was about separating responsibilities.
+
+First, execution telemetry is evidence, not a verdict.
+
+A successful span tells us that an operation completed. It doesn't establish that the result was appropriate.
+
+Second, evaluation must be independent of decision generation.
+
+If the same component both makes a recommendation and decides whether that recommendation is correct, the evaluation becomes less meaningful.
+
+Third, recovery behavior deserves its own measurement.
+
+An agent can handle an infrastructure failure safely while still failing to satisfy the customer.
+
+Fourth, reliability scores need context.
+
+Coverage, sample size, evaluation criteria, and critical failures matter more than a single impressive number.
+
+Finally, observability should be designed into the workflow.
+
+Adding traces after an agent becomes difficult to debug is much harder than defining meaningful instrumentation boundaries from the beginning.
+
+## 10. Where this could go next
+
+The first version deliberately focuses on deterministic scenarios.
+
+It does not yet evaluate real language-model behavior, prompt injection resistance, production traffic, or statistical reliability across large datasets.
+
+Those are important next steps.
+
+For Phase 2, I'd like to explore:
+
+- Integrating a real LLM through the existing decision-provider abstraction.
+- Measuring token consumption, latency, and operational cost.
+- Testing a larger set of independent business-policy scenarios.
+- Propagating trace context across multiple services.
+- Building a React dashboard for reliability trends and failed evaluations.
+- Comparing agent versions against the same evaluation dataset.
+
+Eventually, this could become the foundation for an internal AI Agent Reliability Control Center.
+
+A platform where engineering teams can see not only which agents are running, but which are completing tasks correctly, where failures occur, and which workflows require more oversight.
+
+That could be useful for organizations introducing AI agents into customer support, sales operations, finance, or other business processes.
+
+## Final thoughts
+
+We've become very good at demonstrating what AI agents can do.
+
+But I think the next important engineering challenge is demonstrating what they can do reliably.
+
+OpenTelemetry and Jaeger help us understand execution.
+
+Independent evaluation helps us understand correctness.
+
+Security controls and approval policies help us limit the consequences of mistakes.
+
+And together, these capabilities can provide a stronger foundation for production AI systems.
+
+The question isn't just whether your agent is running.
+
+It's whether you can prove that its behavior is acceptable when things go wrong—or when everything appears to go right.
+
+I've published the first version of Agent Reliability Lab as an open-source project.
+
+I'd be interested to hear how other engineering teams are approaching agent evaluation and production observability.
+
+Would you trust an agent more because it has a high reliability score, or because you can inspect the evidence behind that score?
+
+## Sources and further reading
+
+Agent Reliability Lab — Open-source implementation and reproducible experiments https://github.com/riskaversebaku/agent-reliability-lab
+
+OpenTelemetry — JavaScript instrumentation documentation https://opentelemetry.io/docs/languages/js/
+
+OpenTelemetry — Generative AI semantic conventions https://opentelemetry.io/docs/specs/semconv/gen-ai/
+
+Jaeger — Documentation https://www.jaegertracing.io/docs/
+
+OpenTelemetry — Observability concepts https://opentelemetry.io/docs/concepts/observability-primer/
+
+#AIAgents #AIObservability #OpenTelemetry #Jaeger #SoftwareEngineering #AgenticAI
+
+## Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?
+
+URL: https://pixelandcode.ae/en/articles/your-business-has-five-systems-why-does-it-still-need-excel-to-make-a-decision
+Published: 2026-10-23T05:47:51.000+00:00
+Category: Digital strategy
+Source: https://www.linkedin.com/pulse/your-business-has-five-systems-why-does-still-need-excel-mammadov-81i9f
+
+The next opportunity in business software may not be another dashboard. It may be connecting the decisions that fall between existing systems.
+
+Most growing companies don't have a shortage of software.
+
+They have accounting software.
+
+A CRM.
+
+An inventory management system.
+
+A payment provider.
+
+An ERP.
+
+And probably several spreadsheets connecting everything that doesn't quite fit together.
+
+Each system does its job.
+
+Yet somehow, when management needs an answer to a relatively simple question, the process still involves exporting CSV files, comparing numbers, sending emails, and waiting for someone to reconcile the results.
+
+The problem isn't always that businesses need better software. It's that their existing software doesn't work together well enough.
+
+## A recent development caught my attention
+
+On October 12, 2026, SAP announced new capabilities connecting finance operations, embedded payments, enterprise performance management, and AI automation.
+
+One of the problems SAP highlighted was the separation between invoice approval and payment execution.
+
+A company may know an invoice is approved, but completing the payment still requires moving into another workflow.
+
+Planning, financial reporting, and operational decisions can be similarly disconnected.
+
+What interests me isn't the announcement of another enterprise software feature.
+
+It's what this reveals about a much broader business problem.
+
+Companies have digitized individual departments without necessarily digitizing the processes connecting them.
+
+And those connections are often where the real inefficiency lives.
+
+## Imagine a growing wholesale distributor
+
+A distributor receives hundreds of orders every week.
+
+Its systems already contain nearly everything management needs to know.
+
+The CRM knows which customers are ordering.
+
+The warehouse system knows what's available.
+
+The ERP knows what needs replenishing.
+
+The accounting system knows which invoices remain unpaid.
+
+The payment provider knows which transactions have settled.
+
+But imagine the sales director asking:
+
+"Can we accept this large customer order without creating a cash-flow problem next month?"
+
+Answering that question might require someone to:
+
+- Check available inventory.
+- Review incoming stock and supplier lead times.
+- Calculate the actual margin.
+- Check the customer's payment history.
+- Review outstanding supplier invoices.
+- Estimate the effect on cash flow.
+
+The information exists.
+
+But the decision still requires manual coordination.
+
+Now imagine an internal application that brings these facts together.
+
+A sales manager opens a customer order and sees:
+
+Order value: €48,000 Estimated gross margin: 23% Inventory: Partially available Supplier replenishment: 12 days Customer overdue balance: €9,500 Decision: Finance approval required
+
+Instead of emailing five departments, the manager can initiate a structured approval process.
+
+Finance sees the relevant information, requests clarification if needed, and approves or rejects the order.
+
+The warehouse receives instructions only after approval.
+
+Every decision is recorded.
+
+This isn't futuristic technology.
+
+It's a practical digital product built around a real business process.
+
+## Why this matters now
+
+Two developments make this particularly relevant.
+
+First, enterprise software providers are increasingly bringing payments, automation, and operational processes closer together.
+
+SAP's recent announcement is one example.
+
+Second, European businesses are preparing for more structured financial reporting.
+
+The European Commission's October 9 update on VAT fraud prevention highlighted the longer-term transition toward mandatory electronic invoicing and digital reporting for certain cross-border transactions under VAT in the Digital Age.
+
+That doesn't mean every company needs to replace its accounting system.
+
+But it reinforces the value of reliable, structured financial information that can move between systems.
+
+Businesses that still depend on manual reconciliation may find these changes harder to accommodate.
+
+## The opportunity isn't necessarily another ERP
+
+When companies experience these problems, the instinct is often to replace the existing system.
+
+Sometimes that's necessary.
+
+But replacing an ERP can be expensive, disruptive, and risky.
+
+A more practical approach may be to build a focused application around the workflows that are currently broken.
+
+For example:
+
+An order profitability and approval platform
+
+Connect CRM, inventory, accounting, and pricing information so commercial teams can evaluate orders before committing.
+
+A supplier operations portal
+
+Give suppliers one place to confirm orders, update delivery dates, submit documents, and resolve discrepancies.
+
+An accounts receivable workflow
+
+Connect invoices, payment status, customer communications, and escalation rules to reduce manual follow-ups.
+
+An operational exception management system
+
+Instead of making employees inspect multiple dashboards, surface the orders, payments, or deliveries that actually need attention.
+
+These aren't necessarily products that require a massive engineering team or a multi-year transformation program.
+
+A focused application can start with one workflow, integrate with existing systems through APIs, and expand as the business demonstrates value.
+
+## Where AI fits—and where it doesn't
+
+AI can help interpret documents, summarize discrepancies, classify requests, or suggest the next action.
+
+But I wouldn't begin by putting an AI agent in charge of the entire process.
+
+I'd start with the fundamentals:
+
+Reliable data.
+
+Clear business rules.
+
+Secure integrations.
+
+Permissions.
+
+Approval workflows.
+
+Audit trails.
+
+Then introduce AI where it can remove specific manual work.
+
+Automation is only valuable when the underlying process is trustworthy.
+
+## My perspective
+
+As a software engineer, I find this category of problem particularly interesting.
+
+Building a beautiful interface is important.
+
+But sometimes the most valuable application isn't the one with the most impressive UI.
+
+It's the one that eliminates the spreadsheet everyone depends on.
+
+The one that removes three approval emails.
+
+The one that lets a sales manager make a decision in two minutes instead of two days.
+
+The one that connects information the business already owns but cannot easily use.
+
+And that's where I believe many companies still have significant opportunities for digital transformation.
+
+Not by adding more software to an already complicated environment.
+
+But by building the missing connections between the systems they already have.
+
+Here's the question I'd ask business owners and product leaders:
+
+What's the most important decision in your company that still requires someone to manually combine information from several different systems?
+
+That might be the best place to start your next digital product.
+
+## Sources
+
+1. SAP News Center — SAP Advances Finance Operations with Embedded Payments, New Consolidation Capabilities, and Expanded AI (October 12, 2026)
+
+https://news.sap.com/2026/10/sap-advances-finance-operations-embedded-payments-new-consolidation-capabilities-expanded-ai/
+
+2. European Commission — Commission Proposes Extending Key Anti-VAT Fraud Tools Until June 2030 (October 9, 2026)
+
+https://taxation-customs.ec.europa.eu/news/commission-proposes-extending-key-anti-vat-fraud-tools-until-june-2030-2026-10-09_en
+
+The distributor example and proposed applications are illustrative scenarios, not products announced by SAP.
+
+#DigitalTransformation #BusinessAutomation #ProductEngineering #EnterpriseSoftware #SoftwareArchitecture
+
+## Your E-Commerce Platform Has a Website. But Can an AI Agent Understand It?
+
+URL: https://pixelandcode.ae/en/articles/your-e-commerce-platform-has-a-website-but-can-an-ai-agent-understand-it
+Published: 2026-10-16T05:42:33.000+00:00
+Category: E-commerce
+Source: https://www.linkedin.com/pulse/your-e-commerce-platform-has-website-can-ai-agent-habib-mammadov-ripif
+
+From JSON-LD to typed APIs and agent-ready commerce: a practical engineering guide to building for human and machine customers.
+
+In my previous article, What Happens to Websites and Mobile Apps When AI Becomes the Interface?, I explored a possibility: customers may increasingly interact with businesses through AI assistants rather than visiting individual websites or installing mobile apps.
+
+That raises a much more practical question.
+
+If an AI agent arrives at your e-commerce platform tomorrow, will it understand what you sell, what is available, what your products are compatible with, and how to purchase them?
+
+A human can look at a product page, interpret images, select a size and click Add to Cart.
+
+An agent needs something more reliable.
+
+It needs structured information, explicit capabilities, predictable responses and secure ways to perform actions.
+
+And this is no longer just an architectural thought experiment.
+
+## 1. The shift is already happening
+
+In January 2026, Shopify announced the Universal Commerce Protocol (UCP), co-developed with Google, to help agents interact with merchants through a common commerce protocol.
+
+In June, Shopify expanded developer access to its agentic commerce infrastructure, including structured catalog discovery and checkout capabilities. shopify.comshopify.com
+
+Google also documents UCP-powered checkout for participating merchants, while OpenAI provides a structured product-feed integration path for approved commerce partners. support.google.comdevelopers.openai.com
+
+These developments point to a significant architectural shift:
+
+Product data is no longer only content rendered inside a website. It is becoming an interface that other software can consume.
+
+Let's see what that means in practice.
+
+## 2. Start with a traditional product page
+
+Imagine a fictional e-commerce platform selling running shoes.
+
+The product page displays:
+
+## AeroRun Pro — Running Shoes
+
+Price: €129.00
+
+Product details:
+
+- Category: Road running shoes
+- Color: White
+- Available sizes: EU 38–46
+- Selected size: EU 42
+- Availability: In stock
+- Delivery: 2–4 business days
+- Shipping destination: Czech Republic
+
+Customer action: Add to Cart
+
+A human understands most of this immediately.
+
+But what does an agent actually know?
+
+Can it reliably determine whether the shoes are suitable for road running? Whether size 42 is available? Whether delivery to Prague is possible? Whether the price includes VAT?
+
+A screenshot is a presentation.
+
+Structured data is a contract about meaning.
+
+## 3. First layer: make products machine-readable with JSON-LD
+
+The easiest place to start is Schema.org structured data.
+
+Using JSON-LD, we can describe the product in a format that search engines and other compatible systems can interpret.
+
+Here is a simplified example:
+
+{ "@context": "https://schema.org", "@type": "Product", "@id": "https://shop.example/products/aerorun-pro#product", "name": "AeroRun Pro", "description": "Lightweight road running shoes", "sku": "AR-PRO-WHITE-42", "image": [ "https://shop.example/images/aerorun-pro.jpg" ], "brand": { "@type": "Brand", "name": "AeroRun" }, "color": "White", "size": "EU 42", "offers": { "@type": "Offer", "url": "https://shop.example/products/aerorun-pro", "price": "129.00", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition" } }
+
+This data gives the product an explicit identity and describes its attributes without requiring a system to infer everything from the visual interface.
+
+Google already recommends JSON-LD for product structured data and supports merchant-listing information such as price, availability, shipping and returns.
+
+In a Next.js application, we can render the same data directly into the product page.
+
+export function ProductStructuredData({ product }: { product: Product }) { const data = { "@context": "https://schema.org", "@type": "Product", name: product.name, sku: product.sku, description: product.description, image: product.imageUrl, offers: { "@type": "Offer", price: product.price.toFixed(2), priceCurrency: product.currency, availability: product.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock" } }; return ( <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) .replace(/</g, "\\u003c") }} /> ); }
+
+The markup should be server-rendered and kept synchronized with the product information shown to customers.
+
+In production, generate it from the same trusted product record rather than maintaining a separate copy of product facts.
+
+But there is an important limitation.
+
+JSON-LD helps systems understand a product. It does not automatically allow them to purchase it.
+
+For that, we need another layer.
+
+## 4. Second layer: expose business capabilities through APIs
+
+Consider the following customer request:
+
+> "Find me white running shoes in size 42, under €150, available for delivery to Prague."
+
+An agent needs more than a description.
+
+It needs to search, filter and verify live availability.
+
+For example, our e-commerce backend could expose:
+
+GET /api/products?category=running&size=42&maxPrice=150
+
+And return:
+
+{ "products": [ { "id": "prod_1024", "name": "AeroRun Pro", "category": "running-shoes", "variant": { "id": "var_42_white", "color": "white", "size": "EU 42" }, "price": { "amount": 129, "currency": "EUR" }, "availability": { "status": "in_stock", "quantity": 12 }, "shipping": { "countries": ["CZ", "DE", "AT"], "estimatedDays": { "min": 2, "max": 4 } } } ] }
+
+Now the agent can make a grounded recommendation based on explicit product facts.
+
+The next question might be:
+
+> "Great. Add them to my cart."
+
+That requires a business action.
+
+POST /api/carts/current/items
+
+{ "variantId": "var_42_white", "quantity": 1 }
+
+But we should not simply allow an AI model to construct arbitrary HTTP requests against internal systems.
+
+Instead, we need to expose carefully defined operations with validation and permissions.
+
+## 5. Third layer: define agent-compatible actions
+
+In a TypeScript backend, we might use Zod to define a capability.
+
+import { z } from "zod"; export const searchProductsInput = z.object({ category: z.string().optional(), size: z.string().optional(), maxPrice: z.number().positive().optional(), shippingCountry: z.string().length(2) }); export const searchProducts = { name: "search_products", description: "Find products matching customer requirements", inputSchema: searchProductsInput, async execute( input: z.infer<typeof searchProductsInput>, context: CommerceContext ) { const validated = searchProductsInput.parse(input); return context.catalog.search(validated); } };
+
+This is a conceptual tool definition, not a specific framework API.
+
+The important part is that the operation has an explicit name, description, input schema and trusted implementation.
+
+An agent could discover and use this capability through an appropriate tool protocol or integration.
+
+For example, a Model Context Protocol (MCP) server could expose a search_products tool that delegates to the same backend service.
+
+The architecture becomes:
+
+Customer request
+
+ChatGPT · Shopping assistant · Other agent
+
+↓
+
+Agent integration layer
+
+Tool schemas · Authentication · Validation · Permissions
+
+↓
+
+Existing commerce platform
+
+Products · Inventory · Orders · Payments · Business rules
+
+The crucial architectural decision is that the agent uses the same business capabilities as the website and mobile app.
+
+We don't need to rebuild the entire commerce platform for AI.
+
+We need to expose the right capabilities through well-defined, controlled interfaces.
+
+## 6. Fourth layer: separate reading from purchasing
+
+This is where agent-ready architecture becomes more interesting.
+
+Searching a product catalog is relatively low risk.
+
+Placing an order is not.
+
+Imagine a customer saying:
+
+> "Buy the shoes we discussed."
+
+Should the agent immediately charge their credit card?
+
+Absolutely not without appropriate authorization.
+
+We need to distinguish between three kinds of operations:
+
+OperationAccessSearch productsPublic or rate-limitedCheck personal discountsAuthenticated customerSubmit purchaseAuthenticated, explicitly authorized
+
+Consider a checkout operation:
+
+import { z } from "zod"; const checkoutInput = z.object({ cartId: z.string(), shippingAddressId: z.string(), paymentMethodId: z.string() }); const createCheckout = { name: "create_checkout", description: "Prepare an order for customer review", inputSchema: checkoutInput, async execute(input: unknown, ctx: CommerceContext) { const data = checkoutInput.parse(input); ctx.auth.requireAuthenticatedCustomer(); const checkout = await ctx.checkout.prepare({ ...data, customerId: ctx.auth.customerId }); return { checkoutId: checkout.id, total: checkout.total, currency: checkout.currency, status: "awaiting_customer_approval" }; } };
+
+Notice that this operation prepares a checkout rather than executing a payment.
+
+The customer can review the final price, delivery address and order details before confirming.
+
+The actual purchase should happen through a separately authorized operation, using trusted payment infrastructure, server-side policy checks and safeguards against duplicate execution.
+
+The AI can recommend and prepare. The business system must enforce what it is allowed to execute.
+
+This is also why security cannot depend on instructions in a system prompt.
+
+Permissions, authorization, price calculations and approval rules belong in trusted application code.
+
+## 7. Fifth layer: use real commerce protocols, not just custom endpoints
+
+So far, we've designed a custom API.
+
+But how does an external AI agent know that our search_products operation exists?
+
+And how does it understand the checkout process without a custom integration for every merchant?
+
+This is where emerging commerce protocols become relevant.
+
+Shopify's developer documentation describes agent-accessible catalog interfaces using MCP and UCP.
+
+For example, its Storefront Catalog supports tools including:
+
+- search_catalog
+- lookup_catalog
+- get_product
+
+These tools let agents search a merchant's products, resolve product identifiers and retrieve detailed product information.
+
+An illustrative catalog search payload might look like this:
+
+{ "catalog": { "query": "white running shoes", "context": { "address_country": "CZ", "currency": "EUR", "language": "en" } } }
+
+This is an illustrative catalog argument payload, not a complete MCP transport request or a guarantee of compatibility with a particular provider's current API.
+
+The important difference is that we are no longer inventing a unique integration contract for every AI assistant.
+
+Instead, we can build around shared protocols where they are supported.
+
+UCP aims to standardize commerce interactions, including discovery and checkout.
+
+However, implementations and availability differ by provider, region and merchant eligibility.
+
+Supporting structured data alone does not make a store automatically purchasable through every AI platform.
+
+This is an important distinction for engineering teams planning real integrations.
+
+## 8. A practical architecture for an existing React or Next.js store
+
+If I were modernizing an existing e-commerce platform, I wouldn't start by replacing its frontend.
+
+I'd introduce agent readiness incrementally.
+
+Human interface
+
+React / Next.js storefront
+
+↓
+
+Shared application services
+
+Catalog · Pricing · Inventory · Cart · Orders · Identity · Policies
+
+↑
+
+Agent interface
+
+MCP / UCP / Agent tools
+
+↓
+
+Commerce infrastructure
+
+Database · ERP · Payment provider · Fulfillment
+
+Both the human and agent interfaces should consume the same trusted application services, which in turn interact with the underlying commerce infrastructure.
+
+The frontend remains valuable.
+
+Customers can still browse collections, compare products visually and configure complex purchases.
+
+But the same underlying capabilities can also serve an AI assistant.
+
+I'd approach the implementation in five stages:
+
+1. Normalize product data.
+
+Ensure stable product IDs, variants, descriptions, prices, availability and machine-readable attributes.
+
+2. Publish structured metadata.
+
+Use JSON-LD on product pages and appropriate product feeds for supported discovery platforms.
+
+3. Create typed business capabilities.
+
+Expose catalog search, availability, pricing and cart operations through well-defined services.
+
+4. Add an agent integration layer.
+
+Adopt supported protocols where practical, with authentication, rate limits, monitoring and tool schemas.
+
+5. Introduce transactional actions carefully.
+
+Require customer authorization, reliable pricing, approval, idempotency and auditability.
+
+The key is not to create a second commerce system exclusively for AI.
+
+It is to make the existing commerce system usable through more than one interface.
+
+## 9. Structured data is necessary, but it isn't enough
+
+There's one misconception I'd particularly like to address.
+
+Adding Schema.org markup to a website does not suddenly make it fully agent-ready.
+
+It helps machines interpret content.
+
+But a reliable commerce agent also needs access to current, authoritative information.
+
+A product might be marked as available when a page was generated, but sell out a minute later.
+
+A customer might have contract-specific pricing.
+
+A discount might only apply to certain countries.
+
+Shipping availability may depend on the destination.
+
+A payment may require additional authentication.
+
+These cannot safely be inferred from a static JSON document.
+
+A useful way to think about the architecture is:
+
+Structured data tells an agent what exists.
+
+APIs tell it what is currently true.
+
+Business capabilities tell it what can be done.
+
+Authorization determines what it is allowed to do.
+
+That's the distinction I think engineering teams should focus on.
+
+## 10. What this means for e-commerce businesses
+
+Imagine two online retailers selling similar products.
+
+Both have attractive websites.
+
+Both have excellent mobile experiences.
+
+But only one exposes accurate product attributes, live inventory, reliable pricing and secure transactional capabilities through supported integrations.
+
+As agent-mediated shopping grows, that second retailer may be better positioned to participate in experiences where the customer never directly visits its storefront.
+
+That doesn't guarantee more sales or visibility. Discovery still depends on platform eligibility, relevance, commercial arrangements and other factors.
+
+But it introduces a new dimension of digital competitiveness.
+
+Traditionally, we optimized stores for people browsing pages.
+
+Now we also need to consider software interpreting product information and acting on customer instructions.
+
+For engineering teams, this creates practical opportunities in catalog normalization, integration architecture, product APIs, identity, checkout orchestration and platform modernization.
+
+For businesses, it raises a question that goes beyond SEO or website redesign:
+
+How easily can another trusted system discover, understand and transact with your business?
+
+## Final thought
+
+In my previous article, I argued that websites and mobile apps may gradually become less central to certain customer journeys.
+
+This article explores the engineering foundation that could make that possible.
+
+The future doesn't necessarily require businesses to abandon their websites.
+
+It requires them to stop treating the website as the only meaningful interface to their products and services.
+
+The next customer might be a person browsing your store.
+
+Or it might be an AI agent acting on that person's behalf.
+
+The important question is whether your platform is ready to serve both.
+
+## Sources and further reading
+
+These are the primary technical references behind the article.
+
+1. Shopify — Agentic commerce for every developer: Spring '26 Edition
+
+https://www.shopify.com/news/spring-26-edition-dev
+
+2. Shopify Developers — Storefront Catalog MCP
+
+https://shopify.dev/docs/agents/catalog/storefront-catalog
+
+3. Google Merchant Center — Structured data for product listings
+
+https://support.google.com/merchants/answer/7331077?hl=en
+
+4. Google Merchant Center — Universal Commerce Protocol and UCP-powered checkout
+
+https://support.google.com/merchants/answer/16837055?hl=en
+
+5. OpenAI Developers — Agentic Commerce: Get Started
+
+https://developers.openai.com/commerce/guides/get-started
+
+6. Google Search Central — Product structured data
+
+https://developers.google.com/search/docs/appearance/structured-data/product
+
+7. Schema.org — Product
+
+https://schema.org/Product
+
+8. Model Context Protocol — Official documentation
+
+https://modelcontextprotocol.io/
+
+Engineering note: The fictional AeroRun store, its product data, custom TypeScript actions and architectural examples are illustrative, not production integrations. Provider-specific protocols, tool names and payloads should be verified against current documentation before implementation.
+
+## Your Next Customer Onboarding Feature Might Be a Button: “Verify with EU Wallet”
+
+URL: https://pixelandcode.ae/en/articles/your-next-customer-onboarding-feature-might-be-a-button-verify-with-eu-wallet
+Published: 2026-11-06T16:18:45.000+00:00
+Category: Digital identity
+Source: https://www.linkedin.com/pulse/your-next-customer-onboarding-feature-might-button-verify-mammadov-ywwsf
+
+How Europe's digital identity infrastructure could transform customer onboarding—and create a new generation of digital products.
+
+Imagine renting a car in another European country.
+
+You find the vehicle, select your dates, enter your payment details, and proceed to checkout.
+
+Then the familiar process begins.
+
+Upload your passport.
+
+Upload your driving licence.
+
+Enter your address.
+
+Wait for verification.
+
+Perhaps complete an additional identity check when you arrive.
+
+The company needs to verify your identity and eligibility. That's understandable.
+
+But why does proving something about yourself still require repeatedly uploading documents that already exist in trusted systems?
+
+What if the next major improvement in customer experience isn't a smarter chatbot or a more sophisticated interface, but a simpler way to prove who you are?
+
+This is where the European Digital Identity Wallet becomes interesting.
+
+## 1. Europe is building a new layer of digital infrastructure
+
+The European Union is moving toward a system in which citizens and residents can use digital identity wallets to identify themselves, authenticate, and share verified information with participating services.
+
+Under the European Digital Identity framework, Member States must make at least one wallet available by the end of 2026.
+
+The ambition goes beyond storing a digital version of an identity card.
+
+The framework supports digital attestations of attributes—trusted credentials that can establish specific facts about a person.
+
+For example, a service might need to verify someone's identity, age, or a particular qualification.
+
+Instead of collecting and manually inspecting an entire document, it could request the relevant information through a standardized digital process.
+
+In October 2026, the European Commission's EUDI Wallet Launchpad 2.0 brought together wallet providers, credential issuers, and service providers to test interoperability and demonstrate integration scenarios.
+
+That is an important development.
+
+The conversation is gradually moving from what a digital wallet should be toward how businesses and public services can actually use it.
+
+And for software engineers and product teams, this creates an interesting new design space.
+
+## 2. The business opportunity is bigger than identity verification
+
+When a new digital standard emerges, it's tempting to think about implementation in narrow technical terms.
+
+Add a button.
+
+Connect an API.
+
+Verify a credential.
+
+Done.
+
+But the real opportunity is often much larger.
+
+Consider how many business processes depend on verifying information about customers.
+
+Financial services
+
+Banks and fintech platforms need to establish customer identities and satisfy applicable compliance requirements.
+
+Travel and mobility
+
+Car rental companies, accommodation providers, and mobility services need to verify identities and, in some cases, driving eligibility.
+
+Education
+
+Universities and training providers need to validate academic qualifications, enrollment information, and other credentials.
+
+Employment
+
+Employers and recruitment platforms need to verify professional qualifications and other eligibility information.
+
+Age-restricted services
+
+Businesses may need to establish that a customer meets a minimum age requirement without unnecessarily collecting their full identity.
+
+These are not simply document-upload problems.
+
+They are customer onboarding, trust, compliance, and workflow problems.
+
+And that means they can become opportunities for building useful digital products.
+
+## 3. Let's design a wallet-ready car rental platform
+
+Imagine a car rental business operating across several European countries.
+
+Today, its customer onboarding process might include document uploads, third-party identity verification, manual review, and separate checks at the rental counter.
+
+Now imagine a future customer journey using supported European Digital Identity Wallet credentials.
+
+Step 1: The customer selects a vehicle
+
+The booking application works as usual.
+
+The customer chooses a location, dates, and vehicle.
+
+Step 2: The platform requests verification
+
+At the appropriate stage, the application offers an option:
+
+Verify with EU Digital Identity Wallet
+
+The customer receives a request to share the necessary verified information.
+
+Step 3: The customer reviews and authorizes the request
+
+The wallet presents the information being requested.
+
+The customer can approve the disclosure through the wallet's supported authorization flow.
+
+Step 4: The platform validates the credentials
+
+The service verifies the credential's authenticity, issuer trust, validity, and other applicable requirements.
+
+Where supported credentials and verification rules permit, the platform could establish identity and driving eligibility without requiring the same manual document-upload process.
+
+Step 5: The booking continues
+
+The verified result becomes part of the company's existing booking and compliance workflow.
+
+The customer proceeds to payment or any remaining checks.
+
+The business retains only the information and evidence it is legally and operationally justified in keeping.
+
+This is an illustrative future workflow, not a claim that every EU wallet already supports driving licence verification or that every car rental requirement can be completed this way.
+
+But it shows the product opportunity clearly.
+
+The value isn't just replacing a document upload. It's redesigning the entire onboarding experience.
+
+## 4. What would we actually build?
+
+From a software engineering perspective, I wouldn't begin by replacing an existing booking platform or CRM.
+
+I'd build a focused integration capability that works with the systems the business already uses.
+
+Let's call it a Wallet-Ready Customer Onboarding Platform.
+
+Its responsibilities would include:
+
+- Managing verification requests for different business scenarios.
+- Integrating with compatible wallet verification protocols and trusted credential services.
+- Validating credential responses and recording appropriate verification evidence.
+- Connecting verified outcomes to booking, CRM, and customer management systems.
+- Handling unsuccessful verification, unavailable wallets, and manual review.
+- Providing an internal dashboard for operational teams.
+- Maintaining secure audit records and enforcing data retention policies.
+
+The important architectural decision is to separate the business workflow from the credential verification mechanism.
+
+A rental company shouldn't have to rebuild its booking process every time a wallet protocol, credential format, or national implementation evolves.
+
+Instead, the application should expose a stable internal capability such as:
+
+verifyCustomerEligibility(bookingId)
+
+Behind that capability, a dedicated verification service would manage the wallet interaction and credential validation.
+
+This is the kind of abstraction that makes a digital product easier to maintain as standards mature.
+
+## 5. A possible technical architecture
+
+Here's how I would approach an initial implementation.
+
+Customer-facing application
+
+A React or Next.js frontend handles the booking journey, verification initiation, progress indicators, and fallback experience.
+
+Backend application
+
+A Node.js or TypeScript API manages booking state, business rules, user sessions, and integration with existing enterprise systems.
+
+Wallet verification service
+
+A dedicated component implements the relevant EUDI-compatible verifier protocols, credential validation, trust checks, and response handling.
+
+Business integrations
+
+Adapters connect the verification outcome to the company's CRM, booking platform, payment workflow, or customer database.
+
+Operations dashboard
+
+An internal application gives employees visibility into verification status, exceptions, and cases requiring manual intervention.
+
+The European Commission also provides an open-source EUDI Web Verifier reference implementation, which is a useful starting point for understanding the technical ecosystem.
+
+Importantly, a production implementation would need to follow the applicable standards and service-provider requirements, not merely copy a reference project.
+
+## A simplified flow
+
+Customer booking application ↓ Verification request ↓ Compatible digital identity wallet ↓ Credential presentation and validation ↓ Business eligibility rules ↓ Booking confirmation or manual review
+
+The architecture is relatively straightforward to describe.
+
+The difficult parts are interoperability, trust validation, privacy, error handling, and integration with existing business processes.
+
+Those are precisely the areas where experienced product engineering matters.
+
+## 6. Privacy should be part of the product design
+
+One of the most interesting possibilities of digital identity wallets is selective disclosure.
+
+A service may only need to establish that a person meets a particular requirement.
+
+It may not need every detail contained in their identity document.
+
+For example, an age-restricted service could potentially verify that a customer is over a required age without collecting their complete date of birth or identity details, where supported by the relevant credential and protocol.
+
+That changes the product design conversation.
+
+Instead of asking:
+
+Which documents should we collect?
+
+We can ask:
+
+What is the minimum information we actually need to make this business decision?
+
+That is a better starting point for both privacy and customer experience.
+
+However, wallet-based verification does not automatically eliminate GDPR obligations, sector-specific identity checks, or other compliance requirements.
+
+Businesses still need appropriate legal grounds, retention rules, security controls, and a clear understanding of which verification evidence they must preserve.
+
+## 7. Why businesses should pay attention before adoption becomes widespread
+
+Not every customer will have a compatible wallet immediately.
+
+Not every credential will be available from day one.
+
+And different industries will face different technical and regulatory requirements.
+
+So I wouldn't recommend that every company rush to replace its existing verification processes.
+
+But I would recommend identifying where verified digital credentials could materially improve customer experience or operational efficiency.
+
+For example, a company could start by evaluating:
+
+Where do customers abandon onboarding?
+
+Are document uploads, identity checks, or repeated data entry creating unnecessary friction?
+
+Where do employees perform manual verification?
+
+Could trusted digital credentials reduce repetitive work while preserving required controls?
+
+Which systems need verified customer information?
+
+Is identity-related information fragmented across CRM, booking, compliance, and support applications?
+
+Can verification become a reusable internal service?
+
+Instead of integrating wallet capabilities separately into every product, could the company build one secure verification layer used across multiple applications?
+
+That last question is particularly interesting.
+
+A reusable verification capability could eventually support several customer journeys without duplicating integration and compliance logic.
+
+## 8. The opportunity for software companies and product teams
+
+I see several realistic product opportunities emerging around digital identity infrastructure.
+
+A wallet integration platform could help businesses connect existing onboarding applications to supported identity wallets.
+
+A credential verification service could manage protocol compatibility, validation, and business-specific eligibility rules.
+
+A customer onboarding orchestration platform could combine wallet verification with existing compliance checks, approval workflows, and operational dashboards.
+
+A digital credential management portal could help organizations issue, manage, or verify supported credentials within an appropriate trust and regulatory framework.
+
+These products would serve different customers and require different levels of regulatory and technical responsibility.
+
+But they share one principle.
+
+They turn a new digital infrastructure capability into a practical business workflow.
+
+## 9. My perspective: the real innovation happens after the standard
+
+As a software engineer, I find this development interesting because it illustrates something that happens repeatedly in technology.
+
+A new standard or infrastructure layer becomes available.
+
+Initially, most attention goes to the technology itself.
+
+How does it work?
+
+Which protocols does it support?
+
+Who is implementing it?
+
+But eventually, the more valuable question becomes:
+
+What can businesses build now that was previously difficult, expensive, or inconvenient?
+
+With European Digital Identity Wallets, the answer could include faster onboarding, better customer experiences, less manual verification, and new services built around trusted digital credentials.
+
+The winning applications may not be the ones that talk most about digital identity.
+
+They may be the ones that make identity verification almost invisible to the customer.
+
+A shorter registration process.
+
+A smoother rental experience.
+
+A simpler university application.
+
+A more convenient way to prove eligibility.
+
+And behind those experiences, carefully designed software connecting identity infrastructure with real business systems.
+
+## Final thought
+
+We've spent years improving the appearance and usability of digital forms.
+
+Perhaps the next step is reducing how often customers need to fill them out in the first place.
+
+If your customers could securely share verified information in seconds, which part of your onboarding process would you redesign first?
+
+## Sources and further reading
+
+European Commission — European Digital Identity Regulation https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation
+
+European Commission — European Digital Identity Wallet https://digital-strategy.ec.europa.eu/en/policies/eu-digital-identity-wallet
+
+European Commission — EUDI Wallet Launchpad 2026 https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/973932074/Launchpad%2Babout%2B2026
+
+European Commission — Wallet for Service Providers https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/881984674/Wallet%2Bfor%2Bservice%2Bproviders
+
+European Digital Identity Wallet — Open-source Web Verifier https://github.com/eu-digital-identity-wallet/eudi-web-verifier
+
+EUR-Lex — Regulation (EU) 2024/1183 https://eur-lex.europa.eu/eli/reg/2024/1183/oj
+
+#DigitalIdentity #DigitalTransformation #ProductEngineering #CustomerExperience #SoftwareArchitecture #EuropeanDigitalIdentity

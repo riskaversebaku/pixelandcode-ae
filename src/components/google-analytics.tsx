@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
+import { cmsSettings } from "@/lib/cms-settings";
 
 type GtagFunction = (...args: unknown[]) => void;
 
@@ -14,7 +15,8 @@ declare global {
 }
 
 const measurementId =
-  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-MPT9SEK5T1";
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ||
+  cmsSettings.analytics.gaMeasurementId;
 const allowLocalhost =
   process.env.NEXT_PUBLIC_GA_ALLOW_LOCALHOST === "true";
 

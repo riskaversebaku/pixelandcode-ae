@@ -1,0 +1,58 @@
+{
+  "serviceId": "web-platforms",
+  "number": "05",
+  "icon": "cloud",
+  "accent": "pink",
+  "eyebrow": {
+    "ar": "تطوير الويب والمنصات",
+    "en": "Web development and platforms"
+  },
+  "title": {
+    "ar": "تجارب رقمية مصممة للأداء",
+    "en": "Digital experiences designed to perform"
+  },
+  "description": {
+    "ar": "نطور مواقع شركات ومنصات أعمال وتجارب تجارة إلكترونية عالية الجودة، تجمع التصميم الواضح بالتكامل والأداء وSEO.",
+    "en": "We build premium corporate sites, business platforms and e-commerce experiences that combine design quality with integration, performance and SEO."
+  },
+  "deliverables": {
+    "ar": [
+      "مواقع ومنصات مخصصة",
+      "تجارة إلكترونية",
+      "واجهات متجاوبة ومتاحة",
+      "تكاملات وSEO تقني"
+    ],
+    "en": [
+      "Custom websites and platforms",
+      "E-commerce experiences",
+      "Responsive accessible interfaces",
+      "Integrations and technical SEO"
+    ]
+  },
+  "outcome": {
+    "ar": "اجعل التدفقات المعقدة أوضح للفريق.",
+    "en": "Make complex workflows clearer for your team."
+  },
+  "keywords": {
+    "ar": [
+      "تجارب رقمية مصممة للأداء",
+      "تطوير الويب والمنصات",
+      "مواقع ومنصات مخصصة",
+      "تجارة إلكترونية",
+      "واجهات متجاوبة ومتاحة",
+      "تكاملات وSEO تقني",
+      "شركة تطوير برمجيات دبي",
+      "هندسة برمجيات الإمارات"
+    ],
+    "en": [
+      "Digital experiences designed to perform",
+      "Web development and platforms",
+      "Custom websites and platforms",
+      "E-commerce experiences",
+      "Responsive accessible interfaces",
+      "Integrations and technical SEO",
+      "software development Dubai",
+      "software engineering UAE"
+    ]
+  }
+}

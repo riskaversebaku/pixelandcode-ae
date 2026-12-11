@@ -1,0 +1,58 @@
+{
+  "serviceId": "ai-systems",
+  "number": "01",
+  "icon": "ai",
+  "accent": "lime",
+  "eyebrow": {
+    "ar": "ذكاء اصطناعي عملي",
+    "en": "Applied AI"
+  },
+  "title": {
+    "ar": "وكلاء ذكاء اصطناعي مرتبطون بالعمل الحقيقي",
+    "en": "AI agents connected to real work"
+  },
+  "description": {
+    "ar": "نبني أنظمة ذكاء اصطناعي تعمل داخل العمليات الفعلية، مع أدوات محددة، وصلاحيات واضحة، وموافقات بشرية، وقابلية كاملة للتتبع.",
+    "en": "We build AI systems that operate inside real workflows, with scoped tools, explicit permissions, human approvals and complete observability."
+  },
+  "deliverables": {
+    "ar": [
+      "وكلاء متعددو الخطوات",
+      "بحث RAG داخلي",
+      "أتمتة المستندات",
+      "تقييمات وحواجز أمان"
+    ],
+    "en": [
+      "Multi-step agents",
+      "Internal RAG search",
+      "Document automation",
+      "Evaluations and guardrails"
+    ]
+  },
+  "outcome": {
+    "ar": "قلّل وقت المراجعة دون التخلي عن التحكم.",
+    "en": "Reduce review time without losing control."
+  },
+  "keywords": {
+    "ar": [
+      "وكلاء ذكاء اصطناعي مرتبطون بالعمل الحقيقي",
+      "ذكاء اصطناعي عملي",
+      "وكلاء متعددو الخطوات",
+      "بحث RAG داخلي",
+      "أتمتة المستندات",
+      "تقييمات وحواجز أمان",
+      "شركة تطوير برمجيات دبي",
+      "هندسة برمجيات الإمارات"
+    ],
+    "en": [
+      "AI agents connected to real work",
+      "Applied AI",
+      "Multi-step agents",
+      "Internal RAG search",
+      "Document automation",
+      "Evaluations and guardrails",
+      "software development Dubai",
+      "software engineering UAE"
+    ]
+  }
+}

@@ -1,4 +1,5 @@
 import type { Locale } from "@/lib/i18n";
+import type { SeoContent } from "@/lib/seo-types";
 
 type LocalizedArticleMeta = {
   arTitle: string;
@@ -72,24 +73,27 @@ export type ArticleBlock =
 
 export type Article = {
   slug: string;
-  title: string;
+  title: { ar: string; en: string };
   url: string;
   publishedAt: string;
   coverUrl: string | null;
   localCover: string;
-  excerpt: string;
+  excerpt: { ar: string; en: string };
+  category: { ar: string; en: string };
+  tone: "lime" | "cyan" | "orange" | "violet" | "pink" | "green";
+  seo?: SeoContent;
   readingMinutes: number;
   blocks: ArticleBlock[];
 };
 
-export function articleCategory(locale: Locale, slug: string) {
-  return articleMeta[slug]?.category[locale] ?? (locale === "ar" ? "هندسة برمجيات" : "Software engineering");
+export function articleCategory(locale: Locale, article: Article) {
+  return article.category[locale];
 }
 
 export function localizedArticleTitle(locale: Locale, article: Article) {
-  return locale === "ar" ? (articleMeta[article.slug]?.arTitle ?? article.title) : article.title;
+  return article.title[locale];
 }
 
 export function localizedArticleExcerpt(locale: Locale, article: Article) {
-  return locale === "ar" ? (articleMeta[article.slug]?.arExcerpt ?? article.excerpt) : article.excerpt;
+  return article.excerpt[locale];
 }

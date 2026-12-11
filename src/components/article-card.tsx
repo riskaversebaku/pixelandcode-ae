@@ -2,11 +2,10 @@ import Link from "next/link";
 import type { Article } from "@/data/article-meta";
 import {
   articleCategory,
-  articleMeta,
   localizedArticleExcerpt,
   localizedArticleTitle,
 } from "@/data/article-meta";
-import { formatDate, localizedPath, type Locale } from "@/lib/i18n";
+import { formatDate, localizedPath, ui, type Locale } from "@/lib/i18n";
 import { Icon } from "@/components/icons";
 
 export function ArticleCard({
@@ -18,7 +17,7 @@ export function ArticleCard({
   locale: Locale;
   featured?: boolean;
 }) {
-  const tone = articleMeta[article.slug]?.tone ?? "lime";
+  const tone = article.tone;
 
   return (
     <article className={`article-card article-card-${tone} ${featured ? "article-card-featured" : ""}`}>
@@ -32,17 +31,17 @@ export function ArticleCard({
               <strong>&amp;CODE</strong>
             </div>
           )}
-          <span className="article-category">{articleCategory(locale, article.slug)}</span>
+          <span className="article-category">{articleCategory(locale, article)}</span>
         </div>
         <div className="article-card-body">
           <div className="article-date-row">
             <span>{formatDate(locale, article.publishedAt)}</span>
-            <span>{article.readingMinutes} {locale === "ar" ? "دقيقة" : "min"}</span>
+            <span>{article.readingMinutes} {ui[locale].common.readTime}</span>
           </div>
           <h3>{localizedArticleTitle(locale, article)}</h3>
           <p>{localizedArticleExcerpt(locale, article)}</p>
           <span className="text-link">
-            {locale === "ar" ? "اقرأ المقال" : "Read article"}
+            {ui[locale].cta.read}
             <Icon name="arrow" />
           </span>
         </div>

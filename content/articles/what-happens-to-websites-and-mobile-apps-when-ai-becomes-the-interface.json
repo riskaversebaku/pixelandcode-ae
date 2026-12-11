@@ -1,0 +1,81 @@
+{
+  "slug": "what-happens-to-websites-and-mobile-apps-when-ai-becomes-the-interface",
+  "title": {
+    "ar": "ماذا يحدث للمواقع وتطبيقات الهاتف عندما يصبح AI هو الواجهة؟",
+    "en": "What Happens to Websites and Mobile Apps When AI Becomes the Interface?"
+  },
+  "excerpt": {
+    "ar": "لماذا تحتاج المنتجات إلى بيانات منظمة وواجهات قابلة للتنفيذ عندما يصبح الوكيل هو نقطة البداية.",
+    "en": "Customers download the application, learn its navigation, search through its content, complete forms, and eventually perform whatever action they came for."
+  },
+  "category": {
+    "ar": "هندسة المنتج",
+    "en": "Product engineering"
+  },
+  "tone": "violet",
+  "sourceUrl": "https://www.linkedin.com/pulse/what-happens-websites-mobile-apps-when-ai-becomes-habib-mammadov-lnbpf",
+  "publishedAt": "2026-09-14T10:18:31.000+00:00",
+  "readingMinutes": 8,
+  "localCover": "/articles/linkedin-09.jpg",
+  "bodyEn": "For the last two decades, digital product strategy has followed a fairly predictable pattern.\n\nA company needs a website.\n\nAs mobile grows, it needs an iOS app and an Android app.\n\nCustomers download the application, learn its navigation, search through its content, complete forms, and eventually perform whatever action they came for.\n\nBut AI agents introduce a surprisingly simple question:\n\nWhat if users no longer need to visit most of those interfaces at all?\n\nThe implications go much further than adding an AI chatbot to a website.\n\nWe may be approaching a fundamental change in how digital products are designed — from applications built around screens and navigation to businesses exposing capabilities that AI agents can understand and use.\n\n## The Internet Today Is Built Around Navigation\n\nConsider something as ordinary as booking a hotel.\n\nToday, the journey might look like this:\n\nIntent → Google → Booking.com → search → filters → hotel pages → reviews → comparison → checkout\n\nThe user performs a significant amount of work simply translating an intention into something the software understands.\n\nThe same pattern appears everywhere.\n\nWant insurance?\n\nFind the insurer's website, navigate to the correct product, complete a form, provide information and request a quotation.\n\nWant to buy jewelry?\n\nOpen a website or mobile application, search the catalog, apply filters, visit product pages, configure the product, add it to a cart and check out.\n\nWant to change an airline seat?\n\nDownload the airline application, authenticate, find your reservation, locate seat management, open the seat map and make the change.\n\nWe've become so accustomed to this model that we rarely question it.\n\nBut from a user's perspective, navigation isn't the objective.\n\nIt's an implementation detail.\n\nThe objective is:\n\n> Find me a hotel suitable for my family.\n\nOr:\n\n> Change my seat.\n\nOr:\n\n> Help me choose a bracelet for my wife's birthday.\n\n## AI Can Collapse the Journey\n\nNow imagine telling an AI assistant:\n\n> Find a five-star family hotel in Dubai for these dates. It needs a beach, kids' club and excellent reviews. Compare the best three and keep the total below €3,000.\n\nThe agent could potentially query multiple providers, understand availability and pricing, compare the options against your preferences and return a recommendation.\n\nEventually, with appropriate authorization, it could complete the reservation.\n\nThe journey becomes:\n\nIntent → Agent → Business capabilities → Result\n\nSeveral layers of today's interface disappear.\n\nThis isn't purely hypothetical. Major technology and commerce companies are already building infrastructure around agentic commerce, where AI systems can discover products and interact with merchant capabilities.\n\nThe interesting consequence isn't simply that shopping becomes easier.\n\nIt's that the AI platform itself can become the customer interface.\n\n## What Happens to Mobile Apps?\n\nThe same argument applies to mobile applications.\n\nLook at the applications installed on a typical smartphone.\n\nAirlines.\n\nHotels.\n\nRetailers.\n\nBanks.\n\nInsurance companies.\n\nRestaurants.\n\nTransportation services.\n\nDelivery platforms.\n\nMany exist primarily because companies currently need somewhere to expose their digital capabilities.\n\nBut imagine having a capable personal agent on your phone.\n\nInstead of opening an airline app:\n\n> Check me in for tomorrow's flight and choose an aisle seat near the front.\n\nInstead of opening a food-delivery application:\n\n> Order dinner from somewhere highly rated nearby. Italian, enough for four people, maximum 1,500 CZK.\n\nInstead of opening an insurance application:\n\n> Does my policy cover rental-car damage in Spain?\n\nThe agent could communicate directly with the underlying services.\n\nSuddenly the assumption that every company needs its own installed application becomes less obvious.\n\n## This Doesn't Mean UI Disappears\n\nThere's an important distinction here.\n\nRemoving navigation doesn't mean removing visual experiences.\n\nSuppose I ask:\n\n> Help me design a Pandora bracelet for my wife's birthday.\n\nAn agent could understand my budget, search the catalog and recommend charms.\n\nBut jewelry is visual.\n\nI still want to see the bracelet.\n\nInstead of sending me somewhere else, the AI environment could render an interactive product experience directly inside the conversation.\n\nI could rotate the bracelet, change charms, compare configurations and see the price update.\n\nOnce I'm satisfied, the interface disappears and the conversation continues.\n\nThe UI hasn't disappeared.\n\nIt has become contextual.\n\nInstead of opening a permanent application and navigating until we reach the interface we need, the interface can potentially appear precisely when it's useful.\n\nThat could be a significant shift in frontend architecture.\n\n## From Pages to Capabilities\n\nToday, frontend applications are usually modeled around screens:\n\n<ProductPage /> <SearchResultsPage /> <CartPage /> <CheckoutPage /> <OrderHistoryPage />\n\nBut an agent doesn't necessarily care about pages.\n\nIt cares about what the business can do.\n\nA future architecture could increasingly emphasize capabilities:\n\nsearchProducts() getRecommendations() configureProduct() checkAvailability() getPrice() createOrder() pay() trackOrder() refundOrder()\n\nThose capabilities could then serve many different interfaces:\n\nWebsite | Mobile App | ChatGPT ---- Business Capabilities ---- Voice Agent | Store Kiosk | Future Device\n\nThe website becomes one consumer.\n\n## Recommended by LinkedIn\n\nThe mobile application becomes another.\n\nAn AI agent becomes another.\n\nThe important asset is no longer necessarily the frontend itself.\n\nIt is the structured, secure and composable digital capability behind it.\n\n## The Real Challenge Is Much Harder Than Exposing an API\n\nOf course, this doesn't mean companies should simply expose their internal APIs to AI models.\n\nReal businesses contain complicated rules.\n\nDifferent customers have different prices.\n\nEmployees have different permissions.\n\nInventory changes constantly.\n\nSome transactions require approval.\n\nPayments require strong authentication.\n\nSensitive information must remain protected.\n\nActions need audit trails.\n\nAI systems can misunderstand instructions.\n\nSo an agent-ready architecture requires more than endpoints.\n\nA capability may need to describe:\n\n- what it does,\n- what information it requires,\n- who is allowed to execute it,\n- what business rules apply,\n- whether human approval is required,\n- what consequences the action has,\n- and how the action can be reversed or audited.\n\nFor example, rather than exposing an arbitrary endpoint, an application might define something conceptually similar to:\n\ndefineCapability({ name: \"refundOrder\", description: \"Refund an existing customer order\", input: refundSchema, permissions: [\"orders.refund\"], approval: { required: ({ amount }) => amount > 500 }, execute: async (input, context) => { return context.orders.refund(input) } })\n\nNow the capability is understandable not only by developers, but potentially by agents and other interfaces.\n\nThat is where I think some very interesting framework and platform work will emerge.\n\n## Does This Mean Less Demand for Frontend Developers?\n\nPotentially — particularly for one category of frontend work.\n\nA large amount of frontend development today consists of translating predetermined designs into screens:\n\nFigma → components → forms → API calls\n\nAI coding tools are already making that work faster.\n\nAgentic interfaces could apply pressure from the opposite direction by eliminating the need for some screens entirely.\n\nThat's an uncomfortable possibility, but an important one to discuss.\n\nIt doesn't mean frontend engineering disappears.\n\nRich human experiences still matter enormously.\n\nEntertainment, creative software, gaming, visualization, product configuration, analytics, design tools and immersive commerce aren't naturally replaced by a conversation.\n\nBut the value of frontend engineering may move upward.\n\nInstead of specializing primarily in implementing screens, engineers may increasingly need to understand:\n\ncustomer problem → product → UX → business capabilities → APIs → AI → security → architecture → UI\n\nThe valuable engineer becomes someone who can translate business problems into digital systems, rather than someone defined primarily by a particular rendering library.\n\n## The Browser May Become Infrastructure\n\nThis also raises an interesting question about browsers.\n\nIf I can research, purchase, book, communicate and perform transactions through an AI assistant, why would I consciously open a browser for many everyday tasks?\n\nPerhaps increasingly, I won't.\n\nBut that doesn't necessarily mean browser technology disappears.\n\nHTML, CSS, JavaScript, WebAssembly and browser rendering engines could remain fundamental infrastructure.\n\nAI applications themselves may use web technologies to render temporary interactive experiences.\n\nIn that sense, browsers could become somewhat like operating-system kernels.\n\nExtremely important technically.\n\nMuch less visible to the user.\n\nThe browser as a destination could decline while the web as an application platform remains enormously important.\n\n## Companies May Need to Rethink What Their Digital Product Actually Is\n\nFor years, companies have asked:\n\n> Do we need a website?\n\nThen:\n\n> Do we need a mobile app?\n\nThen:\n\n> Do we need an AI chatbot?\n\nI think the more interesting question is becoming:\n\n> What capabilities should our customers — or their agents — be able to access digitally?\n\nThat's a fundamentally different product question.\n\nInstead of starting with screens, start with the business.\n\nWhat can customers do?\n\nWhat information can they access?\n\nWhat decisions can the system make?\n\nWhat transactions can be completed?\n\nWhich actions require humans?\n\nWhich capabilities could safely be exposed to an authorized agent?\n\nOnce those capabilities exist, the interface becomes more flexible.\n\nIt might be your website.\n\nIt might be your mobile app.\n\nIt might be ChatGPT.\n\nIt might be a voice assistant.\n\nIt might be something we haven't built yet.\n\n## The Bigger Shift\n\nI don't think the future is simply:\n\n“AI replaces websites.”\n\nNor do I think it is:\n\n“AI replaces mobile apps.”\n\nThe more interesting possibility is that AI breaks an assumption we've had since the beginning of consumer software:\n\n> Every company needs to own the interface through which customers interact with its services.\n\nIn an agent-driven world, companies may increasingly own the capabilities, data, business rules, trust and specialized experiences.\n\nAgents may own much more of the interaction.\n\nAnd UI could increasingly become something generated or presented when needed rather than a destination users must navigate to.\n\nIf that happens, the fundamental unit of digital-product development may gradually shift:\n\nfrom pages to capabilities,\n\nfrom navigation to intent,\n\nand from applications people must learn to software that learns how to help people accomplish something.\n\nFor product engineers, frontend developers and businesses building digital experiences today, that is a shift worth thinking about now.",
+  "arabicStatus": "pending",
+  "englishStatus": "mirrored",
+  "seo": {
+    "title": {
+      "ar": "ماذا يحدث للمواقع وتطبيقات الهاتف عندما يصبح AI هو الواجهة؟",
+      "en": "What Happens to Websites and Mobile Apps When AI Becomes the Interface?"
+    },
+    "description": {
+      "ar": "لماذا تحتاج المنتجات إلى بيانات منظمة وواجهات قابلة للتنفيذ عندما يصبح الوكيل هو نقطة البداية.",
+      "en": "Customers download the application, learn its navigation, search through its content, complete forms, and eventually perform whatever action they came for."
+    },
+    "keywords": {
+      "ar": [
+        "هندسة المنتج",
+        "ماذا يحدث للمواقع وتطبيقات الهاتف عندما يصبح AI هو الواجهة؟",
+        "ذكاء اصطناعي",
+        "هندسة برمجيات",
+        "هندسة المنتجات",
+        "التحول الرقمي",
+        "حبيب محمدوف",
+        "Pixel and Code"
+      ],
+      "en": [
+        "Product engineering",
+        "What Happens to Websites and Mobile Apps When AI Becomes the Interface?",
+        "AI engineering",
+        "software engineering",
+        "product engineering",
+        "digital transformation",
+        "Habib Mammadov",
+        "Pixel & Code"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "ماذا يحدث للمواقع وتطبيقات الهاتف عندما يصبح AI هو الواجهة؟",
+      "en": "What Happens to Websites and Mobile Apps When AI Becomes the Interface?"
+    },
+    "aiSummary": {
+      "ar": "لماذا تحتاج المنتجات إلى بيانات منظمة وواجهات قابلة للتنفيذ عندما يصبح الوكيل هو نقطة البداية.",
+      "en": "Customers download the application, learn its navigation, search through its content, complete forms, and eventually perform whatever action they came for."
+    },
+    "socialTitle": {
+      "ar": "ماذا يحدث للمواقع وتطبيقات الهاتف عندما يصبح AI هو الواجهة؟",
+      "en": "What Happens to Websites and Mobile Apps When AI Becomes the Interface?"
+    },
+    "socialDescription": {
+      "ar": "لماذا تحتاج المنتجات إلى بيانات منظمة وواجهات قابلة للتنفيذ عندما يصبح الوكيل هو نقطة البداية.",
+      "en": "Customers download the application, learn its navigation, search through its content, complete forms, and eventually perform whatever action they came for."
+    },
+    "socialImage": "/articles/linkedin-09.jpg",
+    "socialImageAlt": {
+      "ar": "ماذا يحدث للمواقع وتطبيقات الهاتف عندما يصبح AI هو الواجهة؟",
+      "en": "What Happens to Websites and Mobile Apps When AI Becomes the Interface?"
+    },
+    "canonicalPath": "/articles/what-happens-to-websites-and-mobile-apps-when-ai-becomes-the-interface",
+    "noIndex": false,
+    "schemaType": "Article",
+    "changeFrequency": "monthly",
+    "priority": 0.7
+  }
+}

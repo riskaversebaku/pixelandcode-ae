@@ -1,29 +1,31 @@
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { Icon } from "@/components/icons";
+import { JsonLd } from "@/components/json-ld";
 import { PageIntro } from "@/components/page-intro";
-import { services } from "@/data/site-content";
+import { cmsPages } from "@/data/cms-pages";
+import { cmsServices as services } from "@/data/cms-services";
 import { localizedPath, type Locale } from "@/lib/i18n";
+import {
+  getPageStructuredData,
+  getServiceListSchema,
+} from "@/lib/structured-data";
 
 export function ServicesPage({ locale }: { locale: Locale }) {
-  const isAr = locale === "ar";
+  const content = cmsPages.services;
 
   return (
     <>
+      <JsonLd
+        data={[
+          ...getPageStructuredData(content.seo, locale),
+          getServiceListSchema(locale),
+        ]}
+      />
       <PageIntro
-        eyebrow={isAr ? "الخدمات" : "Services"}
-        title={
-          isAr ? (
-            <>هندسة برمجيات مرتبطة <span>بالنتيجة.</span></>
-          ) : (
-            <>Software engineering tied to <span>the outcome.</span></>
-          )
-        }
-        copy={
-          isAr
-            ? "نغطي المسار الكامل من تحديد المشكلة وهندسة الحل إلى البناء والتكامل والاختبار والإطلاق. كل خدمة تقودها خبرة مباشرة، لا طبقات إدارة."
-            : "We cover the path from problem definition and solution architecture through implementation, integration, testing and launch. Every service is senior-led."
-        }
+        eyebrow={content.intro.eyebrow[locale]}
+        title={<>{content.intro.title[locale]} <span>{content.intro.titleAccent[locale]}</span></>}
+        copy={content.intro.copy[locale]}
       />
       <section className="page-section light-page-section">
         <div className="shell">
@@ -48,23 +50,19 @@ export function ServicesPage({ locale }: { locale: Locale }) {
           </div>
           <div className="button-group" style={{ marginTop: 50, display: "flex", gap: 12, flexWrap: "wrap" }}>
             <Link className="button button-primary" href={localizedPath(locale, "/contact")}>
-              {isAr ? "ناقش مشروعك" : "Discuss a project"}<Icon name="arrow" />
+              {content.ctaLabel[locale]}<Icon name="arrow" />
             </Link>
           </div>
         </div>
       </section>
       <section className="border-y border-line bg-canvas py-16 sm:py-20">
         <div className="mx-auto w-[min(1200px,calc(100%-40px))]">
-          <p className="text-[10px] uppercase tracking-[.15em] text-accent">{isAr ? "خبرات متخصصة" : "Specialist expertise"}</p>
-          <h2 className="mt-4 max-w-3xl text-3xl font-semibold text-ink">{isAr ? "استكشف مجالات الهندسة الرئيسية بالتفصيل." : "Explore our core engineering disciplines in detail."}</h2>
+          <p className="text-[10px] uppercase tracking-[.15em] text-accent">{content.expertise.eyebrow[locale]}</p>
+          <h2 className="mt-4 max-w-3xl text-3xl font-semibold text-ink">{content.expertise.title[locale]}</h2>
           <div className="mt-8 grid gap-3 md:grid-cols-3">
-            {[
-              ["/ai-engineering", isAr ? "هندسة الذكاء الاصطناعي" : "AI Engineering"],
-              ["/software-development", isAr ? "تطوير البرمجيات" : "Software Development"],
-              ["/enterprise-engineering", isAr ? "هندسة المؤسسات" : "Enterprise Engineering"],
-            ].map(([href, label]) => (
-              <Link key={href} href={localizedPath(locale, href)} className="flex min-h-20 items-center justify-between rounded-lg border border-line bg-raised px-5 text-sm font-semibold text-ink hover:border-accent hover:text-accent">
-                {label}<Icon name="arrow" />
+            {content.expertise.disciplines.map((discipline) => (
+              <Link key={discipline.href} href={localizedPath(locale, discipline.href)} className="flex min-h-20 items-center justify-between rounded-lg border border-line bg-raised px-5 text-sm font-semibold text-ink hover:border-accent hover:text-accent">
+                {discipline.label[locale]}<Icon name="arrow" />
               </Link>
             ))}
           </div>

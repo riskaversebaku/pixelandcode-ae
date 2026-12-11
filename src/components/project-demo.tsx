@@ -11,6 +11,7 @@ import {
   type ReactNode,
 } from "react";
 import type { DemoKey } from "@/data/site-content";
+import { cmsSettings } from "@/lib/cms-settings";
 import type { Locale } from "@/lib/i18n";
 
 const demos: Record<DemoKey, ComponentType<{ locale: Locale }>> = {
@@ -43,12 +44,13 @@ class DemoErrorBoundary extends Component<{ locale: Locale; onRetry: () => void;
 
   render() {
     if (!this.state.failed) return this.props.children;
+    const labels = cmsSettings.listingLabels;
     return (
       <div role="alert" className="rounded-xl border border-[#ff9f5a]/60 bg-surface p-6 text-ink">
-        <p className="font-semibold">{this.props.locale === "ar" ? "تعذر تحميل المعاينة التفاعلية." : "The interactive preview could not load."}</p>
-        <p className="mt-2 text-sm text-muted">{this.props.locale === "ar" ? "يبقى وصف المشروع والصور متاحاً. يمكنك إعادة المحاولة." : "The project description and imagery remain available. You can retry."}</p>
+        <p className="font-semibold">{labels.previewError[this.props.locale]}</p>
+        <p className="mt-2 text-sm text-muted">{labels.previewErrorCopy[this.props.locale]}</p>
         <button type="button" onClick={() => { this.setState({ failed: false }); this.props.onRetry(); }} className="mt-4 min-h-11 rounded-lg bg-accent px-4 text-sm font-semibold text-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
-          {this.props.locale === "ar" ? "إعادة المحاولة" : "Retry preview"}
+          {labels.retryPreview[this.props.locale]}
         </button>
       </div>
     );
@@ -58,6 +60,7 @@ class DemoErrorBoundary extends Component<{ locale: Locale; onRetry: () => void;
 export function ProjectDemo({ demoKey, locale }: { demoKey: DemoKey; locale: Locale }) {
   const Component = demos[demoKey];
   const [simulatedError, setSimulatedError] = useState(false);
+  const labels = cmsSettings.listingLabels;
 
   useEffect(() => {
     setSimulatedError(new URLSearchParams(window.location.search).get("demoError") === "1");
@@ -66,8 +69,8 @@ export function ProjectDemo({ demoKey, locale }: { demoKey: DemoKey; locale: Loc
   if (simulatedError) {
     return (
       <div role="alert" className="rounded-xl border border-[#ff9f5a]/60 bg-surface p-6 text-ink">
-        <p className="font-semibold">{locale === "ar" ? "تعذر تحميل وحدة المعاينة." : "The preview module could not load."}</p>
-        <p className="mt-2 text-sm text-muted">{locale === "ar" ? "بيانات المشروع والصور محفوظة. أزل معامل الخطأ أو أعد المحاولة." : "The project content and image are retained. Clear the test error or retry."}</p>
+        <p className="font-semibold">{labels.moduleError[locale]}</p>
+        <p className="mt-2 text-sm text-muted">{labels.moduleErrorCopy[locale]}</p>
         <button
           type="button"
           onClick={() => {
@@ -78,7 +81,7 @@ export function ProjectDemo({ demoKey, locale }: { demoKey: DemoKey; locale: Loc
           }}
           className="mt-4 min-h-11 rounded-lg bg-accent px-4 text-sm font-semibold text-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
         >
-          {locale === "ar" ? "إعادة المحاولة" : "Retry preview"}
+          {labels.retryPreview[locale]}
         </button>
       </div>
     );
@@ -86,7 +89,7 @@ export function ProjectDemo({ demoKey, locale }: { demoKey: DemoKey; locale: Loc
 
   return (
     <DemoErrorBoundary locale={locale} onRetry={() => window.location.reload()}>
-      <Suspense fallback={<div className="min-h-64 animate-pulse rounded-xl border border-line bg-surface" aria-label={locale === "ar" ? "جارٍ تحميل المعاينة" : "Loading preview"} />}>
+      <Suspense fallback={<div className="min-h-64 animate-pulse rounded-xl border border-line bg-surface" aria-label={labels.loadingPreview[locale]} />}>
         <Component locale={locale} />
       </Suspense>
     </DemoErrorBoundary>

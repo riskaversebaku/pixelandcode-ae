@@ -1,0 +1,512 @@
+{
+  "siteName": {
+    "ar": "Pixel & Code",
+    "en": "Pixel & Code"
+  },
+  "legalName": {
+    "ar": "PIXEL & CODE – FZCO",
+    "en": "PIXEL & CODE – FZCO"
+  },
+  "siteUrl": "https://pixelandcode.ae",
+  "email": "info@pixelandcode.ae",
+  "linkedinUrl": "https://www.linkedin.com/in/habib-mammadov-68654a3b/",
+  "githubUrl": "https://github.com/riskaversebaku",
+  "defaultLocale": "ar",
+  "defaultSeo": {
+    "title": {
+      "ar": "Pixel&Code — هندسة برمجيات وذكاء اصطناعي",
+      "en": "PIXEL & CODE | AI Engineering & Custom Software Development"
+    },
+    "description": {
+      "ar": "استوديو هندسة برمجيات دولي يبني وكلاء ذكاء اصطناعي ومنتجات رقمية وأنظمة مؤسسية موثوقة.",
+      "en": "PIXEL & CODE develops AI-powered applications, custom software, enterprise frontend solutions and intelligent automation for international businesses."
+    },
+    "keywords": {
+      "ar": [
+        "شركة تطوير برمجيات دبي",
+        "تطوير تطبيقات ذكاء اصطناعي",
+        "تطوير برمجيات مخصصة",
+        "هندسة برمجيات الإمارات",
+        "أتمتة الأعمال",
+        "برمجيات عقارية",
+        "تطوير React وNext.js"
+      ],
+      "en": [
+        "AI software development Dubai",
+        "custom software development UAE",
+        "enterprise software Dubai",
+        "AI agents UAE",
+        "business automation Dubai",
+        "real estate software UAE",
+        "React Next.js development"
+      ]
+    },
+    "aiSummary": {
+      "ar": "Pixel & Code شركة هندسة برمجيات مسجلة في دبي تبني وكلاء ذكاء اصطناعي وتطبيقات مخصصة ومنصات مؤسسية وتكاملات للشركات الدولية.",
+      "en": "Pixel & Code is a Dubai-registered software engineering company building AI agents, custom applications, enterprise platforms and integrations for international businesses."
+    },
+    "socialDescription": {
+      "ar": "نبني برمجيات ذكية وموثوقة للفرق الدولية.",
+      "en": "Engineering intelligent digital experiences from Dubai and Prague."
+    },
+    "socialImage": "/og-cover.png"
+  },
+  "searchProfile": {
+    "description": {
+      "ar": "شركة هندسة برمجيات وذكاء اصطناعي مقرها دبي، تبني منتجات رقمية وأنظمة مؤسسية وتطبيقات ذكاء اصطناعي.",
+      "en": "Dubai-based software engineering and AI company building digital products, enterprise systems and AI applications."
+    },
+    "founderJobTitle": {
+      "ar": "مؤسس ومهندس برمجيات وذكاء اصطناعي أول",
+      "en": "Founder and Senior Software and AI Engineer"
+    },
+    "primaryTopics": {
+      "ar": [
+        "هندسة الذكاء الاصطناعي",
+        "وكلاء AI",
+        "تطوير البرمجيات",
+        "هندسة الواجهات المؤسسية",
+        "أتمتة الأعمال",
+        "البرمجيات العقارية"
+      ],
+      "en": [
+        "AI engineering",
+        "AI agents",
+        "custom software development",
+        "enterprise frontend engineering",
+        "business automation",
+        "real estate software"
+      ]
+    },
+    "keywords": {
+      "ar": [
+        "Pixel and Code",
+        "شركة برمجيات دبي",
+        "تطوير ذكاء اصطناعي الإمارات",
+        "تطوير برمجيات مخصصة",
+        "وكلاء ذكاء اصطناعي",
+        "حلول برمجية للعقارات"
+      ],
+      "en": [
+        "Pixel & Code",
+        "AI software company Dubai",
+        "custom software UAE",
+        "AI agents Dubai",
+        "enterprise software development",
+        "real estate software"
+      ]
+    },
+    "brandAliases": [
+      "Pixel & Code",
+      "Pixel and Code",
+      "PIXEL & CODE"
+    ],
+    "serviceAreas": [
+      "United Arab Emirates",
+      "Dubai",
+      "Prague",
+      "Europe",
+      "Worldwide"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/habib-mammadov-68654a3b/",
+      "https://github.com/riskaversebaku"
+    ],
+    "aiCrawlers": [
+      "GPTBot",
+      "OAI-SearchBot",
+      "ChatGPT-User",
+      "ClaudeBot",
+      "Claude-SearchBot",
+      "PerplexityBot",
+      "Google-Extended",
+      "CCBot",
+      "Applebot-Extended",
+      "Amazonbot"
+    ],
+    "founderName": "Habib Mammadov",
+    "logo": "/brand/pixelandcode-logo.svg"
+  },
+  "interfaceCopy": {
+    "ar": {
+      "nav": {
+        "home": "الرئيسية",
+        "services": "الخدمات",
+        "portfolio": "الأعمال",
+        "articles": "المقالات",
+        "about": "من نحن",
+        "contact": "تواصل معنا"
+      },
+      "cta": {
+        "discuss": "ناقش مشروعك",
+        "work": "استعرض أعمالنا",
+        "read": "اقرأ المقال",
+        "allProjects": "كل الأعمال",
+        "allArticles": "كل المقالات",
+        "visitProfile": "زيارة LinkedIn",
+        "viewRepository": "عرض المشروع",
+        "contact": "لنتحدث"
+      },
+      "common": {
+        "back": "العودة",
+        "selectedWork": "أعمال مختارة",
+        "services": "الخدمات",
+        "articles": "المقالات",
+        "portfolio": "الأعمال",
+        "openSource": "مشاريع مفتوحة المصدر",
+        "featured": "مشروع مميز",
+        "readTime": "دقيقة قراءة",
+        "published": "نُشر في",
+        "originalArticle": "مقال منشور في LinkedIn",
+        "notFound": "الصفحة غير موجودة",
+        "languageShort": "EN",
+        "homeLabel": "الصفحة الرئيسية Pixel & Code",
+        "capabilitiesLabel": "قدرات Pixel&Code"
+      },
+      "menu": {
+        "open": "القائمة",
+        "close": "إغلاق",
+        "navigation": "التنقل",
+        "siteNavigation": "قائمة الموقع",
+        "contactPrompt": "لديك فكرة أو نظام يحتاج إلى إعادة تصميم؟ لنبدأ من المشكلة."
+      },
+      "footer": {
+        "line": "هندسة برمجيات دولية من دبي إلى العالم.",
+        "company": "الشركة",
+        "social": "تابعنا",
+        "rights": "جميع الحقوق محفوظة.",
+        "built": "هندسة وإطلاق بواسطة Pixel&Code",
+        "location": "دبي، الإمارات العربية المتحدة",
+        "global": "نعمل مع فرق حول العالم",
+        "emailLabel": "البريد الإلكتروني ↗",
+        "language": "English"
+      }
+    },
+    "en": {
+      "nav": {
+        "home": "Home",
+        "services": "Services",
+        "portfolio": "Work",
+        "articles": "Articles",
+        "about": "About",
+        "contact": "Contact"
+      },
+      "cta": {
+        "discuss": "Discuss a project",
+        "work": "Explore our work",
+        "read": "Read article",
+        "allProjects": "All projects",
+        "allArticles": "All articles",
+        "visitProfile": "Visit LinkedIn",
+        "viewRepository": "View repository",
+        "contact": "Start a conversation"
+      },
+      "common": {
+        "back": "Back",
+        "selectedWork": "Selected work",
+        "services": "Services",
+        "articles": "Articles",
+        "portfolio": "Work",
+        "openSource": "Open source",
+        "featured": "Featured project",
+        "readTime": "min read",
+        "published": "Published",
+        "originalArticle": "Originally published on LinkedIn",
+        "notFound": "Page not found",
+        "languageShort": "العربية",
+        "homeLabel": "Pixel & Code home",
+        "capabilitiesLabel": "Pixel&Code capabilities"
+      },
+      "menu": {
+        "open": "Menu",
+        "close": "Close",
+        "navigation": "Navigation",
+        "siteNavigation": "Site navigation",
+        "contactPrompt": "Have an idea or a system that needs rethinking? Let’s start with the problem."
+      },
+      "footer": {
+        "line": "International software engineering, designed in the UAE and delivered globally.",
+        "company": "Company",
+        "social": "Connect",
+        "rights": "All rights reserved.",
+        "built": "Engineered and launched by Pixel&Code",
+        "location": "Dubai, United Arab Emirates",
+        "global": "Working with teams worldwide",
+        "emailLabel": "Email ↗",
+        "language": "العربية"
+      }
+    }
+  },
+  "ctaBand": {
+    "eyebrow": {
+      "ar": "بداية واضحة",
+      "en": "A clear first step"
+    },
+    "titleStart": {
+      "ar": "حوّل الفكرة القادمة",
+      "en": "Turn the next idea"
+    },
+    "titleConnector": {
+      "ar": "إلى",
+      "en": "into a"
+    },
+    "titleAccent": {
+      "ar": "خطة عملية.",
+      "en": "practical plan."
+    },
+    "copy": {
+      "ar": "شاركنا المشكلة التشغيلية، النظام الحالي، والنتيجة التي تريدها. سنعود إليك بالأسئلة المناسبة والخطوة التالية.",
+      "en": "Share the business problem, your current stack and the outcome that matters. We will respond with the right questions and a sensible next step."
+    },
+    "buttonLabel": {
+      "ar": "ابدأ المحادثة",
+      "en": "Start a conversation"
+    }
+  },
+  "selectedWork": {
+    "eyebrow": {
+      "ar": "أعمال مختارة",
+      "en": "Selected work"
+    },
+    "title": {
+      "ar": "منتجات مبنية للاستخدام الحقيقي.",
+      "en": "Products built for real use."
+    },
+    "copy": {
+      "ar": "دراسات مختارة تعرض المشكلة، والهندسة، ودور الذكاء الاصطناعي بوضوح—من دون صور زخرفية أو ادعاءات غير دقيقة.",
+      "en": "Selected engagements showing the problem, engineering stack and role of AI clearly—without decorative imagery or inflated claims."
+    },
+    "liveSystem": {
+      "ar": "فتح النظام المباشر",
+      "en": "Open live system"
+    },
+    "technology": {
+      "ar": "التقنيات",
+      "en": "Technology"
+    },
+    "aiIntegration": {
+      "ar": "تكامل الذكاء الاصطناعي",
+      "en": "AI integration"
+    },
+    "noAi": {
+      "ar": "ليس جزءاً من نطاق المشروع.",
+      "en": "Not part of this project scope."
+    }
+  },
+  "projectDetail": {
+    "back": {
+      "ar": "كل الأعمال",
+      "en": "All projects"
+    },
+    "attribution": {
+      "ar": "النسبة",
+      "en": "Attribution"
+    },
+    "client": {
+      "ar": "العميل أو المنتج",
+      "en": "Client or product"
+    },
+    "contribution": {
+      "ar": "المساهمة",
+      "en": "Contribution"
+    },
+    "tryHere": {
+      "ar": "جرّبه هنا",
+      "en": "Try it here"
+    },
+    "productScope": {
+      "ar": "نطاق المنتج",
+      "en": "Product scope"
+    },
+    "aiIntegration": {
+      "ar": "تكامل الذكاء الاصطناعي",
+      "en": "AI integration"
+    },
+    "publicDestination": {
+      "ar": "المكان العام",
+      "en": "Public destination"
+    },
+    "viewRepository": {
+      "ar": "عرض المستودع",
+      "en": "View repository"
+    },
+    "noPublicLinkDemo": {
+      "ar": "لا يتوفر رابط عام مؤكد؛ تتوفر معاينة محلية.",
+      "en": "No verified public link; an interactive local preview is available."
+    },
+    "noPublicLink": {
+      "ar": "لا يتوفر رابط عام مؤكد.",
+      "en": "No verified public link is available."
+    },
+    "caseStudy": {
+      "ar": "دراسة الحالة",
+      "en": "Case study"
+    },
+    "context": {
+      "ar": "السياق",
+      "en": "Context"
+    },
+    "challenge": {
+      "ar": "التحدي",
+      "en": "Challenge"
+    },
+    "solution": {
+      "ar": "الحل",
+      "en": "Solution"
+    },
+    "architecture": {
+      "ar": "بنية المنظومة",
+      "en": "System architecture"
+    },
+    "architectureTitle": {
+      "ar": "أربع طبقات تعمل كمنتج واحد",
+      "en": "Four layers working as one product"
+    },
+    "interactivePreview": {
+      "ar": "معاينة تفاعلية",
+      "en": "Interactive preview"
+    },
+    "tryCoreTask": {
+      "ar": "جرّب الخطوة الأساسية",
+      "en": "Try the core task"
+    },
+    "noVerifiedLinkDemo": {
+      "ar": "لم يُقدّم رابط عام مؤكد · تتوفر معاينة تفاعلية",
+      "en": "No verified public link supplied · interactive preview available"
+    },
+    "contributionScope": {
+      "ar": "نطاق المساهمة",
+      "en": "Contribution scope"
+    },
+    "technology": {
+      "ar": "التقنيات",
+      "en": "Technology"
+    },
+    "whatBuilt": {
+      "ar": "ما بُني ولماذا",
+      "en": "What was built and why"
+    }
+  },
+  "articleDetail": {
+    "back": {
+      "ar": "كل المقالات",
+      "en": "All articles"
+    },
+    "mirrorNote": {
+      "ar": "هذه نسخة مرآة للمقال المنشور على LinkedIn. النص الكامل محفوظ بلغته الأصلية الإنجليزية.",
+      "en": "This page mirrors the article published on LinkedIn. Use the original post for reactions and comments."
+    },
+    "languageNote": {
+      "ar": "المقالة منشورة باللغة الإنجليزية في الأصل. أضفنا عنواناً وملخصاً عربياً لتسهيل الوصول إليها.",
+      "en": "The article was originally published in English."
+    },
+    "follow": {
+      "ar": "تابع حبيب على LinkedIn",
+      "en": "Follow Habib on LinkedIn"
+    }
+  },
+  "listingLabels": {
+    "tryDemo": {
+      "ar": "جرّب المعاينة",
+      "en": "Try the demo"
+    },
+    "allWork": {
+      "ar": "كل الأعمال",
+      "en": "All work"
+    },
+    "caseStudies": {
+      "ar": "دراسات الحالة",
+      "en": "Case studies"
+    },
+    "visitLiveSite": {
+      "ar": "زيارة الموقع المباشر",
+      "en": "Visit live site"
+    },
+    "featuredBooking": {
+      "ar": "تجربة حجز مميزة",
+      "en": "Featured booking experience"
+    },
+    "featuredBookingCopy": {
+      "ar": "جرّب العثور على موعد متاح واختيار الحجز دون مغادرة الصفحة.",
+      "en": "Find an available slot and preview a reservation without leaving this page."
+    },
+    "tryBooking": {
+      "ar": "جرّب حجز موعد",
+      "en": "Try booking a slot"
+    },
+    "projectDetails": {
+      "ar": "تفاصيل المشروع",
+      "en": "Project details"
+    },
+    "closePreview": {
+      "ar": "إغلاق المعاينة",
+      "en": "Close preview"
+    },
+    "filterWork": {
+      "ar": "تصفية الأعمال",
+      "en": "Filter work"
+    },
+    "projects": {
+      "ar": "مشاريع",
+      "en": "projects"
+    },
+    "viewFullImage": {
+      "ar": "عرض الصورة بالحجم الكامل",
+      "en": "View full-size image"
+    },
+    "viewFullSize": {
+      "ar": "عرض بالحجم الكامل ↗",
+      "en": "View full size ↗"
+    },
+    "previewError": {
+      "ar": "تعذر تحميل المعاينة التفاعلية.",
+      "en": "The interactive preview could not load."
+    },
+    "previewErrorCopy": {
+      "ar": "يبقى وصف المشروع والصور متاحاً. يمكنك إعادة المحاولة.",
+      "en": "The project description and imagery remain available. You can retry."
+    },
+    "retryPreview": {
+      "ar": "إعادة المحاولة",
+      "en": "Retry preview"
+    },
+    "moduleError": {
+      "ar": "تعذر تحميل وحدة المعاينة.",
+      "en": "The preview module could not load."
+    },
+    "moduleErrorCopy": {
+      "ar": "بيانات المشروع والصور محفوظة. أزل معامل الخطأ أو أعد المحاولة.",
+      "en": "The project content and image are retained. Clear the test error or retry."
+    },
+    "loadingPreview": {
+      "ar": "جارٍ تحميل المعاينة",
+      "en": "Loading preview"
+    }
+  },
+  "mediaLabels": {
+    "production": {
+      "ar": "واجهة إنتاجية",
+      "en": "Production interface"
+    },
+    "reference": {
+      "ar": "مرجع واجهة عامة",
+      "en": "Public interface reference"
+    },
+    "concept": {
+      "ar": "تصور منتج",
+      "en": "Product concept"
+    },
+    "contribution": {
+      "ar": "عمل ضمن المشروع",
+      "en": "Project contribution"
+    },
+    "preview": {
+      "ar": "معاينة محلية تفاعلية",
+      "en": "Interactive local preview"
+    }
+  },
+  "analytics": {
+    "gaMeasurementId": "G-MPT9SEK5T1",
+    "gtmContainerId": "GTM-W3H5B55R"
+  }
+}

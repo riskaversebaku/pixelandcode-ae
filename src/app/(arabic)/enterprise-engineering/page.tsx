@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { CapabilityPage, capabilityContent } from "@/components/capability-page";
+import { CapabilityPage } from "@/components/capability-page";
+import { cmsPages } from "@/data/cms-pages";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "هندسة واجهات المؤسسات",
-  description: "هندسة وتحديث React وNext.js وTypeScript وأنظمة التصميم والأداء والوصول والاختبار.",
-  alternates: { canonical: "/enterprise-engineering", languages: { ar: "/enterprise-engineering", en: "/en/enterprise-engineering" } },
-};
+export const metadata: Metadata = buildPageMetadata(
+  cmsPages.enterpriseEngineering.seo,
+  "ar",
+);
 
 export default function Page() {
-  return <CapabilityPage locale="ar" content={capabilityContent.enterprise} />;
+  return <CapabilityPage locale="ar" content={cmsPages.enterpriseEngineering} />;
 }

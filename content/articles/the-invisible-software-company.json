@@ -1,0 +1,82 @@
+{
+  "slug": "the-invisible-software-company",
+  "title": {
+    "ar": "شركة البرمجيات غير المرئية",
+    "en": "The Invisible Software Company"
+  },
+  "excerpt": {
+    "ar": "لماذا قد يكون قادة السوق القادمون شركات لا يدرك عملاؤها أنهم يستخدمون منتجاتها؟",
+    "en": "Yet behind that single purchase, there is a good chance companies like Stripe, Cloudflare, Okta, Twilio, Algolia or Avalara were involved."
+  },
+  "category": {
+    "ar": "استراتيجية المنتج",
+    "en": "Product strategy"
+  },
+  "tone": "green",
+  "sourceUrl": "https://www.linkedin.com/pulse/invisible-software-company-habib-mammadov-g7nsf",
+  "publishedAt": "2026-10-06T23:35:07.000+00:00",
+  "readingMinutes": 4,
+  "coverUrl": "https://media.licdn.com/dms/image/v2/D4D12AQGH2wajScO-rg/article-cover_image-shrink_720_1280/B4DaETjz2XHsAU-/0/1791329521955?e=2147483647&v=beta&t=EeO1b6Nli4lGrztsyl-k8oRJczCylAeV2h2PTkoHluw",
+  "localCover": "/articles/linkedin-06.jpg",
+  "bodyEn": "## Why the next generation of market leaders may be the companies customers never realize they’re using.\n\nFor decades, software companies competed for attention.\n\nFirst, it was about having the best website.\n\nThen the best mobile app.\n\nThen the best customer experience.\n\nThe assumption was simple:\n\nIf customers aren’t using your interface, you’re losing.\n\nI’m starting to think that assumption is becoming outdated.\n\nSome of the world’s most successful software companies are proving something very different.\n\nThe future belongs to companies whose technology is everywhere—even if their brand is nowhere.\n\n## Think about the last thing you bought online.\n\nImagine you ordered a pair of running shoes.\n\nYou probably remember:\n\n- the retailer\n- the product\n- the delivery date\n\nBut do you remember:\n\n- who processed the payment?\n- who verified your identity?\n- who calculated the taxes?\n- who searched the product catalogue?\n- who protected the website from bots?\n- who delivered the authentication code?\n\nProbably not.\n\nYet behind that single purchase, there is a good chance companies like Stripe, Cloudflare, Okta, Twilio, Algolia or Avalara were involved.\n\nYou never opened their websites.\n\nYou never installed their mobile apps.\n\nYou never consciously became their customer.\n\nYet they created part of your experience.\n\n## The interface is no longer the product\n\nThis is the shift I find fascinating.\n\nCompanies like Stripe didn’t win because they built a prettier dashboard.\n\nThey won because they became part of millions of other products.\n\nDevelopers integrate Stripe.\n\nCustomers never think about Stripe.\n\nBusinesses depend on Stripe every day.\n\nCloudflare followed a similar path.\n\nMost internet users have never visited Cloudflare’s website.\n\nYet billions of requests pass through its infrastructure every day.\n\nThe same is true for Twilio.\n\nMillions of people receive SMS verification codes every day without realizing another company is powering that interaction.\n\nThese businesses don’t compete for screen time.\n\nThey compete to become essential capabilities inside someone else’s product.\n\n## AI is accelerating this transformation\n\nThis trend existed long before AI.\n\nBut AI makes it much more important.\n\nImagine an AI assistant booking a hotel.\n\nIt doesn’t care about beautiful navigation menus.\n\nIt needs:\n\n- availability\n- pricing\n- room policies\n- payment\n- confirmation\n\nOr imagine an AI helping someone buy insurance.\n\nAgain, it doesn’t need your homepage.\n\nIt needs structured business capabilities.\n\nAs AI becomes another consumer of digital services, companies may increasingly compete on what their systems can do, not just what their interfaces look like.\n\n## The next software strategy\n\nTraditionally, companies asked:\n\nHow do we bring customers into our application?\n\nI think a more important question is emerging:\n\nHow do we make our capabilities available wherever customers already are?\n\nThat might mean:\n\n- another company’s platform\n- an enterprise workflow\n- a partner ecosystem\n- a marketplace\n- an AI assistant\n- or a product that hasn’t been invented yet.\n\nThe destination becomes less important.\n\nThe capability becomes more valuable.\n\n## What this means for digital product teams\n\nIf I were starting a software company today, one of the first questions I’d ask wouldn’t be:\n\nWhat should our application look like?\n\nI’d ask:\n\nWhat capability could thousands of other businesses build on?\n\nPayments.\n\nIdentity.\n\nScheduling.\n\nFraud detection.\n\nInventory.\n\nPricing.\n\nRecommendations.\n\nDocument verification.\n\nCompliance.\n\nNotifications.\n\nThe strongest digital products may increasingly be the ones customers never directly use.\n\n## This changes software engineering too\n\nAs engineers, we’ve traditionally focused on applications.\n\nPages.\n\nNavigation.\n\nForms.\n\nDashboards.\n\nResponsive layouts.\n\nThose things still matter.\n\nBut I think the center of gravity is shifting.\n\nWe’re increasingly designing:\n\n- capabilities\n- APIs\n- integrations\n- workflows\n- event-driven systems\n- permissions\n- observability\n- security\n- developer experience\n\nBecause the consumer of your software may not always be a person.\n\nSometimes it’s another product.\n\nSometimes it’s another company.\n\nIncreasingly, it may be an AI agent acting on behalf of a user.\n\n## My takeaway\n\nThe companies that define the next decade of software may not own the most popular websites.\n\nThey may not have the most downloaded mobile apps.\n\nThey may not even be household names.\n\nInstead, they’ll quietly become the infrastructure that thousands of other digital products depend on.\n\nInvisible.\n\nTrusted.\n\nEmbedded.\n\nEssential.\n\nPerhaps the biggest competitive advantage in software isn’t attracting attention anymore.\n\nIt’s becoming impossible to replace.\n\n## Sources\n\nStripe — About Stripe & Developer Platform https://stripe.com/about\n\nCloudflare — Connectivity Cloud https://www.cloudflare.com/connectivity-cloud/\n\nTwilio — Customer Engagement Platform https://www.twilio.com/\n\nOkta — Identity Cloud https://www.okta.com/\n\nAlgolia — AI Search & Discovery Platform https://www.algolia.com/\n\nAvalara — Tax Compliance Automation https://www.avalara.com/",
+  "arabicStatus": "pending",
+  "englishStatus": "mirrored",
+  "seo": {
+    "title": {
+      "ar": "شركة البرمجيات غير المرئية",
+      "en": "The Invisible Software Company"
+    },
+    "description": {
+      "ar": "لماذا قد يكون قادة السوق القادمون شركات لا يدرك عملاؤها أنهم يستخدمون منتجاتها؟",
+      "en": "Yet behind that single purchase, there is a good chance companies like Stripe, Cloudflare, Okta, Twilio, Algolia or Avalara were involved."
+    },
+    "keywords": {
+      "ar": [
+        "استراتيجية المنتج",
+        "شركة البرمجيات غير المرئية",
+        "ذكاء اصطناعي",
+        "هندسة برمجيات",
+        "هندسة المنتجات",
+        "التحول الرقمي",
+        "حبيب محمدوف",
+        "Pixel and Code"
+      ],
+      "en": [
+        "Product strategy",
+        "The Invisible Software Company",
+        "AI engineering",
+        "software engineering",
+        "product engineering",
+        "digital transformation",
+        "Habib Mammadov",
+        "Pixel & Code"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "شركة البرمجيات غير المرئية",
+      "en": "The Invisible Software Company"
+    },
+    "aiSummary": {
+      "ar": "لماذا قد يكون قادة السوق القادمون شركات لا يدرك عملاؤها أنهم يستخدمون منتجاتها؟",
+      "en": "Yet behind that single purchase, there is a good chance companies like Stripe, Cloudflare, Okta, Twilio, Algolia or Avalara were involved."
+    },
+    "socialTitle": {
+      "ar": "شركة البرمجيات غير المرئية",
+      "en": "The Invisible Software Company"
+    },
+    "socialDescription": {
+      "ar": "لماذا قد يكون قادة السوق القادمون شركات لا يدرك عملاؤها أنهم يستخدمون منتجاتها؟",
+      "en": "Yet behind that single purchase, there is a good chance companies like Stripe, Cloudflare, Okta, Twilio, Algolia or Avalara were involved."
+    },
+    "socialImage": "/articles/linkedin-06.jpg",
+    "socialImageAlt": {
+      "ar": "شركة البرمجيات غير المرئية",
+      "en": "The Invisible Software Company"
+    },
+    "canonicalPath": "/articles/the-invisible-software-company",
+    "noIndex": false,
+    "schemaType": "Article",
+    "changeFrequency": "monthly",
+    "priority": 0.7
+  }
+}

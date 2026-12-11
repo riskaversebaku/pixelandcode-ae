@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { CapabilityPage, capabilityContent } from "@/components/capability-page";
+import { CapabilityPage } from "@/components/capability-page";
+import { cmsPages } from "@/data/cms-pages";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Custom Software Development",
-  description: "Tailored enterprise applications, SaaS platforms, customer portals, internal tools, APIs and integrations.",
-  alternates: { canonical: "/en/software-development", languages: { ar: "/software-development", en: "/en/software-development" } },
-};
+export const metadata: Metadata = buildPageMetadata(
+  cmsPages.softwareDevelopment.seo,
+  "en",
+);
 
 export default function Page() {
-  return <CapabilityPage locale="en" content={capabilityContent.software} />;
+  return <CapabilityPage locale="en" content={cmsPages.softwareDevelopment} />;
 }

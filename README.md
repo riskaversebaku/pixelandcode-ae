@@ -24,12 +24,16 @@ when the source product supports safe embedding.
 
 ## Local development
 
+Node.js 22 or newer is required for TinaCMS.
+
 ```bash
 npm install
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
+The CMS is available at [http://localhost:3000/admin/index.html](http://localhost:3000/admin/index.html).
+Use `npm run dev:site` to run only the Next.js site.
 
 ## LinkedIn article mirror
 
@@ -78,3 +82,10 @@ checklist is in `docs/redesign-qa.md`.
 
 The production site is intended to be served by GitHub Pages with the custom
 domain `pixelandcode.ae`. The `public/CNAME` file is copied into every build.
+
+## CMS
+
+TinaCMS Cloud is integrated as the Git-backed editor for public pages, SEO,
+projects, LinkedIn articles, services and global site settings. The website
+reads its page copy and structured records from `content/`. See
+[docs/tinacms.md](docs/tinacms.md) for local setup and Tina Cloud configuration.

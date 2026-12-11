@@ -1,0 +1,114 @@
+{
+  "slug": "estate-intelligence",
+  "kind": "case-study",
+  "featured": false,
+  "demoKey": "property-portfolio",
+  "demoTask": {
+    "ar": "اختر عقاراً نموذجياً لعرض الإشغال والصيانة والتدفق النقدي.",
+    "en": "Select a sample property to inspect occupancy, maintenance and cash flow."
+  },
+  "year": "2026",
+  "category": {
+    "ar": "عقارات",
+    "en": "Real estate"
+  },
+  "client": "Investment product concept",
+  "title": {
+    "ar": "لوحة ذكاء للمحفظة العقارية",
+    "en": "Real Estate Portfolio Intelligence"
+  },
+  "summary": {
+    "ar": "تصور منتج يجمع أداء الإيجارات والإشغال والصيانة والتدفق النقدي في مساحة قرار واحدة.",
+    "en": "A product concept unifying rent, occupancy, maintenance and cash-flow signals into one decision workspace."
+  },
+  "description": {
+    "ar": "صُممت هذه الفكرة لمالكي ومستثمري العقارات الذين يحتاجون إلى مقارنة الأصول وفهم المخاطر بسرعة. تجمع الواجهة مؤشرات المحفظة، تنبيهات الإشغال، تكاليف الصيانة، وحركة التدفق النقدي ضمن تجربة واضحة قابلة للتوسع إلى منصة إدارة كاملة.",
+    "en": "Created for property owners and investors who need to compare assets and understand risk quickly. The interface combines portfolio indicators, occupancy alerts, maintenance costs and cash-flow movement in a clear experience designed to scale into a full management platform."
+  },
+  "seo": {
+    "title": {
+      "ar": "لوحة ذكاء للمحفظة العقارية",
+      "en": "Real Estate Portfolio Intelligence"
+    },
+    "description": {
+      "ar": "تصور منتج يجمع أداء الإيجارات والإشغال والصيانة والتدفق النقدي في مساحة قرار واحدة.",
+      "en": "A product concept unifying rent, occupancy, maintenance and cash-flow signals into one decision workspace."
+    },
+    "keywords": {
+      "ar": [
+        "لوحة ذكاء للمحفظة العقارية",
+        "عقارات",
+        "React",
+        "TypeScript",
+        "Data visualisation",
+        "Product design",
+        "برمجيات عقارية دبي",
+        "تقنية عقارية",
+        "PropertyTech"
+      ],
+      "en": [
+        "Real Estate Portfolio Intelligence",
+        "Real estate",
+        "React",
+        "TypeScript",
+        "Data visualisation",
+        "Product design",
+        "real estate software Dubai",
+        "PropTech UAE",
+        "property technology"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "لوحة ذكاء للمحفظة العقارية",
+      "en": "Real Estate Portfolio Intelligence"
+    },
+    "aiSummary": {
+      "ar": "تصور منتج يجمع أداء الإيجارات والإشغال والصيانة والتدفق النقدي في مساحة قرار واحدة.",
+      "en": "A product concept unifying rent, occupancy, maintenance and cash-flow signals into one decision workspace."
+    },
+    "socialTitle": {
+      "ar": "لوحة ذكاء للمحفظة العقارية",
+      "en": "Real Estate Portfolio Intelligence"
+    },
+    "socialDescription": {
+      "ar": "تصور منتج يجمع أداء الإيجارات والإشغال والصيانة والتدفق النقدي في مساحة قرار واحدة.",
+      "en": "A product concept unifying rent, occupancy, maintenance and cash-flow signals into one decision workspace."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "معاينة مؤشرات المحفظة العقارية",
+      "en": "Property portfolio metrics preview"
+    },
+    "canonicalPath": "/portfolio/estate-intelligence",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.65
+  },
+  "highlights": {
+    "ar": [
+      "مقارنة الأصول",
+      "إشغال وتجديدات",
+      "تدفق نقدي",
+      "تصميم متجاوب"
+    ],
+    "en": [
+      "Asset comparison",
+      "Occupancy and renewals",
+      "Cash-flow visibility",
+      "Responsive experience"
+    ]
+  },
+  "stack": [
+    "React",
+    "TypeScript",
+    "Data visualisation",
+    "Product design"
+  ],
+  "imageAlt": {
+    "ar": "معاينة مؤشرات المحفظة العقارية",
+    "en": "Property portfolio metrics preview"
+  },
+  "imageKind": "concept",
+  "visual": "estate-intelligence"
+}

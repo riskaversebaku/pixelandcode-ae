@@ -1,0 +1,158 @@
+{
+  "_template": "capability",
+  "pageKey": "enterprise-engineering",
+  "seo": {
+    "title": {
+      "ar": "هندسة واجهات المؤسسات",
+      "en": "Enterprise Frontend Engineering"
+    },
+    "description": {
+      "ar": "هندسة وتحديث React وNext.js وTypeScript وأنظمة التصميم والأداء والوصول والاختبار.",
+      "en": "React, Next.js and TypeScript architecture, modernization, design systems, performance, accessibility and testing."
+    },
+    "keywords": {
+      "ar": [
+        "هندسة واجهات مؤسسية",
+        "تطوير React للشركات",
+        "تطوير Next.js",
+        "TypeScript للمؤسسات",
+        "تحديث تطبيقات قديمة",
+        "نظام تصميم",
+        "أداء الواجهات",
+        "إمكانية الوصول",
+        "اختبارات واجهات"
+      ],
+      "en": [
+        "enterprise React development",
+        "enterprise frontend engineering",
+        "Next.js TypeScript development",
+        "frontend modernization",
+        "design system development",
+        "React performance optimization",
+        "web accessibility testing",
+        "enterprise UI architecture",
+        "frontend consulting Dubai"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "هندسة واجهات مؤسسية React",
+      "en": "enterprise React frontend engineering"
+    },
+    "aiSummary": {
+      "ar": "تساعد Pixel & Code الفرق في هندسة وتحديث تطبيقات React وNext.js وTypeScript وأنظمة التصميم والأداء والوصول والاختبارات.",
+      "en": "Pixel & Code helps teams architect and modernize React, Next.js and TypeScript applications, design systems, performance, accessibility and testing."
+    },
+    "socialTitle": {
+      "ar": "هندسة واجهات المؤسسات",
+      "en": "Enterprise Frontend Engineering"
+    },
+    "socialDescription": {
+      "ar": "هندسة وتحديث React وNext.js وTypeScript وأنظمة التصميم والأداء والوصول والاختبار.",
+      "en": "React, Next.js and TypeScript architecture, modernization, design systems, performance, accessibility and testing."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "هندسة واجهات المؤسسات — Pixel & Code",
+      "en": "Enterprise Frontend Engineering — Pixel & Code"
+    },
+    "canonicalPath": "/enterprise-engineering",
+    "noIndex": false,
+    "schemaType": "Service",
+    "changeFrequency": "monthly",
+    "priority": 0.9
+  },
+  "intro": {
+    "eyebrow": {
+      "ar": "هندسة واجهات المؤسسات",
+      "en": "Enterprise engineering"
+    },
+    "title": {
+      "ar": "هندسة واجهات على مستوى المؤسسات.",
+      "en": "Enterprise-grade frontend engineering."
+    },
+    "copy": {
+      "ar": "خبرة متخصصة في تطبيقات React وNext.js وTypeScript المعقدة، من الهندسة والتحديث إلى أنظمة التصميم والجودة.",
+      "en": "Specialist engineering for complex React, Next.js and TypeScript applications, from architecture and modernization to design systems and quality."
+    }
+  },
+  "capabilitiesSection": {
+    "eyebrow": {
+      "ar": "القدرات",
+      "en": "Capabilities"
+    },
+    "title": {
+      "ar": "عمق هندسي للواجهات المعقدة",
+      "en": "Engineering depth for complex interfaces"
+    }
+  },
+  "capabilities": [
+    {
+      "title": {
+        "ar": "الهندسة والتحديث",
+        "en": "Architecture and modernization"
+      },
+      "copy": {
+        "ar": "حدود وحدات واضحة وخطط انتقال عملية لتقليل التعقيد دون إيقاف التسليم.",
+        "en": "Clear module boundaries and practical migration plans that reduce complexity without stopping delivery."
+      }
+    },
+    {
+      "title": {
+        "ar": "المكونات وأنظمة التصميم",
+        "en": "Components and design systems"
+      },
+      "copy": {
+        "ar": "مكونات قابلة لإعادة الاستخدام وعقود واجهة متسقة وتوثيق يساعد الفرق على التوسع.",
+        "en": "Reusable components, consistent interface contracts and documentation that help teams scale."
+      }
+    },
+    {
+      "title": {
+        "ar": "البيانات والتكامل",
+        "en": "Data and integration"
+      },
+      "copy": {
+        "ar": "إدارة حالة وخادم، وتكامل REST، وتجارب تحميل وأخطاء واضحة.",
+        "en": "Client and server-state architecture, REST integration, and clear loading and error experiences."
+      }
+    },
+    {
+      "title": {
+        "ar": "الأداء والوصول والجودة",
+        "en": "Performance, accessibility and quality"
+      },
+      "copy": {
+        "ar": "قياس وتحسين الأداء والوصول والاستجابة مع اختبارات وأدوات تطوير آلية.",
+        "en": "Measured performance, accessibility and responsiveness backed by automated tests and developer tooling."
+      }
+    }
+  ],
+  "applicationsSection": {
+    "eyebrow": {
+      "ar": "الاستخدام العملي",
+      "en": "Practical application"
+    },
+    "title": {
+      "ar": "كيف ندعم الفرق",
+      "en": "How we support teams"
+    }
+  },
+  "applications": {
+    "ar": [
+      "مراجعة هندسة أو خطة تحديث",
+      "قدرة هندسية متخصصة ضمن فريق قائم",
+      "نظام تصميم أو مكتبة مكونات",
+      "تسليم ميزة أو مسار منتج محدد"
+    ],
+    "en": [
+      "Architecture review or modernization plan",
+      "Specialist engineering within an existing team",
+      "Design system or component platform",
+      "Delivery of a focused product capability"
+    ]
+  },
+  "note": {
+    "ar": "تمثل Pandora وNovartis خبرة مهنية للمؤسس في بيئات مؤسسية، ولا تُعرضان كعميلين مباشرين لـ PIXEL & CODE.",
+    "en": "Pandora and Novartis represent the founder's professional experience in enterprise environments and are not presented as direct PIXEL & CODE clients."
+  }
+}

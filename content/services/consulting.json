@@ -1,0 +1,58 @@
+{
+  "serviceId": "consulting",
+  "number": "06",
+  "icon": "quality",
+  "accent": "green",
+  "eyebrow": {
+    "ar": "هندسة مخصصة واستشارات",
+    "en": "Dedicated engineering and consulting"
+  },
+  "title": {
+    "ar": "خبرة هندسية حين يحتاجها فريقك",
+    "en": "Engineering expertise when you need it"
+  },
+  "description": {
+    "ar": "ندعم الفرق الحالية في الاكتشاف والتخطيط والهندسة والتجارب الأولية للذكاء الاصطناعي والتنفيذ المحدد، ضمن تعاون مرن يقوده مهندس أول.",
+    "en": "We support existing teams with discovery, planning, architecture, AI feasibility work and scoped delivery through flexible senior-led collaboration."
+  },
+  "deliverables": {
+    "ar": [
+      "اكتشاف وتخطيط تقني",
+      "دعم هندسي متخصص",
+      "إثباتات مفهوم",
+      "مشاريع محددة أو شراكات مستمرة"
+    ],
+    "en": [
+      "Technical discovery and planning",
+      "Specialist engineering capacity",
+      "Proofs of concept",
+      "Scoped projects or ongoing partnerships"
+    ]
+  },
+  "outcome": {
+    "ar": "أطلق بأدلة، لا بانتظار المفاجآت.",
+    "en": "Ship with evidence, not surprises."
+  },
+  "keywords": {
+    "ar": [
+      "خبرة هندسية حين يحتاجها فريقك",
+      "هندسة مخصصة واستشارات",
+      "اكتشاف وتخطيط تقني",
+      "دعم هندسي متخصص",
+      "إثباتات مفهوم",
+      "مشاريع محددة أو شراكات مستمرة",
+      "شركة تطوير برمجيات دبي",
+      "هندسة برمجيات الإمارات"
+    ],
+    "en": [
+      "Engineering expertise when you need it",
+      "Dedicated engineering and consulting",
+      "Technical discovery and planning",
+      "Specialist engineering capacity",
+      "Proofs of concept",
+      "Scoped projects or ongoing partnerships",
+      "software development Dubai",
+      "software engineering UAE"
+    ]
+  }
+}

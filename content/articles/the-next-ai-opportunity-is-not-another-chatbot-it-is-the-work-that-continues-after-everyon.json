@@ -1,0 +1,82 @@
+{
+  "slug": "the-next-ai-opportunity-is-not-another-chatbot-it-is-the-work-that-continues-after-everyon",
+  "title": {
+    "ar": "فرصة الذكاء الاصطناعي القادمة ليست روبوت محادثة آخر، بل العمل الذي يستمر بعد انتهاء اليوم",
+    "en": "The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off."
+  },
+  "excerpt": {
+    "ar": "كيف تبدأ وكلاء AI في استمرار العمل وتنفيذ المهام التشغيلية بصورة أكثر واقعية.",
+    "en": "OpenAI’s new Agents API is designed for long-running work that can continue for hours or days, use tools, work with files, coordinate sub-agents and save intermediate progress. OpenAI"
+  },
+  "category": {
+    "ar": "وكلاء AI",
+    "en": "AI agents"
+  },
+  "tone": "lime",
+  "sourceUrl": "https://www.linkedin.com/pulse/next-ai-opportunity-another-chatbot-work-continues-after-mammadov-hqlxf",
+  "publishedAt": "2026-09-29T07:31:54.000+00:00",
+  "readingMinutes": 3,
+  "coverUrl": "https://media.licdn.com/dms/image/v2/D4D12AQHkcKqxzO95zQ/article-cover_image-shrink_720_1280/B4DaDsE2z0JsAQ-/0/1790667096322?e=2147483647&v=beta&t=pxIdrWXhMJQSQuVU6KZ3p5v0V9vrlwcZTEyU6bm-E4o",
+  "localCover": "/articles/linkedin-07.jpg",
+  "bodyEn": "One shift in enterprise AI became much clearer this month:\n\nAI agents are starting to persist.\n\nOpenAI’s new Agents API is designed for long-running work that can continue for hours or days, use tools, work with files, coordinate sub-agents and save intermediate progress. OpenAI\n\nMicrosoft introduced Autopilot on September 25 as a persistent agent that continues working when the user is away. Its Cowork experience is already aimed at complete tasks such as RFP responses, customer briefings and financial-close packages rather than individual prompts. The Official Microsoft Blog\n\nAWS is moving in the same direction: Amazon Quick’s scheduled and monitoring agents keep running in the cloud even when the user’s laptop is closed. Amazon Web Services, Inc.\n\nThat may sound like an incremental AI improvement.\n\nI think it creates a very different category of digital product.\n\nMost business processes are not:\n\nAsk question → receive answer.\n\nThey look more like:\n\nStart work → gather information → wait → follow up → check another system → request approval → handle an exception → continue → finish.\n\nThink about a company responding to an RFP.\n\nToday someone may have to:\n\n→ collect requirements → find previous proposals → ask product teams for missing information → verify pricing → wait for legal review → chase unanswered questions → update the document → get management approval → submit before the deadline\n\nA persistent agent could potentially coordinate much of that process over several days while keeping humans responsible for the decisions that actually require judgment.\n\nThe digital product opportunity is therefore not simply:\n\n“Build an AI assistant.”\n\nIt could be:\n\nBuild a workflow product where AI can own parts of the process while the business retains control.\n\nThat product might include:\n\n- a work queue showing what the agent is doing\n- integrations with CRM, ERP, email, documents and internal APIs\n- approval gates before sensitive actions\n- deadlines and escalation rules\n- retry and exception handling\n- an audit trail of every decision and action\n- cost limits and model-usage controls\n- a human interface for reviewing, correcting or taking over work\n\nMicrosoft’s latest Copilot Studio guidance gives a good example: an accounts-payable agent can read invoices, match them to purchase orders, gather missing information and route exceptions for approval. Microsoft\n\nThat last part matters.\n\nOnce an AI process can run for hours or days, prompt quality stops being the main engineering problem.\n\nThe harder questions become very familiar software-engineering questions:\n\nWhat state should survive?\n\nWhat happens when a system is unavailable?\n\nCan an action safely run twice?\n\nWho can approve what?\n\nHow do we resume after failure?\n\nHow do we know why the agent made a decision?\n\nHow much is a completed workflow costing us?\n\nFor many companies, I suspect the most valuable AI projects will not start with:\n\n> “Where can we add AI?”\n\nThey will start with:\n\n> “Which important process currently depends on someone remembering to keep it moving?”\n\nThat is exactly the kind of process persistent software agents may be able to redesign.\n\nAnd potentially, that means shorter cycle times, fewer dropped handoffs, less manual coordination and more time for people to handle the exceptions where their judgment actually matters.\n\nWhich process in your business spends more time waiting, chasing and coordinating than actually doing the work?\n\n## Sources\n\nOpenAI — Introducing the Agents API, September 10, 2026 OpenAI: Introducing the Agents API\n\nMicrosoft — Introducing the new Copilot with Home, Code and Autopilot, September 25, 2026 Microsoft: New Copilot, Cowork and Autopilot\n\nAWS — Amazon Quick adds always-on agents, September 9, 2026 AWS: Always-on agents in Amazon Quick\n\nMicrosoft — GitHub Copilot harness in Copilot Studio, August 2026 Microsoft: Copilot Studio harness and multi-step workflows\n\n#ArtificialIntelligence #DigitalProducts #BusinessAutomation #ProductEngineering #SoftwareEngineering #AIAgents",
+  "arabicStatus": "pending",
+  "englishStatus": "mirrored",
+  "seo": {
+    "title": {
+      "ar": "فرصة الذكاء الاصطناعي القادمة ليست روبوت محادثة آخر، بل العمل الذي يستمر بعد انتهاء اليوم",
+      "en": "The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off."
+    },
+    "description": {
+      "ar": "كيف تبدأ وكلاء AI في استمرار العمل وتنفيذ المهام التشغيلية بصورة أكثر واقعية.",
+      "en": "OpenAI’s new Agents API is designed for long-running work that can continue for hours or days, use tools, work with files, coordinate sub-agents and save intermediate progress. OpenAI"
+    },
+    "keywords": {
+      "ar": [
+        "وكلاء AI",
+        "فرصة الذكاء الاصطناعي القادمة ليست روبوت محادثة آخر، بل العمل الذي يستمر بعد انتهاء اليوم",
+        "ذكاء اصطناعي",
+        "هندسة برمجيات",
+        "هندسة المنتجات",
+        "التحول الرقمي",
+        "حبيب محمدوف",
+        "Pixel and Code"
+      ],
+      "en": [
+        "AI agents",
+        "The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off.",
+        "AI engineering",
+        "software engineering",
+        "product engineering",
+        "digital transformation",
+        "Habib Mammadov",
+        "Pixel & Code"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "فرصة الذكاء الاصطناعي القادمة ليست روبوت محادثة آخر، بل العمل الذي يستمر بعد انتهاء اليوم",
+      "en": "The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off."
+    },
+    "aiSummary": {
+      "ar": "كيف تبدأ وكلاء AI في استمرار العمل وتنفيذ المهام التشغيلية بصورة أكثر واقعية.",
+      "en": "OpenAI’s new Agents API is designed for long-running work that can continue for hours or days, use tools, work with files, coordinate sub-agents and save intermediate progress. OpenAI"
+    },
+    "socialTitle": {
+      "ar": "فرصة الذكاء الاصطناعي القادمة ليست روبوت محادثة آخر، بل العمل الذي يستمر بعد انتهاء اليوم",
+      "en": "The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off."
+    },
+    "socialDescription": {
+      "ar": "كيف تبدأ وكلاء AI في استمرار العمل وتنفيذ المهام التشغيلية بصورة أكثر واقعية.",
+      "en": "OpenAI’s new Agents API is designed for long-running work that can continue for hours or days, use tools, work with files, coordinate sub-agents and save intermediate progress. OpenAI"
+    },
+    "socialImage": "/articles/linkedin-07.jpg",
+    "socialImageAlt": {
+      "ar": "فرصة الذكاء الاصطناعي القادمة ليست روبوت محادثة آخر، بل العمل الذي يستمر بعد انتهاء اليوم",
+      "en": "The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off."
+    },
+    "canonicalPath": "/articles/the-next-ai-opportunity-is-not-another-chatbot-it-is-the-work-that-continues-after-everyon",
+    "noIndex": false,
+    "schemaType": "Article",
+    "changeFrequency": "monthly",
+    "priority": 0.7
+  }
+}

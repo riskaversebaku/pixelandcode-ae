@@ -1,0 +1,120 @@
+{
+  "slug": "ai-agent-automation-platform",
+  "kind": "case-study",
+  "featured": true,
+  "demoKey": "agent-trace",
+  "demoTask": {
+    "ar": "اختر طلباً نموذجياً ثم تابع أي نظام يتولى كل مرحلة.",
+    "en": "Choose a sample request and trace which system handles each stage."
+  },
+  "year": "2026",
+  "category": {
+    "ar": "ذكاء اصطناعي",
+    "en": "AI"
+  },
+  "client": "Product concept",
+  "brandMark": "<>",
+  "brandLabel": "PIXEL&CODE LABS",
+  "title": {
+    "ar": "منصة وكلاء وأتمتة",
+    "en": "AI Agent Automation Platform"
+  },
+  "summary": {
+    "ar": "منصة وكلاء ذكاء اصطناعي تربط النماذج اللغوية بأنظمة CRM وERP والمستندات ضمن عمليات قابلة للتتبع.",
+    "en": "An AI agent platform connecting LLMs to CRM, ERP and document systems through observable business workflows."
+  },
+  "description": {
+    "ar": "أدوات وظيفية محددة، وصول قائم على الصلاحيات، بوابات موافقة بشرية، وسجلات كاملة لكل خطوة واستدعاء، بدلاً من روبوت محادثة معزول.",
+    "en": "Explicit tools, permission-aware access, human approval gates and complete logs for each reasoning step and tool call, instead of an isolated chatbot."
+  },
+  "seo": {
+    "title": {
+      "ar": "منصة وكلاء وأتمتة",
+      "en": "AI Agent Automation Platform"
+    },
+    "description": {
+      "ar": "منصة وكلاء ذكاء اصطناعي تربط النماذج اللغوية بأنظمة CRM وERP والمستندات ضمن عمليات قابلة للتتبع.",
+      "en": "An AI agent platform connecting LLMs to CRM, ERP and document systems through observable business workflows."
+    },
+    "keywords": {
+      "ar": [
+        "منصة وكلاء وأتمتة",
+        "ذكاء اصطناعي",
+        "Next.js",
+        "TypeScript",
+        "OpenAI",
+        "PostgreSQL",
+        "OpenTelemetry",
+        "تطوير برمجيات دبي",
+        "دراسة حالة برمجية"
+      ],
+      "en": [
+        "AI Agent Automation Platform",
+        "AI",
+        "Next.js",
+        "TypeScript",
+        "OpenAI",
+        "PostgreSQL",
+        "OpenTelemetry",
+        "software development Dubai",
+        "software case study"
+      ]
+    },
+    "focusPhrase": {
+      "ar": "منصة وكلاء وأتمتة",
+      "en": "AI Agent Automation Platform"
+    },
+    "aiSummary": {
+      "ar": "منصة وكلاء ذكاء اصطناعي تربط النماذج اللغوية بأنظمة CRM وERP والمستندات ضمن عمليات قابلة للتتبع.",
+      "en": "An AI agent platform connecting LLMs to CRM, ERP and document systems through observable business workflows."
+    },
+    "socialTitle": {
+      "ar": "منصة وكلاء وأتمتة",
+      "en": "AI Agent Automation Platform"
+    },
+    "socialDescription": {
+      "ar": "منصة وكلاء ذكاء اصطناعي تربط النماذج اللغوية بأنظمة CRM وERP والمستندات ضمن عمليات قابلة للتتبع.",
+      "en": "An AI agent platform connecting LLMs to CRM, ERP and document systems through observable business workflows."
+    },
+    "socialImage": "/og-cover.png",
+    "socialImageAlt": {
+      "ar": "تصور بصري لمنصة وكلاء ذكاء اصطناعي",
+      "en": "Abstract AI agent platform visual"
+    },
+    "canonicalPath": "/portfolio/ai-agent-automation-platform",
+    "noIndex": false,
+    "schemaType": "CreativeWork",
+    "changeFrequency": "monthly",
+    "priority": 0.8
+  },
+  "aiIntegration": {
+    "ar": "طبقة أساسية للمنتج تشمل تنسيق النماذج اللغوية، واستدعاء الأدوات، والوصول حسب الصلاحيات، والموافقات البشرية، والتنفيذ القابل للتتبع.",
+    "en": "A core product layer covering LLM orchestration, tool calling, permission-aware access, human approvals and traceable execution."
+  },
+  "highlights": {
+    "ar": [
+      "وكلاء متعددو الخطوات",
+      "تكامل CRM وERP",
+      "موافقات بشرية",
+      "تحكم في الكلفة والتتبع"
+    ],
+    "en": [
+      "Multi-step agents",
+      "CRM and ERP integration",
+      "Human approval gates",
+      "Cost and audit controls"
+    ]
+  },
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "OpenAI",
+    "PostgreSQL",
+    "OpenTelemetry"
+  ],
+  "imageAlt": {
+    "ar": "تصور بصري لمنصة وكلاء ذكاء اصطناعي",
+    "en": "Abstract AI agent platform visual"
+  },
+  "visual": "ai"
+}

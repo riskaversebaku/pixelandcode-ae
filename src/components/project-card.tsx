@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { ProjectVisual } from "@/components/project-visual";
 import type { Project } from "@/data/site-content";
-import { localizedPath, type Locale } from "@/lib/i18n";
+import { localizedPath, ui, type Locale } from "@/lib/i18n";
 import { getLocalized } from "@/data/site-content";
 
 export function ProjectCard({
@@ -27,7 +27,7 @@ export function ProjectCard({
             <span className="project-card-index">P-{String(index + 1).padStart(2, "0")}</span>
             <span>{getLocalized(locale, project.category)}</span>
             <span>{project.kind === "open-source"
-              ? (locale === "ar" ? "مفتوح المصدر" : "Open source")
+              ? ui[locale].common.openSource
               : project.year}</span>
           </div>
           <h3>{getLocalized(locale, project.title)}</h3>

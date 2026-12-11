@@ -1,0 +1,72 @@
+# Pixel & Code
+
+> Dubai-based software engineering and AI company building digital products, enterprise systems and AI applications.
+
+Pixel & Code is a Dubai-registered software engineering and AI company. Arabic is the default language at https://pixelandcode.ae/; English content is available at https://pixelandcode.ae/en.
+
+## Core pages
+
+- [About PIXEL & CODE](https://pixelandcode.ae/en/about/): Pixel & Code – FZCO was established in Dubai in June 2025 and works with international teams from Dubai and Prague across product engineering, AI and enterprise platforms.
+- [AI Engineering and Intelligent Automation](https://pixelandcode.ae/en/ai-engineering/): Pixel & Code provides AI engineering for multi-step agents, RAG, document workflows, evaluations, observability and human approvals.
+- [Articles](https://pixelandcode.ae/en/articles/): Articles by Habib Mammadov about AI agents, product engineering, digital transformation and software engineering.
+- [Contact PIXEL & CODE](https://pixelandcode.ae/en/contact/): Contact Pixel & Code to discuss an AI, custom software, integration, automation or enterprise frontend project.
+- [Enterprise Frontend Engineering](https://pixelandcode.ae/en/enterprise-engineering/): Pixel & Code helps teams architect and modernize React, Next.js and TypeScript applications, design systems, performance, accessibility and testing.
+- [PIXEL & CODE | AI Engineering & Custom Software Development](https://pixelandcode.ae/en): Pixel & Code is a Dubai-registered software engineering company building AI agents, custom applications, enterprise platforms and real estate software for international businesses.
+- [Work and projects](https://pixelandcode.ae/en/portfolio/): The Pixel & Code portfolio includes AI, real estate software, enterprise platforms, e-commerce and open-source case studies.
+- [Software engineering services](https://pixelandcode.ae/en/services/): Pixel & Code services cover AI, digital products, automation, enterprise frontend engineering, platforms and technical consulting.
+- [Custom Software Development](https://pixelandcode.ae/en/software-development/): Pixel & Code builds custom applications, SaaS platforms, customer portals, operational tools, APIs and integrations.
+
+## Services
+
+- AI agents connected to real work: We build AI systems that operate inside real workflows, with scoped tools, explicit permissions, human approvals and complete observability. Keywords: AI agents connected to real work, Applied AI, Multi-step agents, Internal RAG search, Document automation, Evaluations and guardrails, software development Dubai, software engineering UAE
+- Connect your stack. Remove the manual work.: We connect CRM, ERP, payments, bookings and internal systems into clear workflows that reduce manual handoffs and operational drag. Keywords: Connect your stack. Remove the manual work., Integration and automation, CRM and ERP integrations, Webhook workflows, Data synchronisation, Payment and booking gateways, software development Dubai, software engineering UAE
+- Engineering expertise when you need it: We support existing teams with discovery, planning, architecture, AI feasibility work and scoped delivery through flexible senior-led collaboration. Keywords: Engineering expertise when you need it, Dedicated engineering and consulting, Technical discovery and planning, Specialist engineering capacity, Proofs of concept, Scoped projects or ongoing partnerships, software development Dubai, software engineering UAE
+- Web applications from idea to launch: We design and deliver complete platforms with reliable APIs, databases, admin tools and authentication, focused on usability and scale. Keywords: Web applications from idea to launch, Digital products, Product architecture, React and Next.js interfaces, API development, Admin and operations tools, software development Dubai, software engineering UAE
+- Enterprise interfaces built to evolve: We help teams architect and modernize complex React, Next.js and TypeScript applications with reusable systems, performance, accessibility and practical testing. Keywords: Enterprise interfaces built to evolve, Enterprise frontend engineering, Frontend architecture and modernization, Design systems and components, State and server-state management, Performance, accessibility and testing, software development Dubai, software engineering UAE
+- Digital experiences designed to perform: We build premium corporate sites, business platforms and e-commerce experiences that combine design quality with integration, performance and SEO. Keywords: Digital experiences designed to perform, Web development and platforms, Custom websites and platforms, E-commerce experiences, Responsive accessible interfaces, Integrations and technical SEO, software development Dubai, software engineering UAE
+
+## Portfolio
+
+- [Agent Reliability Lab](https://pixelandcode.ae/en/portfolio/agent-reliability-lab): A deterministic lab that tests whether an AI agent makes the right business decision, not only whether its tool calls succeed.
+- [AI Agent Automation Platform](https://pixelandcode.ae/en/portfolio/ai-agent-automation-platform): An AI agent platform connecting LLMs to CRM, ERP and document systems through observable business workflows.
+- [Insurance Purchasing Journey](https://pixelandcode.ae/en/portfolio/colonnade-insurance): Contributed to a digital customer journey for purchasing insurance with clear steps and careful information design.
+- [Automotive Digital Retail](https://pixelandcode.ae/en/portfolio/drivvn-stellantis): Contributed to an automotive retail platform in the Stellantis ecosystem while working with Drivvn.
+- [DVD Rental System](https://pixelandcode.ae/en/portfolio/dvd-rental-system): A React rental-store application covering reservations, returns and customer details.
+- [Enterprise React Platform](https://pixelandcode.ae/en/portfolio/enterprise-react-platform): Frontend engineering for a large React platform with a shared component system, strict typing and performance budgets in CI.
+- [Real Estate Portfolio Intelligence](https://pixelandcode.ae/en/portfolio/estate-intelligence): A product concept unifying rent, occupancy, maintenance and cash-flow signals into one decision workspace.
+- [Enterprise Finance Analytics](https://pixelandcode.ae/en/portfolio/novartis-financial-platform): Contributed dashboard and dense-table interfaces within a large enterprise financial application team.
+- [Pandora Styling Studio](https://pixelandcode.ae/en/portfolio/pandora-styling-studio): Pandora's visual bracelet-customization experience with 2D and interactive 3D views, live pricing, promotions and whole-design add to bag.
+- [PropertyOps](https://pixelandcode.ae/en/portfolio/propertyops): An intelligent operations platform that turns unstructured maintenance requests into validated, permission-aware workflows.
+- [Questerland Reservation & Operations Platform](https://pixelandcode.ae/en/portfolio/questerland-reservation-platform): An integrated booking and venue-operations platform connecting the customer journey with schedules, orders, photos and internal team tools.
+- [CRUD Application](https://pixelandcode.ae/en/portfolio/test-crud): A focused React and TypeScript application demonstrating create, read, update and delete flows.
+- [Users Widget](https://pixelandcode.ae/en/portfolio/users-widget): A reusable React widget for user statistics, backed by a typed API and documented with Storybook.
+
+## Articles
+
+- [Beyond the chatbot: building an operations platform that knows when to stop](https://pixelandcode.ae/en/articles/beyond-the-chatbot-building-an-operations-platform-that-knows-when-to-stop): From emerging AI capabilities to real business value: building a reliable, human-controlled operational platform with React, Next.js, TypeScript and OpenTelemetry.
+- [The Invisible Software Company](https://pixelandcode.ae/en/articles/the-invisible-software-company): Yet behind that single purchase, there is a good chance companies like Stripe, Cloudflare, Okta, Twilio, Algolia or Avalara were involved.
+- [The next AI opportunity is not another chatbot. It is the work that continues after everyone logs off.](https://pixelandcode.ae/en/articles/the-next-ai-opportunity-is-not-another-chatbot-it-is-the-work-that-continues-after-everyon): OpenAI’s new Agents API is designed for long-running work that can continue for hours or days, use tools, work with files, coordinate sub-agents and save intermediate progress. OpenAI
+- [What Happens to Websites and Mobile Apps When AI Becomes the Interface?](https://pixelandcode.ae/en/articles/what-happens-to-websites-and-mobile-apps-when-ai-becomes-the-interface): Customers download the application, learn its navigation, search through its content, complete forms, and eventually perform whatever action they came for.
+- [What If Talking Becomes the New User Interface?](https://pixelandcode.ae/en/articles/what-if-talking-becomes-the-new-user-interface): Instead of opening an app, searching through menus, filling out forms or waiting for an operator, they could simply explain what they want.
+- [Your AI Agent Is Running. But Can You Trust It?](https://pixelandcode.ae/en/articles/your-ai-agent-is-running-but-can-you-trust-it): I built an open-source reliability lab using TypeScript, OpenTelemetry, and Jaeger to explore why successful execution doesn't always mean correct decisions.
+- [Your Business Has Five Systems. Why Does It Still Need Excel to Make a Decision?](https://pixelandcode.ae/en/articles/your-business-has-five-systems-why-does-it-still-need-excel-to-make-a-decision): The next opportunity in business software may not be another dashboard. It may be connecting the decisions that fall between existing systems.
+- [Your E-Commerce Platform Has a Website. But Can an AI Agent Understand It?](https://pixelandcode.ae/en/articles/your-e-commerce-platform-has-a-website-but-can-an-ai-agent-understand-it): From JSON-LD to typed APIs and agent-ready commerce: a practical engineering guide to building for human and machine customers.
+- [Your Next Customer Onboarding Feature Might Be a Button: “Verify with EU Wallet”](https://pixelandcode.ae/en/articles/your-next-customer-onboarding-feature-might-be-a-button-verify-with-eu-wallet): How Europe's digital identity infrastructure could transform customer onboarding—and create a new generation of digital products.
+
+## Contact and authoritative profiles
+
+- Email: info@pixelandcode.ae
+- LinkedIn: https://www.linkedin.com/in/habib-mammadov-68654a3b/
+- GitHub: https://github.com/riskaversebaku
+- Sitemap: https://pixelandcode.ae/sitemap.xml
+- RSS feed: https://pixelandcode.ae/rss.xml
+- Structured data: Schema.org ProfessionalService, WebSite, WebPage, Service, CreativeWork and Article JSON-LD
+
+## Primary topics
+
+- AI engineering
+- AI agents
+- custom software development
+- enterprise frontend engineering
+- business automation
+- real estate software

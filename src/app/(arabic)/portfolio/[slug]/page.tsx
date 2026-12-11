@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProjectDetailPage } from "@/components/project-detail-page";
-import { getProject, getLocalized, projects } from "@/data/site-content";
+import { cmsProjects as projects, getCmsProject } from "@/data/cms-projects";
+import { buildProjectMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -15,25 +16,15 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const project = getProject(slug);
+  const project = getCmsProject(slug);
   if (!project) return {};
 
-  return {
-    title: getLocalized("ar", project.title),
-    description: getLocalized("ar", project.summary),
-    alternates: {
-      canonical: `/portfolio/${slug}`,
-      languages: {
-        ar: `/portfolio/${slug}`,
-        en: `/en/portfolio/${slug}`,
-      },
-    },
-  };
+  return buildProjectMetadata(project, "ar");
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const project = getProject(slug);
+  const project = getCmsProject(slug);
   if (!project) notFound();
   return <ProjectDetailPage locale="ar" project={project} />;
 }
