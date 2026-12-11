@@ -19,6 +19,11 @@ const selectedProjects = [
     mark: "<>",
     brand: "PIXEL&CODE LABS",
   },
+  {
+    slug: "novartis-financial-platform",
+    mark: "N",
+    brand: "NOVARTIS / ENTERPRISE",
+  },
 ] as const;
 
 export function SelectedWork({ locale, showIntro = true }: { locale: Locale; showIntro?: boolean }) {

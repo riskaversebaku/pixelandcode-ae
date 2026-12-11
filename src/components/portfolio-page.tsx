@@ -24,7 +24,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
                 : "Case studies explaining the problem, contribution, engineering decisions and role of AI clearly—without decorative imagery."}
             </p>
             <dl className="mt-7 flex gap-8">
-              <div><dt className="text-[9px] uppercase tracking-[.12em] text-muted">{isAr ? "دراسات مختارة" : "Selected studies"}</dt><dd className="mt-2 text-2xl font-semibold text-ink">03</dd></div>
+              <div><dt className="text-[9px] uppercase tracking-[.12em] text-muted">{isAr ? "دراسات مختارة" : "Selected studies"}</dt><dd className="mt-2 text-2xl font-semibold text-ink">04</dd></div>
               <div><dt className="text-[9px] uppercase tracking-[.12em] text-muted">{isAr ? "التغطية" : "Coverage"}</dt><dd className="mt-2 text-sm font-semibold text-ink">{isAr ? "منتج · تقنية · ذكاء اصطناعي" : "Product · Tech · AI"}</dd></div>
             </dl>
           </div>
