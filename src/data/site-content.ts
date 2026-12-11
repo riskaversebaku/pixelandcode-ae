@@ -407,7 +407,7 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       ar: ["مراقبة الميزانية والإنفاق", "تحليل مراكز التكلفة", "جداول قابلة للفرز والتصفية", "واجهات React مؤسسية"],
       en: ["Budget and spend monitoring", "Cost-centre analysis", "Sortable and filterable ledgers", "Enterprise React interfaces"],
     },
-    stack: ["React", "TypeScript", "D3.js", "TanStack Table", "Next.js", "Data visualisation", "Enterprise UI", "Accessibility"],
+    stack: ["React 19", "Next.js 15", "TypeScript", "D3.js", "TanStack Table", "Tailwind CSS", "Responsive SVG", "Intl", "Accessibility"],
     image: "/projects/novartis-dashboard.jpg",
     imageAlt: {
       ar: "لوحة مالية تفاعلية ببيانات خيالية تعرض مخطط D3 للتوزيع الإقليمي",
