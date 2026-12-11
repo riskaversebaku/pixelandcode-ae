@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { DirectionProvider } from "@base-ui/react/direction-provider";
 import "@/app/globals.css";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { siteFont } from "@/lib/fonts";
@@ -44,6 +45,7 @@ export default function EnglishRootLayout({ children }: Readonly<{ children: Rea
   return (
     <html lang="en" dir="ltr" className={siteFont.variable}>
       <body>
+        <GoogleAnalytics />
         <DirectionProvider direction="ltr">
           <SiteHeader locale="en" />
           <main>{children}</main>

@@ -50,6 +50,13 @@ npm run build
 
 The static site is exported to `out/`.
 
+## Analytics
+
+The production site loads GA4 measurement ID `G-MPT9SEK5T1` after hydration and
+only on `pixelandcode.ae` / `www.pixelandcode.ae`. It records initial and
+client-side navigation page views plus `contact_email_click` events. Override
+the ID with `NEXT_PUBLIC_GA_MEASUREMENT_ID` if the property changes.
+
 ## Demo architecture
 
 Project metadata lives in `src/data/site-content.ts`. Projects with a preview use

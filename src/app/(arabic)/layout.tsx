@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { DirectionProvider } from "@base-ui/react/direction-provider";
 import "@/app/globals.css";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { siteFont } from "@/lib/fonts";
@@ -63,6 +64,7 @@ export default function ArabicRootLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang="ar" dir="rtl" className={siteFont.variable}>
       <body>
+        <GoogleAnalytics />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
