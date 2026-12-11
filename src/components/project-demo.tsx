@@ -18,6 +18,7 @@ const demos: Record<DemoKey, ComponentType<{ locale: Locale }>> = {
   bracelet: lazy(() => import("./demos/pandora-demo").then((module) => ({ default: module.PandoraDemo }))),
   "vehicle-compare": lazy(() => import("./demos/vehicle-compare-demo").then((module) => ({ default: module.VehicleCompareDemo }))),
   "finance-period": lazy(() => import("./demos/finance-demo").then((module) => ({ default: module.FinanceDemo }))),
+  "enterprise-finance-dashboard": lazy(() => import("./demos/novartis-dashboard-demo").then((module) => ({ default: module.NovartisDashboardDemo }))),
   "insurance-cover": lazy(() => import("./demos/insurance-demo").then((module) => ({ default: module.InsuranceDemo }))),
   "component-system": lazy(() => import("./demos/component-system-demo").then((module) => ({ default: module.ComponentSystemDemo }))),
   "agent-trace": lazy(() => import("./demos/agent-trace-demo").then((module) => ({ default: module.AgentTraceDemo }))),

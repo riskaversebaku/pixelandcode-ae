@@ -98,3 +98,29 @@ The approval-review captures are in `docs/screenshots/review-2026-12/`:
 - Home, Work, Pandora and Questerland at 390px and 1440px.
 - Pandora and Questerland detail mastheads and demos at both widths.
 - Motion start and after-two-seconds frames at both widths.
+
+## Novartis finance dashboard review
+
+The existing `/portfolio/novartis-financial-platform/` route now contains an
+interactive enterprise finance case-study preview using 240 fictional cost
+lines. It includes:
+
+- A responsive D3 spend and forecast chart with mouse and keyboard inspection.
+- A D3 regional-allocation chart with selectable regions.
+- A TanStack Table ledger with global search, status filtering, sortable
+  columns, pagination and record detail.
+- A touch-friendly mobile record-card view driven by the same TanStack row
+  model.
+- English and Arabic controls, currency formatting and explanatory copy.
+- An explicit statement that no Novartis or real financial data is shown.
+
+Production build and lint pass. English at 1440px and Arabic at 390px were
+tested for filtering, sorting, record drill-down, chart keyboard interaction,
+D3 hover output, reset behaviour and horizontal overflow.
+
+Captures:
+
+- `novartis-finance-dashboard-1440.png`
+- `novartis-finance-dashboard-390.png`
+- `novartis-finance-ledger-1440.png`
+- `novartis-finance-ledger-390.png`

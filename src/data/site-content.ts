@@ -16,6 +16,7 @@ export type DemoKey =
   | "bracelet"
   | "vehicle-compare"
   | "finance-period"
+  | "enterprise-finance-dashboard"
   | "insurance-cover"
   | "component-system"
   | "agent-trace"
@@ -63,7 +64,7 @@ export type Project = {
   stack: string[];
   image?: string;
   imageAlt: { ar: string; en: string };
-  imageKind?: "production" | "reference" | "concept" | "contribution";
+  imageKind?: "production" | "reference" | "concept" | "contribution" | "preview";
   externalUrl?: string;
   externalLabel?: { ar: string; en: string };
   repositoryUrl?: string;
@@ -393,22 +394,26 @@ const projectSeed: Omit<Project, "demoKey" | "demoTask">[] = [
       ar: "خبرة مهنية للمؤسس · لا تمثل عميلاً مباشراً لـ PIXEL & CODE",
       en: "Founder professional experience · not presented as a direct PIXEL & CODE client",
     },
-    title: { ar: "تطبيق مالي داخلي", en: "Internal Financial Application" },
+    title: { ar: "تحليلات مالية مؤسسية", en: "Enterprise Finance Analytics" },
     summary: {
-      ar: "مساهمة في تطبيق مالي داخلي ضمن فريق مشروع مؤسسي كبير.",
-      en: "Contributed to an internal financial application within a large enterprise project team.",
+      ar: "مساهمة في لوحات تحكم وجداول بيانات مالية عالية الكثافة ضمن فريق تطبيق مؤسسي كبير.",
+      en: "Contributed dashboard and dense-table interfaces within a large enterprise financial application team.",
     },
     description: {
-      ar: "تدعم هذه الفئة من التطبيقات عملاً متكرراً يعتمد على قراءة كثيفة للبيانات ومقارنتها. ركز العمل على هيكلة المعلومات والمكونات ضمن فريق هندسي مؤسسي.",
-      en: "Applications in this category support recurring, information-dense work. The contribution focused on information hierarchy and reusable engineering within an enterprise delivery team.",
+      ar: "مساهمة في واجهات React وTypeScript لتحليل الميزانيات والإنفاق والتوقعات ومراكز التكلفة داخل تطبيق مالي مؤسسي. ركز العمل على تنظيم بيانات كثيفة في لوحات قابلة للقراءة وجداول قابلة للفرز والتصفية، مع الحفاظ على وضوح الحالات والتفاصيل ضمن فريق تسليم كبير.",
+      en: "Contributed React and TypeScript interfaces for budgets, spend, forecasts and cost centres within an enterprise financial application. The work focused on turning information-dense data into readable dashboards and sortable, filterable tables while retaining clear status and record-level detail inside a larger delivery team.",
     },
     highlights: {
-      ar: ["واجهات مالية كثيفة", "هيكلة معلومات واضحة", "تطوير مؤسسي", "بيانات حساسة"],
-      en: ["Dense financial interfaces", "Clear information hierarchy", "Enterprise delivery", "Sensitive data"],
+      ar: ["مراقبة الميزانية والإنفاق", "تحليل مراكز التكلفة", "جداول قابلة للفرز والتصفية", "واجهات React مؤسسية"],
+      en: ["Budget and spend monitoring", "Cost-centre analysis", "Sortable and filterable ledgers", "Enterprise React interfaces"],
     },
-    stack: ["React", "TypeScript", "Data visualisation"],
-    imageAlt: { ar: "تصور بصري لواجهة تطبيق مالي", en: "Illustrative financial application interface" },
-    imageKind: "concept",
+    stack: ["React", "TypeScript", "D3.js", "TanStack Table", "Next.js", "Data visualisation", "Enterprise UI", "Accessibility"],
+    image: "/projects/novartis-dashboard.jpg",
+    imageAlt: {
+      ar: "لوحة مالية تفاعلية ببيانات خيالية تعرض مخطط D3 للتوزيع الإقليمي",
+      en: "Interactive fictional finance dashboard showing a D3 spend chart and regional allocation",
+    },
+    imageKind: "preview",
     visual: "finance",
   },
   {
@@ -677,10 +682,10 @@ const demoBySlug: Record<string, { demoKey: DemoKey; demoTask: Project["demoTask
     },
   },
   "novartis-financial-platform": {
-    demoKey: "finance-period",
+    demoKey: "enterprise-finance-dashboard",
     demoTask: {
-      ar: "غيّر الفترة المالية لمقارنة إجمالي الميزانية والإنفاق الفعلي.",
-      en: "Switch the reporting period to compare budget and actual spend.",
+      ar: "استكشف الميزانية والإنفاق والتوقعات عبر مخطط D3 تفاعلي وجدول مالي كبير مبني على TanStack Table.",
+      en: "Explore budget, spend and forecast through an interactive D3 chart and a large TanStack financial ledger.",
     },
   },
   "colonnade-insurance": {
