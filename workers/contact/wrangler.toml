@@ -1,6 +1,8 @@
 name = "pixelandcode-contact"
 main = "src/index.mjs"
 compatibility_date = "2026-12-11"
+workers_dev = true
+preview_urls = false
 
 [vars]
 ALLOWED_ORIGINS = "https://pixelandcode.ae,https://www.pixelandcode.ae,http://localhost:3000"

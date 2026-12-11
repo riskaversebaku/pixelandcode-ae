@@ -896,8 +896,8 @@ const pages = [
         createEmail: { ar: "إنشاء رسالة", en: "Create email" },
         sending: { ar: "جارٍ الإرسال…", en: "Sending…" },
         privacy: {
-          ar: "لا يخزن هذا الموقع البيانات. سيفتح الإرسال تطبيق البريد لديك برسالة جاهزة للمراجعة.",
-          en: "This site does not store form data. Submitting opens your email application with a prepared message for review.",
+          ar: "تُرسل بياناتك بأمان إلى info@pixelandcode.ae لمراجعتها، ولا يخزنها هذا الموقع.",
+          en: "Your details are sent securely to info@pixelandcode.ae for review. This website does not store them.",
         },
         submitted: {
           ar: "شكراً لك. تم إرسال رسالتك بنجاح.",

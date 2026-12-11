@@ -21,8 +21,12 @@ type SubmissionStatus =
   | "error"
   | "fallback";
 
-const contactEndpoint = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT;
-const turnstileSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
+const contactEndpoint =
+  process.env.NEXT_PUBLIC_CONTACT_ENDPOINT ||
+  "https://pixelandcode-contact.pixelandcode.workers.dev";
+const turnstileSiteKey =
+  process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ||
+  "0x4AAAAAAGq_LgSTxkZitBpc";
 const adsConversionId = process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID;
 const adsConversionLabel =
   process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL;

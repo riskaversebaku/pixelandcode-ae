@@ -31,7 +31,8 @@ npx wrangler secret put TURNSTILE_SECRET_KEY --config workers/contact/wrangler.t
 npm run deploy:contact
 ```
 
-8. Add these GitHub repository variables and redeploy the website:
+8. The deployed defaults are already present in the website source. To override
+   them later, add these GitHub repository variables and redeploy:
 
 - `NEXT_PUBLIC_CONTACT_ENDPOINT`: the deployed Worker URL
 - `NEXT_PUBLIC_TURNSTILE_SITE_KEY`: the public Turnstile site key
