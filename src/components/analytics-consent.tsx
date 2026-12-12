@@ -151,24 +151,24 @@ export function AnalyticsConsentProvider({
       {visible && (
         <aside
           aria-label={copy.title}
-          className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-3xl rounded-xl border border-line-strong bg-canvas/98 p-5 text-ink shadow-[0_24px_80px_rgba(0,0,0,.55)] backdrop-blur-xl sm:inset-x-6 sm:bottom-6 sm:p-6"
+          className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-h-[calc(100dvh-24px)] max-w-3xl overflow-y-auto rounded-2xl border border-white/20 bg-[#0b0b0b] p-5 text-white shadow-[0_24px_90px_rgba(0,0,0,.75)] ring-1 ring-white/5 sm:inset-x-6 sm:bottom-6 sm:p-6"
         >
           <div className="flex flex-col gap-5">
             <div>
-              <h2 className="text-lg font-semibold">{copy.title}</h2>
-              <p className="mt-2 text-sm leading-6 text-muted">{copy.copy}</p>
+              <h2 className="text-lg font-semibold text-white">{copy.title}</h2>
+              <p className="mt-2 text-sm leading-6 text-[#c2c2c2]">{copy.copy}</p>
             </div>
 
             {preferencesOpen && (
               <div className="grid gap-3">
-                <label className="flex items-start gap-3 rounded-lg border border-line bg-raised p-4">
+                <label className="flex items-start gap-3 rounded-lg border border-white/15 bg-[#171717] p-4">
                   <input type="checkbox" checked disabled className="mt-1 accent-[var(--brand-red)]" />
                   <span>
-                    <strong className="block text-sm">{copy.necessary}</strong>
-                    <span className="mt-1 block text-xs leading-5 text-muted">{copy.necessaryCopy}</span>
+                    <strong className="block text-sm text-white">{copy.necessary}</strong>
+                    <span className="mt-1 block text-xs leading-5 text-[#b8b8b8]">{copy.necessaryCopy}</span>
                   </span>
                 </label>
-                <label className="flex items-start gap-3 rounded-lg border border-line bg-raised p-4">
+                <label className="flex items-start gap-3 rounded-lg border border-white/15 bg-[#171717] p-4">
                   <input
                     type="checkbox"
                     checked={draftAnalytics}
@@ -176,11 +176,11 @@ export function AnalyticsConsentProvider({
                     className="mt-1 accent-[var(--brand-red)]"
                   />
                   <span>
-                    <strong className="block text-sm">{copy.analytics}</strong>
-                    <span className="mt-1 block text-xs leading-5 text-muted">{copy.analyticsCopy}</span>
+                    <strong className="block text-sm text-white">{copy.analytics}</strong>
+                    <span className="mt-1 block text-xs leading-5 text-[#b8b8b8]">{copy.analyticsCopy}</span>
                   </span>
                 </label>
-                <label className="flex items-start gap-3 rounded-lg border border-line bg-raised p-4">
+                <label className="flex items-start gap-3 rounded-lg border border-white/15 bg-[#171717] p-4">
                   <input
                     type="checkbox"
                     checked={draftMarketing}
@@ -188,8 +188,8 @@ export function AnalyticsConsentProvider({
                     className="mt-1 accent-[var(--brand-red)]"
                   />
                   <span>
-                    <strong className="block text-sm">{copy.marketing}</strong>
-                    <span className="mt-1 block text-xs leading-5 text-muted">{copy.marketingCopy}</span>
+                    <strong className="block text-sm text-white">{copy.marketing}</strong>
+                    <span className="mt-1 block text-xs leading-5 text-[#b8b8b8]">{copy.marketingCopy}</span>
                   </span>
                 </label>
               </div>
@@ -206,7 +206,7 @@ export function AnalyticsConsentProvider({
               <button
                 type="button"
                 onClick={() => saveConsent({ analytics: false, marketing: false })}
-                className="min-h-11 rounded-lg border border-line-strong px-5 text-sm font-semibold text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                className="min-h-11 rounded-lg border border-white/45 px-5 text-sm font-semibold text-white hover:border-white hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 {copy.reject}
               </button>
@@ -214,7 +214,7 @@ export function AnalyticsConsentProvider({
                 <button
                   type="button"
                   onClick={() => setPreferencesOpen(true)}
-                  className="min-h-11 px-3 text-sm font-semibold text-muted underline underline-offset-4 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="min-h-11 px-3 text-sm font-semibold text-[#d0d0d0] underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
                   {copy.customize}
                 </button>
@@ -222,18 +222,18 @@ export function AnalyticsConsentProvider({
                 <button
                   type="button"
                   onClick={() => saveConsent({ analytics: draftAnalytics, marketing: draftMarketing })}
-                  className="min-h-11 rounded-lg border border-line-strong px-5 text-sm font-semibold text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="min-h-11 rounded-lg border border-white/45 px-5 text-sm font-semibold text-white hover:border-white hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
                   {copy.save}
                 </button>
               )}
             </div>
 
-            <div className="flex flex-wrap gap-x-5 gap-y-2 border-t border-line pt-4 text-xs">
-              <Link href={localizedPath(locale, "/privacy")} className="underline underline-offset-4 hover:text-accent">
+            <div className="flex flex-wrap gap-x-5 gap-y-2 border-t border-white/15 pt-4 text-xs text-[#d0d0d0]">
+              <Link href={localizedPath(locale, "/privacy")} className="underline underline-offset-4 hover:text-[#ff625a]">
                 {copy.privacy}
               </Link>
-              <Link href={localizedPath(locale, "/cookie-policy")} className="underline underline-offset-4 hover:text-accent">
+              <Link href={localizedPath(locale, "/cookie-policy")} className="underline underline-offset-4 hover:text-[#ff625a]">
                 {copy.cookies}
               </Link>
             </div>
