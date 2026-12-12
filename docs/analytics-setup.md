@@ -34,9 +34,10 @@ contains:
 - Automatic history, form, outbound-click, download, video, scroll and
   user-provided-data collection disabled to avoid duplicate or unintended data.
 
-The import has been applied to the GTM workspace. Microsoft Clarity is
-configured as a separate official GTM template because its template package is
-not represented by the minimal import above. The production project is:
+The import was applied to the GTM workspace and published as GTM version 2.
+Microsoft Clarity is configured as a separate official GTM template because its
+template package is not represented by the minimal import above. The production
+project is:
 
 ```text
 Clarity project: Pixel & Code AE
