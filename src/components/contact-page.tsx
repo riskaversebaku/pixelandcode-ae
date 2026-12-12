@@ -9,10 +9,15 @@ import {
 import { JsonLd } from "@/components/json-ld";
 import { PageIntro } from "@/components/page-intro";
 import { TurnstileWidget } from "@/components/turnstile-widget";
+import { useAnalyticsConsent } from "@/components/analytics-consent";
 import { cmsPages } from "@/data/cms-pages";
 import { EMAIL, LINKEDIN } from "@/lib/site";
 import type { Locale } from "@/lib/i18n";
 import { getPageStructuredData } from "@/lib/structured-data";
+import {
+  contactAnalyticsEvents,
+  trackAnalyticsEvent,
+} from "@/lib/analytics";
 
 type SubmissionStatus =
   | "idle"
@@ -27,37 +32,13 @@ const contactEndpoint =
 const turnstileSiteKey =
   process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ||
   "0x4AAAAAAGq_LgSTxkZitBpc";
-const adsConversionId = process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID;
-const adsConversionLabel =
-  process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL;
-
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void;
-  }
-}
-
-function trackLead(projectType: string, locale: Locale) {
-  window.gtag?.("event", "generate_lead", {
-    lead_source: "website_contact_form",
-    project_type: projectType,
-    language: locale,
-  });
-
-  if (adsConversionId && adsConversionLabel) {
-    window.gtag?.("event", "conversion", {
-      send_to: `${adsConversionId}/${adsConversionLabel}`,
-      event_category: "lead",
-      event_label: "contact_form",
-    });
-  }
-}
-
 export function ContactPage({ locale }: { locale: Locale }) {
+  const { consent } = useAnalyticsConsent();
   const [status, setStatus] = useState<SubmissionStatus>("idle");
   const [turnstileToken, setTurnstileToken] = useState("");
   const [turnstileKey, setTurnstileKey] = useState(0);
   const startedAtRef = useRef(Date.now());
+  const formStartedRef = useRef(false);
   const content = cmsPages.contact;
   const labels = content.form.labels;
   const directSubmissionEnabled = Boolean(contactEndpoint && turnstileSiteKey);
@@ -69,7 +50,29 @@ export function ContactPage({ locale }: { locale: Locale }) {
   const handleTurnstileError = useCallback(() => {
     setTurnstileToken("");
     setStatus("error");
-  }, []);
+    trackAnalyticsEvent(
+      "contact_form_error",
+      {
+        form_name: "contact",
+        language: locale,
+        error_code: "turnstile_unavailable",
+      },
+      consent,
+    );
+  }, [consent, locale]);
+
+  function markFormStart() {
+    if (formStartedRef.current) return;
+    formStartedRef.current = true;
+    trackAnalyticsEvent(
+      "contact_form_start",
+      {
+        form_name: "contact",
+        language: locale,
+      },
+      consent,
+    );
+  }
 
   function createEmailDraft(data: FormData) {
     const subject = `Project inquiry — ${String(data.get("company") || data.get("name") || "PIXEL & CODE website")}`;
@@ -100,6 +103,15 @@ export function ContactPage({ locale }: { locale: Locale }) {
 
     if (!turnstileToken) {
       setStatus("error");
+      trackAnalyticsEvent(
+        "contact_form_error",
+        {
+          form_name: "contact",
+          language: locale,
+          error_code: "verification_required",
+        },
+        consent,
+      );
       return;
     }
 
@@ -131,16 +143,41 @@ export function ContactPage({ locale }: { locale: Locale }) {
         throw new Error(result.error || "Submission failed");
       }
 
-      trackLead(String(data.get("projectType") || "unknown"), locale);
+      const projectType = String(data.get("projectType") || "unknown");
+      for (const analyticsEvent of contactAnalyticsEvents({
+        outcome: "success",
+        formName: "contact",
+        language: locale,
+        projectType,
+      })) {
+        trackAnalyticsEvent(
+          analyticsEvent.event,
+          analyticsEvent.params,
+          consent,
+        );
+      }
       form.reset();
       setTurnstileToken("");
       setTurnstileKey((value) => value + 1);
       startedAtRef.current = Date.now();
+      formStartedRef.current = false;
       setStatus("success");
     } catch {
       setTurnstileToken("");
       setTurnstileKey((value) => value + 1);
       setStatus("error");
+      for (const analyticsEvent of contactAnalyticsEvents({
+        outcome: "error",
+        formName: "contact",
+        language: locale,
+        errorCode: "submission_failed",
+      })) {
+        trackAnalyticsEvent(
+          analyticsEvent.event,
+          analyticsEvent.params,
+          consent,
+        );
+      }
     }
   }
 
@@ -182,6 +219,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
           </aside>
           <form
             onSubmit={submit}
+            onFocus={markFormStart}
             className="grid gap-5 rounded-xl border border-line bg-canvas p-5 sm:p-8"
           >
             <div className="grid gap-5 sm:grid-cols-2">

@@ -171,6 +171,9 @@ export function buildRootMetadata(locale: Locale): Metadata {
 
   return {
     metadataBase: new URL(SITE_URL),
+    verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+      ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+      : undefined,
     title: {
       default: title,
       template: "%s | Pixel&Code",

@@ -56,13 +56,13 @@ The static site is exported to `out/`.
 
 ## Analytics
 
-The production site loads GA4 measurement ID `G-MPT9SEK5T1` after hydration and
-only on `pixelandcode.ae` / `www.pixelandcode.ae`. It records initial and
-client-side navigation page views plus `contact_email_click` events. Override
-the ID with `NEXT_PUBLIC_GA_MEASUREMENT_ID` if the property changes.
+Google Tag Manager is the single tracking layer for GA4, Microsoft Clarity and
+Google Ads. It loads only on production hosts, after analytics or marketing
+consent has been granted. The application sends strongly typed, non-sensitive
+dataLayer events and supports Google Consent Mode v2.
 
-Google Tag Manager container `GTM-W3H5B55R` is also installed on the production
-domain. Override it with `NEXT_PUBLIC_GTM_CONTAINER_ID` when needed.
+See [docs/analytics-setup.md](docs/analytics-setup.md) for GTM, GA4, Clarity,
+conversion and Search Console configuration.
 
 ## Demo architecture
 

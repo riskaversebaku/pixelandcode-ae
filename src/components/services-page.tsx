@@ -49,7 +49,11 @@ export function ServicesPage({ locale }: { locale: Locale }) {
             ))}
           </div>
           <div className="button-group" style={{ marginTop: 50, display: "flex", gap: 12, flexWrap: "wrap" }}>
-            <Link className="button button-primary" href={localizedPath(locale, "/contact")}>
+            <Link
+              className="button button-primary"
+              href={localizedPath(locale, "/contact")}
+              data-analytics-cta="services_page"
+            >
               {content.ctaLabel[locale]}<Icon name="arrow" />
             </Link>
           </div>

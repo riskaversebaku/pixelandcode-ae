@@ -1,8 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { DirectionProvider } from "@base-ui/react/direction-provider";
 import "@/app/globals.css";
-import { GoogleAnalytics } from "@/components/google-analytics";
-import { GoogleTagManager } from "@/components/google-tag-manager";
+import {
+  AnalyticsConsentProvider,
+} from "@/components/analytics-consent";
+import { AnalyticsRuntime } from "@/components/analytics-runtime";
 import { JsonLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -24,13 +26,14 @@ export default function ArabicRootLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang="ar" dir="rtl" className={siteFont.variable}>
       <body suppressHydrationWarning>
-        <GoogleTagManager />
-        <GoogleAnalytics />
-        <JsonLd data={[getOrganizationSchema("ar"), getWebsiteSchema("ar")]} />
         <DirectionProvider direction="rtl">
-          <SiteHeader locale="ar" />
-          <main>{children}</main>
-          <SiteFooter locale="ar" />
+          <AnalyticsConsentProvider locale="ar">
+            <AnalyticsRuntime locale="ar" />
+            <JsonLd data={[getOrganizationSchema("ar"), getWebsiteSchema("ar")]} />
+            <SiteHeader locale="ar" />
+            <main>{children}</main>
+            <SiteFooter locale="ar" />
+          </AnalyticsConsentProvider>
         </DirectionProvider>
       </body>
     </html>

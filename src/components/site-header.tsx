@@ -38,7 +38,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
       <div className="mx-auto flex h-[76px] w-[min(1200px,calc(100%-40px))] items-center justify-between gap-6">
         <Logo locale={locale} />
         <nav className="ms-auto hidden items-center lg:flex" aria-label={copy.menu.siteNavigation}>
-          <Link href={localizedPath(locale, "/contact")} className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+          <Link href={localizedPath(locale, "/contact")} data-analytics-cta="header_contact" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-line-strong px-4 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
             {copy.nav.contact}<Icon name="arrow" />
           </Link>
         </nav>
@@ -48,6 +48,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             onClick={switchLanguage}
             className="grid min-h-11 min-w-12 place-items-center rounded-lg border border-line px-3 text-xs font-bold text-ink transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             hrefLang={locale === "ar" ? "en" : "ar"}
+            data-analytics-language="header"
           >
             {copy.common.languageShort}
           </Link>
@@ -83,7 +84,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                 </nav>
                 <div className="menu-contact flex shrink-0 flex-col items-start justify-between gap-4 border-t border-line pt-4 sm:flex-row sm:items-center sm:gap-5 sm:pt-5">
                   <p className="m-0 max-w-lg text-sm text-muted">{copy.menu.contactPrompt}</p>
-                  <Link href={localizedPath(locale, "/contact")} onClick={() => setMenuOpen(false)} className="inline-flex min-h-14 items-center gap-3 rounded-full bg-accent px-7 font-semibold text-accent-ink">
+                  <Link href={localizedPath(locale, "/contact")} onClick={() => setMenuOpen(false)} data-analytics-cta="menu_contact" className="inline-flex min-h-14 items-center gap-3 rounded-full bg-accent px-7 font-semibold text-accent-ink">
                     {copy.nav.contact}<Icon name="arrow" />
                   </Link>
                 </div>

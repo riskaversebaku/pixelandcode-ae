@@ -14,6 +14,7 @@
     "start": "npx serve@14 out",
     "lint": "eslint .",
     "migrate:tina": "tsx scripts/migrate-content-to-tina.mts",
+    "test": "tsx --test tests/analytics.test.ts",
     "sync:articles": "node scripts/sync-linkedin.mjs"
   },
   "dependencies": {

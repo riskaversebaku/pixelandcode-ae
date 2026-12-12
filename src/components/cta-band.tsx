@@ -26,7 +26,12 @@ export function CtaBand({ locale }: { locale: Locale }) {
           </div>
           <div className="cta-copy">
             <p>{content.copy[locale]}</p>
-            <Link className="button button-light" href={localizedPath(locale, "/contact")}>
+            <Link
+              className="button button-light"
+              href={localizedPath(locale, "/contact")}
+              data-analytics-cta="cta_band"
+              data-analytics-consultation="cta_band"
+            >
               {content.buttonLabel[locale]}
               <Icon name="arrow" />
             </Link>

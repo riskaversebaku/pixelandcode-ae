@@ -35,7 +35,7 @@ export function HomePage({ locale }: { locale: Locale }) {
               {content.hero.copy[locale]}
             </p>
             <div className="flex flex-wrap gap-3">
-              <Link href={localizedPath(locale, "/contact")} className="inline-flex min-h-14 items-center gap-3 rounded-full bg-accent px-7 text-sm font-bold text-accent-ink transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
+              <Link href={localizedPath(locale, "/contact")} data-analytics-cta="home_hero" className="inline-flex min-h-14 items-center gap-3 rounded-full bg-accent px-7 text-sm font-bold text-accent-ink transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
                 {content.hero.primaryCta[locale]} <Icon name="arrow" />
               </Link>
               <Link href={localizedPath(locale, "/services")} className="inline-flex min-h-14 items-center rounded-full border border-line-strong px-7 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
@@ -126,7 +126,7 @@ export function HomePage({ locale }: { locale: Locale }) {
           <p className="max-w-[12ch] text-[clamp(2.6rem,7vw,6rem)] font-semibold leading-[1.02] text-ink">{content.finalCta.title[locale]}</p>
           <p className="mt-6 max-w-xl text-[17px] leading-8 text-muted">{content.finalCta.copy[locale]}</p>
           <div className="mt-8 flex flex-wrap items-center gap-5">
-            <Link href={localizedPath(locale, "/contact")} className="inline-flex min-h-12 items-center gap-3 rounded-lg bg-accent px-5 text-sm font-bold text-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">{content.finalCta.buttonLabel[locale]} <Icon name="arrow" /></Link>
+            <Link href={localizedPath(locale, "/contact")} data-analytics-cta="home_final" className="inline-flex min-h-12 items-center gap-3 rounded-lg bg-accent px-5 text-sm font-bold text-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">{content.finalCta.buttonLabel[locale]} <Icon name="arrow" /></Link>
             <a href={`mailto:${EMAIL}`} className="text-sm text-muted underline decoration-line-strong underline-offset-4 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"><bdi dir="ltr">{EMAIL}</bdi></a>
           </div>
         </div>

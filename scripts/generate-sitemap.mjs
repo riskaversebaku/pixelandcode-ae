@@ -50,6 +50,14 @@ const routes = [
     seo: page.seo,
     lastModified: now,
   })),
+  ...["/privacy", "/cookie-policy"].map((path) => ({
+    path,
+    seo: {
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    lastModified: now,
+  })),
   ...projects.map((project) => ({
     path: `/portfolio/${project.slug}`,
     seo: project.seo,
