@@ -2734,13 +2734,22 @@ p {
 }
 
 .article-detail-heading {
+  min-width: 0;
   max-width: 1000px;
+  overflow-wrap: anywhere;
 }
 
 .article-detail-heading h1 {
   margin-bottom: 26px;
   font-size: clamp(46px, 6vw, 82px);
   line-height: 1.08;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.article-detail-heading .project-detail-intro {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 [dir="rtl"] .article-detail-heading h1 {
@@ -2781,6 +2790,11 @@ p {
   grid-template-columns: 0.34fr 0.66fr;
   gap: 100px;
   align-items: start;
+  min-width: 0;
+}
+
+.article-content-layout > * {
+  min-width: 0;
 }
 
 .article-aside {
@@ -2810,7 +2824,28 @@ p {
 }
 
 .article-prose {
+  width: 100%;
   max-width: 760px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.article-prose > * {
+  max-width: 100%;
+}
+
+.article-prose a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.article-prose pre,
+.article-prose code {
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .article-language-note {
@@ -2828,12 +2863,17 @@ p {
   color: #363d47;
   font-size: 17px;
   line-height: 1.9;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: auto;
 }
 
 .article-prose h2,
 .article-prose h3 {
   margin: 52px 0 18px;
   color: var(--ink);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .article-prose h2 {
@@ -2869,6 +2909,8 @@ p {
 .article-prose li {
   margin: 9px 0;
   padding-inline-start: 5px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .article-follow {
@@ -3373,6 +3415,8 @@ p {
   .project-detail-grid,
   .article-content-layout {
     grid-template-columns: 1fr;
+    width: 100%;
+    min-width: 0;
   }
 
   .project-sidebar,
@@ -3404,15 +3448,30 @@ p {
   }
 
   .article-prose h2 {
-    font-size: 31px;
+    font-size: clamp(27px, 8.2vw, 31px);
+    line-height: 1.2;
   }
 
   .article-prose h3 {
-    font-size: 25px;
+    font-size: clamp(23px, 7vw, 25px);
+    line-height: 1.25;
   }
 
   .article-prose p {
     font-size: 16px;
+    line-height: 1.78;
+  }
+
+  .article-detail-heading,
+  .article-detail-heading h1,
+  .article-detail-heading .project-detail-intro,
+  .article-prose,
+  .article-prose p,
+  .article-prose li,
+  .article-prose blockquote {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-word;
   }
 
   .service-detail-row {
